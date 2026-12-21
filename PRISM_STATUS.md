@@ -48,7 +48,8 @@
 | Assets under `/PRISM/_next/` | **Pass** |
 | Showcase fixtures `/PRISM/showcase/fixtures/snapshot.json` | **Pass** |
 | Preview assets `/PRISM/showcase/previews/` | **Pass** (after `clientBasePath` deploy) |
-| Evaluation Lab public JSON `/PRISM/benchmarks/*.json` | **Pass** (fetch verified); UI prefers public JSON in showcase |
+| Evaluation Lab panels (recorded summaries + public JSON) | **Pass** (`eab9e51` — metrics visible, e.g. `incorrect_automatic_readiness: 0`) |
+| Portfolio landing CTA | **Pass** — “Launch recorded workspace” → `/overview`; no dev script copy |
 | Localhost / live API | **None** on Pages |
 | ERP / upload mutations | **Disabled** (showcase banner + 403) |
 
