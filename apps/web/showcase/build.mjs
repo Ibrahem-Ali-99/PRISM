@@ -90,6 +90,7 @@ if (segment) {
     fs.renameSync(path.join(out, name), path.join(nested, name));
   }
   fs.writeFileSync(path.join(out, ".nojekyll"), "");
+  fs.writeFileSync(path.join(nested, ".nojekyll"), "");
 }
 
 const previewUrl = `http://127.0.0.1:4173${basePath}/portfolio/`;

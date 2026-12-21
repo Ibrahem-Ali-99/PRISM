@@ -91,7 +91,8 @@ npm run dev
 
 | URL | Purpose |
 |-----|---------|
-| http://localhost:3000/portfolio | Portfolio landing |
+| https://ibrahem-ali-99.github.io/PRISM/portfolio/ | **Public recorded showcase** (GitHub Pages) |
+| http://localhost:3000/portfolio | Portfolio landing (local) |
 | http://localhost:3000/login | Workspace (admin@prism-demo.example.com / ChangeMe123!) |
 | http://127.0.0.1:8000/health | API |
 | http://127.0.0.1:8069 | Odoo |

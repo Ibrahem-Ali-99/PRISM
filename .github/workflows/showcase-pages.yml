@@ -39,7 +39,7 @@ jobs:
           SHOWCASE_BASE_PATH: /PRISM
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: apps/web/.showcase/out
+          path: apps/web/.showcase/out/PRISM
 
   deploy:
     needs: build
