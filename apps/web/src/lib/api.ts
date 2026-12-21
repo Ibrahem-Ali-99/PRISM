@@ -1,5 +1,5 @@
 import { clearToken, getToken } from "./auth";
-import { SHOWCASE_MODE } from "@/showcase/config";
+import { isShowcaseClient } from "@/showcase/config";
 import { showcaseRequest } from "@/showcase/transport";
 
 export class ApiError extends Error {
@@ -11,7 +11,7 @@ export class ApiError extends Error {
 }
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
-  if (SHOWCASE_MODE) {
+  if (isShowcaseClient()) {
     return showcaseRequest<T>(path, init);
   }
   const token = getToken();

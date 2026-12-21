@@ -3,6 +3,12 @@ export const SHOWCASE_MODE =
   process.env.NEXT_PUBLIC_SHOWCASE_MODE === "1" ||
   (typeof window !== "undefined" && /github\.io$/i.test(window.location.hostname));
 
+export function isShowcaseClient(): boolean {
+  if (process.env.NEXT_PUBLIC_SHOWCASE_MODE === "1") return true;
+  if (typeof window === "undefined") return false;
+  return /github\.io$/i.test(window.location.hostname);
+}
+
 /** GitHub Pages project sites need `/PRISM` even if env inlining is empty in some chunks. */
 export function clientBasePath(): string {
   if (typeof window !== "undefined") {

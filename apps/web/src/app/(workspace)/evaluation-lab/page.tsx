@@ -3,9 +3,36 @@
 import { useEffect, useState } from "react";
 import { PageHeader } from "@/components/PageHeader";
 import { api } from "@/lib/api";
-import { clientBasePath } from "@/showcase/config";
+import { clientBasePath, isShowcaseClient } from "@/showcase/config";
+
+async function fetchPublicBenchmark(path: string): Promise<Record<string, unknown> | null> {
+  try {
+    const res = await fetch(`${clientBasePath()}${path}`);
+    if (res.ok) return (await res.json()) as Record<string, unknown>;
+  } catch {
+    /* ignore */
+  }
+  return null;
+}
+
+async function tryBenchmarkArtifact(key: string): Promise<Record<string, unknown> | null> {
+  try {
+    return await api.benchmarkArtifact(key);
+  } catch {
+    return null;
+  }
+}
+
+function summaryRecord(
+  summaries: Record<string, unknown>,
+  key: string,
+): Record<string, unknown> | null {
+  const value = summaries[key];
+  return value && typeof value === "object" ? (value as Record<string, unknown>) : null;
+}
 
 export default function EvaluationLabPage() {
+  const showcase = isShowcaseClient();
   const [lab, setLab] = useState<Awaited<ReturnType<typeof api.benchmarkLab>> | null>(null);
   const [held, setHeld] = useState<Record<string, unknown> | null>(null);
   const [sealed, setSealed] = useState<Record<string, unknown> | null>(null);
@@ -14,43 +41,18 @@ export default function EvaluationLabPage() {
   const [message, setMessage] = useState("");
 
   useEffect(() => {
-    const loadArtifact = async (
-      key: string,
-      available: boolean,
-      summaries: Record<string, unknown>,
+    async function resolvePhase5d(
+      key: "phase5d_readiness" | "phase5d_sealed",
       publicFile: string,
-    ): Promise<Record<string, unknown> | null> => {
-      if (publicFile) {
-        try {
-          const res = await fetch(`${clientBasePath()}${publicFile}`);
-          if (res.ok) {
-            return (await res.json()) as Record<string, unknown>;
-          }
-        } catch {
-          /* fall through */
-        }
-      }
-      if (available) {
-        try {
-          return await api.benchmarkArtifact(key);
-        } catch {
-          /* fall through to recorded / public copies */
-        }
-      }
-      const fromSummary = summaries[key];
-      if (fromSummary && typeof fromSummary === "object") {
-        return fromSummary as Record<string, unknown>;
-      }
-      try {
-        const res = await fetch(`${clientBasePath()}${publicFile}`);
-        if (res.ok) {
-          return (await res.json()) as Record<string, unknown>;
-        }
-      } catch {
-        /* ignore */
-      }
-      return null;
-    };
+      summaries: Record<string, unknown>,
+      available: boolean,
+    ) {
+      return (
+        (await fetchPublicBenchmark(publicFile)) ??
+        (available ? await tryBenchmarkArtifact(key) : null) ??
+        summaryRecord(summaries, key)
+      );
+    }
 
     api
       .benchmarkLab()
@@ -58,44 +60,41 @@ export default function EvaluationLabPage() {
         setLab(summary);
         const summaries = (summary.summaries ?? {}) as Record<string, unknown>;
         const avail = summary.artifacts_available ?? {};
-        if (avail.phase5_held_out) {
-          setHeld(await api.benchmarkArtifact("phase5_held_out"));
-        }
-        if (avail.phase5b_sealed) {
-          setSealed(await api.benchmarkArtifact("phase5b_sealed"));
-        }
+
+        setHeld(
+          summaryRecord(summaries, "phase5_held_out") ??
+            (avail.phase5_held_out ? await tryBenchmarkArtifact("phase5_held_out") : null),
+        );
+        setSealed(
+          summaryRecord(summaries, "phase5b_sealed") ??
+            (avail.phase5b_sealed ? await tryBenchmarkArtifact("phase5b_sealed") : null),
+        );
         setReady5d(
-          await loadArtifact(
+          await resolvePhase5d(
             "phase5d_readiness",
-            Boolean(avail.phase5d_readiness),
-            summaries,
             "/benchmarks/phase5d_readiness.json",
+            summaries,
+            Boolean(avail.phase5d_readiness),
           ),
         );
         setSealed5d(
-          await loadArtifact(
+          await resolvePhase5d(
             "phase5d_sealed",
-            Boolean(avail.phase5d_sealed),
-            summaries,
             "/benchmarks/phase5d_sealed.json",
+            summaries,
+            Boolean(avail.phase5d_sealed),
           ),
         );
       })
       .catch(async () => {
-        setMessage("Run Phase 5 benchmark scripts and ensure API can read experiments/output.");
-        const pub = async (file: string) => {
-          try {
-            const res = await fetch(`${clientBasePath()}${file}`);
-            if (res.ok) return (await res.json()) as Record<string, unknown>;
-          } catch {
-            /* ignore */
-          }
-          return null;
-        };
-        setReady5d(await pub("/benchmarks/phase5d_readiness.json"));
-        setSealed5d(await pub("/benchmarks/phase5d_sealed.json"));
+        if (!showcase) {
+          setMessage("Run Phase 5 benchmark scripts and ensure API can read experiments/output.");
+          return;
+        }
+        setReady5d(await fetchPublicBenchmark("/benchmarks/phase5d_readiness.json"));
+        setSealed5d(await fetchPublicBenchmark("/benchmarks/phase5d_sealed.json"));
       });
-  }, []);
+  }, [showcase]);
 
   const mv = held?.manifest_verification as Record<string, Record<string, number>> | undefined;
   const matching = held?.matching as Record<string, Record<string, unknown>> | undefined;
@@ -103,8 +102,15 @@ export default function EvaluationLabPage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader title="Evaluation Lab" subtitle="Frozen cohort results from experiments/output." />
-      {message && <p className="text-sm text-amber-800">{message}</p>}
+      <PageHeader
+        title="Evaluation Lab"
+        subtitle={
+          showcase
+            ? "Recorded synthetic benchmark summaries — no live API or experiments mount."
+            : "Frozen cohort results from experiments/output."
+        }
+      />
+      {message ? <p className="text-sm text-amber-800">{message}</p> : null}
       <div className="prism-card p-4 text-sm">
         <h3 className="font-medium">Manifest verification</h3>
         {mv ? (
@@ -112,7 +118,7 @@ export default function EvaluationLabPage() {
             {JSON.stringify(mv, null, 2)}
           </pre>
         ) : (
-          <p className="text-[var(--muted)]">phase5_held_out_evaluation.json not found.</p>
+          <p className="text-[var(--muted)]">Held-out manifest verification not available in this view.</p>
         )}
       </div>
       <div className="prism-card p-4 text-sm">
@@ -122,7 +128,7 @@ export default function EvaluationLabPage() {
             {JSON.stringify(ready5d, null, 2)}
           </pre>
         ) : (
-          <p className="text-[color:var(--text-muted)]">phase5d_readiness_evaluation.json not mounted.</p>
+          <p className="text-[color:var(--text-muted)]">Phase 5D readiness summary not available.</p>
         )}
       </div>
       <div className="prism-card p-4 text-sm">
@@ -132,7 +138,7 @@ export default function EvaluationLabPage() {
             {JSON.stringify(sealed5d, null, 2)}
           </pre>
         ) : (
-          <p className="text-[color:var(--text-muted)]">phase5d_sealed_evaluation.json not mounted.</p>
+          <p className="text-[color:var(--text-muted)]">Phase 5D sealed evaluation summary not available.</p>
         )}
       </div>
       <div className="prism-card p-4 text-sm">
@@ -142,7 +148,7 @@ export default function EvaluationLabPage() {
             {JSON.stringify(sealed, null, 2)}
           </pre>
         ) : (
-          <p className="text-[var(--muted)]">Run with PRISM_EVAL_SEALED=1 after freezing phase5b_frozen_config.json.</p>
+          <p className="text-[var(--muted)]">Phase 5B sealed diagnostic summary not available.</p>
         )}
       </div>
       <div className="prism-card grid gap-4 p-4 md:grid-cols-2">
@@ -162,18 +168,22 @@ export default function EvaluationLabPage() {
       <div className="prism-card p-4 text-sm">
         <h3 className="font-medium">Artifact availability</h3>
         <ul className="mt-2 list-inside list-disc text-[var(--muted)]">
-          {lab &&
-            Object.entries(lab.artifacts_available).map(([k, ok]) => (
-              <li key={k}>
-                {k}: {ok ? "present" : "missing"}
-              </li>
-            ))}
+          {lab
+            ? Object.entries(lab.artifacts_available).map(([k, ok]) => (
+                <li key={k}>
+                  {k}: {ok ? "present" : "missing"}
+                </li>
+              ))
+            : null}
         </ul>
       </div>
-      <p className="text-xs text-[var(--muted)]">
-        Phase 5 frozen: {lab?.frozen_config ? "loaded" : "missing"} (PRISM_EVAL_HELD_OUT=1). Phase 5B:{" "}
-        {(lab as { frozen_config_phase5b?: unknown })?.frozen_config_phase5b ? "loaded" : "missing"} (PRISM_EVAL_SEALED=1).
-      </p>
+      {!showcase ? (
+        <p className="text-xs text-[var(--muted)]">
+          Phase 5 frozen: {lab?.frozen_config ? "loaded" : "missing"} (PRISM_EVAL_HELD_OUT=1). Phase 5B:{" "}
+          {(lab as { frozen_config_phase5b?: unknown })?.frozen_config_phase5b ? "loaded" : "missing"}{" "}
+          (PRISM_EVAL_SEALED=1).
+        </p>
+      ) : null}
     </div>
   );
 }

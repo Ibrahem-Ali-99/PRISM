@@ -17,20 +17,12 @@ export default function PortfolioPage() {
           <h1 className="text-3xl font-semibold text-white tracking-tight">PRISM</h1>
           <p className="text-white/70 mt-1 text-[15px]">Document intelligence for industrial procurement</p>
         </div>
-        <div className="flex gap-3">
-          <Link
-            href="/login"
-            className="px-4 py-2 rounded-[6px] text-[13px] border border-white/25 text-white hover:bg-white/10"
-          >
-            Live workspace
-          </Link>
-          <Link
-            href="/overview"
-            className="px-4 py-2 rounded-[6px] text-[13px] bg-white text-[#152433] font-medium"
-          >
-            Open app
-          </Link>
-        </div>
+        <Link
+          href="/overview"
+          className="px-4 py-2 rounded-[6px] text-[13px] bg-white text-[#152433] font-medium"
+        >
+          Open interactive workspace
+        </Link>
       </header>
 
       <main className="max-w-6xl mx-auto px-6 pb-16 grid lg:grid-cols-2 gap-12 items-start">
@@ -57,31 +49,28 @@ export default function PortfolioPage() {
         </section>
 
         <section className="prism-card p-6 bg-white/95">
-          <h3 className="text-[13px] uppercase tracking-[0.08em] text-[color:var(--text-muted)]">Demonstration paths</h3>
-          <div className="mt-4 space-y-4">
-            <div className="rounded-lg border p-4" style={{ borderColor: "var(--border)" }}>
-              <h4 className="font-semibold text-[15px]">Interactive workspace</h4>
-              <p className="mt-1 text-[13px] text-[color:var(--text-muted)]">
-                Full stack on localhost: PostgreSQL, Redis, Celery, FastAPI, Next.js, Odoo. Sign in with dev seed users.
-              </p>
-              <Link href="/login" className="inline-block mt-3 text-[13px] text-[color:var(--accent)] font-medium">
-                Sign in →
-              </Link>
-            </div>
-            <div className="rounded-lg border p-4" style={{ borderColor: "var(--border)" }}>
-              <h4 className="font-semibold text-[15px]">Recorded showcase</h4>
-              <p className="mt-1 text-[13px] text-[color:var(--text-muted)]">
-                Run with <code className="text-[12px]">NEXT_PUBLIC_SHOWCASE_MODE=1</code> after{" "}
-                <code className="text-[12px]">scripts/record_showcase_snapshot.py</code>. Mutations disabled; fixtures only.
-              </p>
-            </div>
-            <div className="rounded-lg border p-4" style={{ borderColor: "var(--border)" }}>
-              <h4 className="font-semibold text-[15px]">Evaluation & architecture</h4>
-              <p className="mt-1 text-[13px] text-[color:var(--text-muted)]">
-                See <code>docs/BENCHMARK_REPORT.md</code> and <code>docs/architecture.md</code> for verified engineering
-                results.
-              </p>
-            </div>
+          <h3 className="text-[13px] uppercase tracking-[0.08em] text-[color:var(--text-muted)]">
+            Recorded demonstration
+          </h3>
+          <p className="mt-3 text-[14px] text-[color:var(--text)] leading-relaxed">
+            Explore a fully interactive workspace backed by frozen fixtures: document review, reconciliation,
+            integrations, and Evaluation Lab metrics. Uploads and ERP financial writes are disabled; all data is
+            synthetic.
+          </p>
+          <Link
+            href="/overview"
+            className="inline-flex mt-6 px-4 py-2.5 rounded-[6px] text-[14px] text-white font-medium"
+            style={{ background: "var(--accent)" }}
+          >
+            Launch recorded workspace →
+          </Link>
+          <div className="mt-6 pt-6 border-t space-y-2" style={{ borderColor: "var(--border)" }}>
+            <Link href="/evaluation-lab" className="block text-[13px] text-[color:var(--accent)] font-medium">
+              Evaluation Lab →
+            </Link>
+            <Link href="/extraction-review/029cbe32-a36d-46f7-a27d-e60a19d7dedc" className="block text-[13px] text-[color:var(--accent)] font-medium">
+              Sample extraction review →
+            </Link>
           </div>
         </section>
       </main>

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { DocumentRow } from "@/lib/api";
 import { getToken } from "@/lib/auth";
-import { SHOWCASE_MODE } from "@/showcase/config";
+import { isShowcaseClient } from "@/showcase/config";
 import { showcasePreviewUrl } from "@/showcase/preview";
 
 export function useDocumentPreview(doc: DocumentRow | null | undefined): string | null {
@@ -18,7 +18,7 @@ export function useDocumentPreview(doc: DocumentRow | null | undefined): string 
     let objectUrl: string | undefined;
 
     (async () => {
-      if (SHOWCASE_MODE) {
+      if (isShowcaseClient()) {
         setPreviewUrl(await showcasePreviewUrl(doc.id, doc.filename, doc.content_type));
         return;
       }
