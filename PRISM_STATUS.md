@@ -10,7 +10,7 @@
 | Item | Value |
 |------|--------|
 | **GitHub repository** | https://github.com/Ibrahem-Ali-99/PRISM |
-| **Latest commit** | `66a9be4` (+ Evaluation Lab JSON pref follow-up on `main`) |
+| **Latest commit** | `eab9e51` |
 | **Initial release** | `3733ceb91aec4b8b63d0dc138663bde88561c955` |
 | **Showcase URL** | https://ibrahem-ali-99.github.io/PRISM/portfolio/ |
 | **Application entry** | https://ibrahem-ali-99.github.io/PRISM/overview/ |
