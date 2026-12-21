@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { PageHeader } from "@/components/PageHeader";
 import { api } from "@/lib/api";
+import { clientBasePath } from "@/showcase/config";
 
 export default function EvaluationLabPage() {
   const [lab, setLab] = useState<Awaited<ReturnType<typeof api.benchmarkLab>> | null>(null);
@@ -31,8 +32,7 @@ export default function EvaluationLabPage() {
         return fromSummary as Record<string, unknown>;
       }
       try {
-        const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-        const res = await fetch(`${base}${publicFile}`);
+        const res = await fetch(`${clientBasePath()}${publicFile}`);
         if (res.ok) {
           return (await res.json()) as Record<string, unknown>;
         }

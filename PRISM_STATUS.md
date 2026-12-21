@@ -10,7 +10,8 @@
 | Item | Value |
 |------|--------|
 | GitHub repository | https://github.com/Ibrahem-Ali-99/PRISM |
-| Commit (initial release) | `3733ceb91aec4b8b63d0dc138663bde88561c955` |
+| Latest release commit | `c2b4f26` (Pages path); base-path client fix pending push |
+| Initial release commit | `3733ceb91aec4b8b63d0dc138663bde88561c955` |
 | Showcase (GitHub Pages) | https://ibrahem-ali-99.github.io/PRISM/portfolio/ |
 | Application entry (recorded workspace) | https://ibrahem-ali-99.github.io/PRISM/overview/ |
 | Pages workflow | `.github/workflows/showcase-pages.yml` |

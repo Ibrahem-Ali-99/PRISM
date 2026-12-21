@@ -1,3 +1,5 @@
+import { clientBasePath } from "./config";
+
 export type ShowcaseEntry = { status: number; body: unknown };
 
 export type ShowcaseSnapshot = {
@@ -11,8 +13,7 @@ let cache: ShowcaseSnapshot | null = null;
 
 export async function loadShowcaseSnapshot(): Promise<ShowcaseSnapshot> {
   if (cache) return cache;
-  const base = process.env.NEXT_PUBLIC_SHOWCASE_BASE_PATH ?? "";
-  const res = await fetch(`${base}/showcase/fixtures/snapshot.json`);
+  const res = await fetch(`${clientBasePath()}/showcase/fixtures/snapshot.json`);
   if (!res.ok) throw new Error("Showcase fixture missing");
   cache = (await res.json()) as ShowcaseSnapshot;
   return cache;

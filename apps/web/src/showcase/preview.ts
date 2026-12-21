@@ -1,9 +1,9 @@
-import { SHOWCASE_BASE_PATH } from "./config";
+import { clientBasePath } from "./config";
 
 const manifestCache: { promise?: Promise<Record<string, string>> } = {};
 
 async function loadPreviewManifest(): Promise<Record<string, string>> {
-  const res = await fetch(`${SHOWCASE_BASE_PATH}/showcase/previews/manifest.json`, {
+  const res = await fetch(`${clientBasePath()}/showcase/previews/manifest.json`, {
     cache: "force-cache",
   });
   if (!res.ok) return {};
@@ -29,5 +29,5 @@ export async function showcasePreviewUrl(
     (contentType === "application/pdf" ? map.__default_pdf : undefined) ??
     (contentType.startsWith("image/") ? map.__default_image : undefined);
   if (!file) return null;
-  return `${SHOWCASE_BASE_PATH}/showcase/previews/${file}`;
+  return `${clientBasePath()}/showcase/previews/${file}`;
 }
