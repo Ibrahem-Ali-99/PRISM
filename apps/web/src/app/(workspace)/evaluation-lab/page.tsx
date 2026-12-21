@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { PageHeader } from "@/components/PageHeader";
 import { api } from "@/lib/api";
-import { SHOWCASE_MODE, clientBasePath } from "@/showcase/config";
+import { clientBasePath } from "@/showcase/config";
 
 export default function EvaluationLabPage() {
   const [lab, setLab] = useState<Awaited<ReturnType<typeof api.benchmarkLab>> | null>(null);
@@ -20,7 +20,7 @@ export default function EvaluationLabPage() {
       summaries: Record<string, unknown>,
       publicFile: string,
     ): Promise<Record<string, unknown> | null> => {
-      if (SHOWCASE_MODE && publicFile) {
+      if (publicFile) {
         try {
           const res = await fetch(`${clientBasePath()}${publicFile}`);
           if (res.ok) {

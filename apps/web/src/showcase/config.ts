@@ -1,5 +1,7 @@
-/** Inlined at build time by Next.js (`NEXT_PUBLIC_*`). */
-export const SHOWCASE_MODE = process.env.NEXT_PUBLIC_SHOWCASE_MODE === "1";
+/** Inlined at build time when present; GitHub Pages hosts are always recorded showcase. */
+export const SHOWCASE_MODE =
+  process.env.NEXT_PUBLIC_SHOWCASE_MODE === "1" ||
+  (typeof window !== "undefined" && /github\.io$/i.test(window.location.hostname));
 
 /** GitHub Pages project sites need `/PRISM` even if env inlining is empty in some chunks. */
 export function clientBasePath(): string {
