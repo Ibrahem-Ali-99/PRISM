@@ -81,7 +81,20 @@ export default function EvaluationLabPage() {
           ),
         );
       })
-      .catch(() => setMessage("Run Phase 5 benchmark scripts and ensure API can read experiments/output."));
+      .catch(async () => {
+        setMessage("Run Phase 5 benchmark scripts and ensure API can read experiments/output.");
+        const pub = async (file: string) => {
+          try {
+            const res = await fetch(`${clientBasePath()}${file}`);
+            if (res.ok) return (await res.json()) as Record<string, unknown>;
+          } catch {
+            /* ignore */
+          }
+          return null;
+        };
+        setReady5d(await pub("/benchmarks/phase5d_readiness.json"));
+        setSealed5d(await pub("/benchmarks/phase5d_sealed.json"));
+      });
   }, []);
 
   const mv = held?.manifest_verification as Record<string, Record<string, number>> | undefined;
