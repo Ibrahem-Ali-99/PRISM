@@ -1,0 +1,19 @@
+{
+  "frozen_at": "2026-12-21T15:30:00Z",
+  "phase": "5d_final",
+  "note": "Final bounded pass before Phase 6: multi-PSM OCR, scan default review policy, ocr_text_normalize on router path.",
+  "prior_configs": ["experiments/phase5c_frozen_config.json"],
+  "extraction": {
+    "strategy": "hybrid"
+  },
+  "entity_matching": {
+    "matcher": "hybrid",
+    "enable_semantic": false
+  },
+  "calibration": {
+    "min_critical_field_confidence": 0.75,
+    "min_entity_auto_confidence": 0.92,
+    "require_line_entity_matches_for_auto_ready": false,
+    "requires_reconciliation_for_auto_ready": false
+  }
+}

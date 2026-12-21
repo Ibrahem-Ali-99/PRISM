@@ -1,0 +1,26 @@
+{
+  "documents": [
+    {
+      "path": "synthetic_invoice_text.pdf",
+      "type": "native_text_pdf",
+      "ground_truth": {
+        "vendor": "Acme Supplies LLC",
+        "invoice_number": "INV-2026-0042",
+        "po_reference": "PO-7781",
+        "total_due": "178.20",
+        "currency": "USD"
+      }
+    },
+    {
+      "path": "synthetic_invoice_scan.png",
+      "type": "synthetic_scan_png",
+      "ground_truth": {
+        "vendor": "Acme Supplies LLC",
+        "invoice_number": "INV-2026-0042",
+        "po_reference": "PO-7781",
+        "total_due": "178.20",
+        "currency": "USD"
+      }
+    }
+  ]
+}

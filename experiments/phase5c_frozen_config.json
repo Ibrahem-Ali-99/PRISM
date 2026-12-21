@@ -1,0 +1,18 @@
+{
+  "frozen_at": "2026-12-21T14:00:00Z",
+  "phase": "5c",
+  "note": "Frozen before Phase 5C sealed evaluation. No benchmark oracles in readiness evaluation.",
+  "extraction": {
+    "strategy": "hybrid"
+  },
+  "entity_matching": {
+    "matcher": "hybrid",
+    "enable_semantic": false
+  },
+  "calibration": {
+    "min_critical_field_confidence": 0.75,
+    "min_entity_auto_confidence": 0.92,
+    "require_line_entity_matches_for_auto_ready": false,
+    "requires_reconciliation_for_auto_ready": false
+  }
+}

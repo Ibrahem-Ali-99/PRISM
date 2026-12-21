@@ -1,0 +1,79 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: prism
+      POSTGRES_PASSWORD: prism_dev_only
+      POSTGRES_DB: prism
+    ports:
+      - "5433:5432"
+    volumes:
+      - prism-pg-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U prism -d prism"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.dev
+    command: uvicorn prism_api.main:app --host 0.0.0.0 --port 8000
+    environment:
+      DATABASE_URL: postgresql+psycopg://prism:prism_dev_only@postgres:5432/prism
+      REDIS_URL: redis://redis:6379/0
+      CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+      PRISM_ENABLE_SEMANTIC_MATCHING: "false"
+      ODOO_URL: http://host.docker.internal:8069
+      ODOO_DB: prism_phase1a
+      ODOO_INTEGRATION_USERNAME: prism_integration
+      ODOO_INTEGRATION_PASSWORD: prism_integration_dev_only
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../storage:/app/storage
+      - ../experiments/output:/app/experiments/output:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  worker:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.dev
+    command: celery -A prism_workers.celery_app worker --loglevel=info -Q default --pool=solo
+    environment:
+      DATABASE_URL: postgresql+psycopg://prism:prism_dev_only@postgres:5432/prism
+      REDIS_URL: redis://redis:6379/0
+      PRISM_ENABLE_SEMANTIC_MATCHING: "false"
+      ODOO_URL: http://host.docker.internal:8069
+      ODOO_DB: prism_phase1a
+      ODOO_INTEGRATION_USERNAME: prism_integration
+      ODOO_INTEGRATION_PASSWORD: prism_integration_dev_only
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ../storage:/app/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+volumes:
+  prism-pg-data:

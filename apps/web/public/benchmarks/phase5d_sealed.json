@@ -1,0 +1,82 @@
+{
+  "cohort": "phase5d_final",
+  "prior_cohorts": {
+    "phase5c_sealed": "experiments/output/phase5c_sealed_evaluation.json",
+    "phase5b_sealed": "diagnostic_only"
+  },
+  "frozen_config": {
+    "frozen_at": "2026-12-21T15:30:00Z",
+    "phase": "5d_final",
+    "note": "Final bounded pass before Phase 6: multi-PSM OCR, scan default review policy, ocr_text_normalize on router path.",
+    "prior_configs": [
+      "experiments/phase5c_frozen_config.json"
+    ],
+    "extraction": {
+      "strategy": "hybrid"
+    },
+    "entity_matching": {
+      "matcher": "hybrid",
+      "enable_semantic": false
+    },
+    "calibration": {
+      "min_critical_field_confidence": 0.75,
+      "min_entity_auto_confidence": 0.92,
+      "require_line_entity_matches_for_auto_ready": false,
+      "requires_reconciliation_for_auto_ready": false
+    }
+  },
+  "n_documents": 80,
+  "aggregate": {
+    "documents": 80,
+    "failure_rate": 0.0,
+    "classification_accuracy": 0.925,
+    "critical_field_precision": 0.8096,
+    "critical_field_recall": 0.725,
+    "critical_field_f1": 0.765,
+    "line_cell_precision": 0.161,
+    "line_cell_recall": 0.0475,
+    "line_cell_f1": 0.0734,
+    "line_row_complete_accuracy": 0.0,
+    "mean_latency_ms": 1798.53
+  },
+  "classification": {
+    "rate": 0.925,
+    "n": 80,
+    "wilson_95ci": [
+      0.8459,
+      0.9652
+    ]
+  },
+  "by_format": {
+    "digital_pdf": {
+      "documents": 40,
+      "failure_rate": 0.0,
+      "classification_accuracy": 1.0,
+      "critical_field_precision": 1.0,
+      "critical_field_recall": 0.9091,
+      "critical_field_f1": 0.9524,
+      "line_cell_precision": 0.0,
+      "line_cell_recall": 0.0,
+      "line_cell_f1": 0.0,
+      "line_row_complete_accuracy": 0.0,
+      "mean_latency_ms": 6.72
+    },
+    "synthetic_scan_png": {
+      "documents": 40,
+      "failure_rate": 0.0,
+      "classification_accuracy": 0.85,
+      "critical_field_precision": 0.6134,
+      "critical_field_recall": 0.5409,
+      "critical_field_f1": 0.5749,
+      "line_cell_precision": 0.161,
+      "line_cell_recall": 0.0792,
+      "line_cell_f1": 0.1061,
+      "line_row_complete_accuracy": 0.0,
+      "mean_latency_ms": 3590.35
+    }
+  },
+  "critical_f1_wilson_ci": [
+    0.768,
+    0.8453
+  ]
+}

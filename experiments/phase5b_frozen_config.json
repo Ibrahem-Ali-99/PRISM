@@ -1,0 +1,25 @@
+{
+  "frozen_at": "2026-12-21T12:00:00Z",
+  "phase": "5b",
+  "note": "Locked before Phase 5B sealed evaluation — tune only on development+calibration; sealed cohort is evaluate-only.",
+  "extraction": {
+    "strategy": "hybrid",
+    "enable_semantic_matching": false
+  },
+  "entity_matching": {
+    "matcher": "hybrid",
+    "enable_semantic": false,
+    "auto_confident_threshold": 0.96,
+    "auto_fuzzy_threshold": 0.98
+  },
+  "reconciliation": {
+    "use_default_tolerance_policy": true
+  },
+  "calibration": {
+    "min_critical_field_confidence": 0.72,
+    "min_entity_auto_confidence": 0.92,
+    "block_approval_if_needs_review": false,
+    "requires_reconciliation_for_auto_ready": false,
+    "require_line_entity_match_for_auto_ready": false
+  }
+}

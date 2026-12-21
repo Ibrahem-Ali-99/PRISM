@@ -1,0 +1,24 @@
+FROM python:3.13-slim-bookworm
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential libpq-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY pyproject.toml /app/pyproject.toml
+COPY apps/api/pyproject.toml /app/apps/api/pyproject.toml
+COPY apps/workers/pyproject.toml /app/apps/workers/pyproject.toml
+COPY apps/intelligence/pyproject.toml /app/apps/intelligence/pyproject.toml
+
+RUN pip install --no-cache-dir opencv-python-headless packaging email-validator \
+    && pip install --no-cache-dir -e /app/apps/intelligence -e /app/apps/api -e /app/apps/workers
+
+COPY apps /app/apps
+COPY benchmarks /app/benchmarks
+COPY scripts /app/scripts
+
+ENV PYTHONPATH=/app/apps/api/src:/app/apps/workers/src:/app/apps/intelligence/src
+ENV PRISM_STORAGE_ROOT=/app/storage
+
+CMD ["uvicorn", "prism_api.main:app", "--host", "0.0.0.0", "--port", "8000"]

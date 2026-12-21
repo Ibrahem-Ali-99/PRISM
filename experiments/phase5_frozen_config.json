@@ -1,0 +1,23 @@
+{
+  "frozen_at": "2026-12-20T00:00:00Z",
+  "phase": 5,
+  "note": "Locked before held-out evaluation — do not tune against held-out results.",
+  "extraction": {
+    "strategy": "hybrid",
+    "enable_semantic_matching": false
+  },
+  "entity_matching": {
+    "matcher": "hybrid",
+    "enable_semantic": false,
+    "auto_confident_threshold": 0.96,
+    "auto_fuzzy_threshold": 0.98
+  },
+  "reconciliation": {
+    "use_default_tolerance_policy": true
+  },
+  "calibration": {
+    "min_critical_field_confidence": 0.75,
+    "min_entity_auto_confidence": 0.92,
+    "block_approval_if_needs_review": true
+  }
+}

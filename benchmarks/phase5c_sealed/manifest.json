@@ -1,0 +1,5193 @@
+{
+  "schema_version": 3,
+  "phase": "5c",
+  "seed": 60317,
+  "frozen_at": "2026-12-21T14:00:00Z",
+  "total_documents": 120,
+  "documents": [
+    {
+      "id": "a325641372d673a8",
+      "path": "c5_family_00/invoice_00_00.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_00",
+      "table_style": "classic",
+      "supplier_name": "Vantage Polymers SA",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Vantage Polymers SA",
+        "document_number": "C5-INV-0000-00",
+        "invoice_number": "C5-INV-0000-00",
+        "po_reference": "C5-PO-0000",
+        "document_date": "2026-02-05",
+        "currency": "USD",
+        "subtotal": "56.66",
+        "tax": "4.53",
+        "total": "61.19",
+        "line_items": [
+          {
+            "sku": "C5-00-00",
+            "description": "Vantage assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 11.2,
+            "line_total": 22.4
+          },
+          {
+            "sku": "C5-00-01",
+            "description": "Vantage assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.42,
+            "line_total": 34.26
+          }
+        ]
+      }
+    },
+    {
+      "id": "c7c820ad6116a773",
+      "path": "c5_family_00/purchase_order_00_01.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_00",
+      "table_style": "pipe",
+      "supplier_name": "Vantage Polymers SA",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Vantage Polymers SA",
+        "document_number": "C5-PO-0000",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0000",
+        "document_date": "2026-02-06",
+        "currency": "USD",
+        "subtotal": "103.22",
+        "tax": "8.26",
+        "total": "111.48",
+        "line_items": [
+          {
+            "sku": "C5-00-00",
+            "description": "Vantage assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 11.2,
+            "line_total": 22.4
+          },
+          {
+            "sku": "C5-00-01",
+            "description": "Vantage assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.42,
+            "line_total": 34.26
+          },
+          {
+            "sku": "C5-00-02",
+            "description": "Vantage assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.64,
+            "line_total": 46.56
+          }
+        ]
+      }
+    },
+    {
+      "id": "1b68fe8f20c9ddd9",
+      "path": "c5_family_00/goods_receipt_00_02.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_00",
+      "table_style": "classic",
+      "supplier_name": "Vantage Polymers SA",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Vantage Polymers SA",
+        "document_number": "C5-GRN-0000-02",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-02-07",
+        "currency": "USD",
+        "subtotal": "56.66",
+        "tax": "4.53",
+        "total": "61.19",
+        "line_items": [
+          {
+            "sku": "C5-00-00",
+            "description": "Vantage assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 11.2,
+            "line_total": 22.4
+          },
+          {
+            "sku": "C5-00-01",
+            "description": "Vantage assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.42,
+            "line_total": 34.26
+          }
+        ]
+      }
+    },
+    {
+      "id": "017d516eed5823f8",
+      "path": "c5_family_00/invoice_00_03.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_00",
+      "table_style": "pipe",
+      "supplier_name": "Vantage Polymers SA",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Vantage Polymers SA",
+        "document_number": "C5-INV-0000-03",
+        "invoice_number": "C5-INV-0000-03",
+        "po_reference": "C5-PO-0000",
+        "document_date": "2026-02-08",
+        "currency": "USD",
+        "subtotal": "103.22",
+        "tax": "8.26",
+        "total": "111.48",
+        "line_items": [
+          {
+            "sku": "C5-00-00",
+            "description": "Vantage assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 11.2,
+            "line_total": 22.4
+          },
+          {
+            "sku": "C5-00-01",
+            "description": "Vantage assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.42,
+            "line_total": 34.26
+          },
+          {
+            "sku": "C5-00-02",
+            "description": "Vantage assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.64,
+            "line_total": 46.56
+          }
+        ]
+      }
+    },
+    {
+      "id": "8e3b0c0c2edfbc69",
+      "path": "c5_family_00/purchase_order_00_04.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_00",
+      "table_style": "classic",
+      "supplier_name": "Vantage Polymers SA",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Vantage Polymers SA",
+        "document_number": "C5-PO-0000",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0000",
+        "document_date": "2026-02-09",
+        "currency": "USD",
+        "subtotal": "56.66",
+        "tax": "4.53",
+        "total": "61.19",
+        "line_items": [
+          {
+            "sku": "C5-00-00",
+            "description": "Vantage assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 11.2,
+            "line_total": 22.4
+          },
+          {
+            "sku": "C5-00-01",
+            "description": "Vantage assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.42,
+            "line_total": 34.26
+          }
+        ]
+      }
+    },
+    {
+      "id": "0ab63d05566d34e9",
+      "path": "c5_family_00/goods_receipt_00_05.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_00",
+      "table_style": "pipe",
+      "supplier_name": "Vantage Polymers SA",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Vantage Polymers SA",
+        "document_number": "C5-GRN-0000-05",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-02-10",
+        "currency": "USD",
+        "subtotal": "103.22",
+        "tax": "8.26",
+        "total": "111.48",
+        "line_items": [
+          {
+            "sku": "C5-00-00",
+            "description": "Vantage assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 11.2,
+            "line_total": 22.4
+          },
+          {
+            "sku": "C5-00-01",
+            "description": "Vantage assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.42,
+            "line_total": 34.26
+          },
+          {
+            "sku": "C5-00-02",
+            "description": "Vantage assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.64,
+            "line_total": 46.56
+          }
+        ]
+      }
+    },
+    {
+      "id": "133049d616b07356",
+      "path": "c5_family_00/invoice_00_06.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_00",
+      "table_style": "classic",
+      "supplier_name": "Vantage Polymers SA",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Vantage Polymers SA",
+        "document_number": "C5-INV-0000-06",
+        "invoice_number": "C5-INV-0000-06",
+        "po_reference": "C5-PO-0000",
+        "document_date": "2026-02-11",
+        "currency": "USD",
+        "subtotal": "56.66",
+        "tax": "4.53",
+        "total": "61.19",
+        "line_items": [
+          {
+            "sku": "C5-00-00",
+            "description": "Vantage assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 11.2,
+            "line_total": 22.4
+          },
+          {
+            "sku": "C5-00-01",
+            "description": "Vantage assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.42,
+            "line_total": 34.26
+          }
+        ]
+      }
+    },
+    {
+      "id": "6d07b14a40f60c8b",
+      "path": "c5_family_00/purchase_order_00_07.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_00",
+      "table_style": "pipe",
+      "supplier_name": "Vantage Polymers SA",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Vantage Polymers SA",
+        "document_number": "C5-PO-0000",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0000",
+        "document_date": "2026-02-12",
+        "currency": "USD",
+        "subtotal": "103.22",
+        "tax": "8.26",
+        "total": "111.48",
+        "line_items": [
+          {
+            "sku": "C5-00-00",
+            "description": "Vantage assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 11.2,
+            "line_total": 22.4
+          },
+          {
+            "sku": "C5-00-01",
+            "description": "Vantage assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.42,
+            "line_total": 34.26
+          },
+          {
+            "sku": "C5-00-02",
+            "description": "Vantage assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.64,
+            "line_total": 46.56
+          }
+        ]
+      }
+    },
+    {
+      "id": "3492345706568b52",
+      "path": "c5_family_00/goods_receipt_00_08.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_00",
+      "table_style": "classic",
+      "supplier_name": "Vantage Polymers SA",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Vantage Polymers SA",
+        "document_number": "C5-GRN-0000-08",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-02-13",
+        "currency": "USD",
+        "subtotal": "56.66",
+        "tax": "4.53",
+        "total": "61.19",
+        "line_items": [
+          {
+            "sku": "C5-00-00",
+            "description": "Vantage assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 11.2,
+            "line_total": 22.4
+          },
+          {
+            "sku": "C5-00-01",
+            "description": "Vantage assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.42,
+            "line_total": 34.26
+          }
+        ]
+      }
+    },
+    {
+      "id": "1f630109733edbfb",
+      "path": "c5_family_00/invoice_00_09.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_00",
+      "table_style": "pipe",
+      "supplier_name": "Vantage Polymers SA",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan",
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Vantage Polymers SA",
+        "document_number": "C5-INV-0000-09",
+        "invoice_number": "C5-INV-0000-09",
+        "po_reference": "C5-PO-0000",
+        "document_date": "2026-02-14",
+        "currency": "USD",
+        "subtotal": "103.22",
+        "tax": "8.26",
+        "total": "111.48",
+        "line_items": [
+          {
+            "sku": "C5-00-00",
+            "description": "Vantage assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 11.2,
+            "line_total": 22.4
+          },
+          {
+            "sku": "C5-00-01",
+            "description": "Vantage assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.42,
+            "line_total": 34.26
+          },
+          {
+            "sku": "C5-00-02",
+            "description": "Vantage assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.64,
+            "line_total": 46.56
+          }
+        ]
+      }
+    },
+    {
+      "id": "e7a54270c8b9f416",
+      "path": "c5_family_01/invoice_01_00.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_01",
+      "table_style": "classic",
+      "supplier_name": "Lumen Data Centers",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Lumen Data Centers",
+        "document_number": "C5-INV-0001-00",
+        "invoice_number": "C5-INV-0001-00",
+        "po_reference": "C5-PO-0001",
+        "document_date": "2026-03-05",
+        "currency": "USD",
+        "subtotal": "82.15",
+        "tax": "6.57",
+        "total": "88.72",
+        "line_items": [
+          {
+            "sku": "C5-01-00",
+            "description": "Lumen assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.61,
+            "line_total": 34.83
+          },
+          {
+            "sku": "C5-01-01",
+            "description": "Lumen assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.83,
+            "line_total": 47.32
+          }
+        ]
+      }
+    },
+    {
+      "id": "5e147e9e9413023e",
+      "path": "c5_family_01/purchase_order_01_01.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_01",
+      "table_style": "pipe",
+      "supplier_name": "Lumen Data Centers",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Lumen Data Centers",
+        "document_number": "C5-PO-0001",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0001",
+        "document_date": "2026-03-06",
+        "currency": "USD",
+        "subtotal": "142.40",
+        "tax": "11.39",
+        "total": "153.79",
+        "line_items": [
+          {
+            "sku": "C5-01-00",
+            "description": "Lumen assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.61,
+            "line_total": 34.83
+          },
+          {
+            "sku": "C5-01-01",
+            "description": "Lumen assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.83,
+            "line_total": 47.32
+          },
+          {
+            "sku": "C5-01-02",
+            "description": "Lumen assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.05,
+            "line_total": 60.25
+          }
+        ]
+      }
+    },
+    {
+      "id": "64584915021e4c85",
+      "path": "c5_family_01/goods_receipt_01_02.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_01",
+      "table_style": "classic",
+      "supplier_name": "Lumen Data Centers",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Lumen Data Centers",
+        "document_number": "C5-GRN-0001-02",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-03-07",
+        "currency": "USD",
+        "subtotal": "82.15",
+        "tax": "6.57",
+        "total": "88.72",
+        "line_items": [
+          {
+            "sku": "C5-01-00",
+            "description": "Lumen assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.61,
+            "line_total": 34.83
+          },
+          {
+            "sku": "C5-01-01",
+            "description": "Lumen assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.83,
+            "line_total": 47.32
+          }
+        ]
+      }
+    },
+    {
+      "id": "867f1432ee7e3e81",
+      "path": "c5_family_01/invoice_01_03.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_01",
+      "table_style": "pipe",
+      "supplier_name": "Lumen Data Centers",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Lumen Data Centers",
+        "document_number": "C5-INV-0001-03",
+        "invoice_number": "C5-INV-0001-03",
+        "po_reference": "C5-PO-0001",
+        "document_date": "2026-03-08",
+        "currency": "USD",
+        "subtotal": "142.40",
+        "tax": "11.39",
+        "total": "153.79",
+        "line_items": [
+          {
+            "sku": "C5-01-00",
+            "description": "Lumen assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.61,
+            "line_total": 34.83
+          },
+          {
+            "sku": "C5-01-01",
+            "description": "Lumen assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.83,
+            "line_total": 47.32
+          },
+          {
+            "sku": "C5-01-02",
+            "description": "Lumen assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.05,
+            "line_total": 60.25
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce2809ffed8c2cb9",
+      "path": "c5_family_01/purchase_order_01_04.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_01",
+      "table_style": "classic",
+      "supplier_name": "Lumen Data Centers",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Lumen Data Centers",
+        "document_number": "C5-PO-0001",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0001",
+        "document_date": "2026-03-09",
+        "currency": "USD",
+        "subtotal": "82.15",
+        "tax": "6.57",
+        "total": "88.72",
+        "line_items": [
+          {
+            "sku": "C5-01-00",
+            "description": "Lumen assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.61,
+            "line_total": 34.83
+          },
+          {
+            "sku": "C5-01-01",
+            "description": "Lumen assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.83,
+            "line_total": 47.32
+          }
+        ]
+      }
+    },
+    {
+      "id": "c124ab282ffde9b9",
+      "path": "c5_family_01/goods_receipt_01_05.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_01",
+      "table_style": "pipe",
+      "supplier_name": "Lumen Data Centers",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Lumen Data Centers",
+        "document_number": "C5-GRN-0001-05",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-03-10",
+        "currency": "USD",
+        "subtotal": "142.40",
+        "tax": "11.39",
+        "total": "153.79",
+        "line_items": [
+          {
+            "sku": "C5-01-00",
+            "description": "Lumen assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.61,
+            "line_total": 34.83
+          },
+          {
+            "sku": "C5-01-01",
+            "description": "Lumen assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.83,
+            "line_total": 47.32
+          },
+          {
+            "sku": "C5-01-02",
+            "description": "Lumen assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.05,
+            "line_total": 60.25
+          }
+        ]
+      }
+    },
+    {
+      "id": "a8039391712bdde7",
+      "path": "c5_family_01/invoice_01_06.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_01",
+      "table_style": "classic",
+      "supplier_name": "Lumen Data Centers",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Lumen Data Centers",
+        "document_number": "C5-INV-0001-06",
+        "invoice_number": "C5-INV-0001-06",
+        "po_reference": "C5-PO-0001",
+        "document_date": "2026-03-11",
+        "currency": "USD",
+        "subtotal": "82.15",
+        "tax": "6.57",
+        "total": "88.72",
+        "line_items": [
+          {
+            "sku": "C5-01-00",
+            "description": "Lumen assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.61,
+            "line_total": 34.83
+          },
+          {
+            "sku": "C5-01-01",
+            "description": "Lumen assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.83,
+            "line_total": 47.32
+          }
+        ]
+      }
+    },
+    {
+      "id": "2279354a38e9dd89",
+      "path": "c5_family_01/purchase_order_01_07.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_01",
+      "table_style": "pipe",
+      "supplier_name": "Lumen Data Centers",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Lumen Data Centers",
+        "document_number": "C5-PO-0001",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0001",
+        "document_date": "2026-03-12",
+        "currency": "USD",
+        "subtotal": "142.40",
+        "tax": "11.39",
+        "total": "153.79",
+        "line_items": [
+          {
+            "sku": "C5-01-00",
+            "description": "Lumen assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.61,
+            "line_total": 34.83
+          },
+          {
+            "sku": "C5-01-01",
+            "description": "Lumen assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.83,
+            "line_total": 47.32
+          },
+          {
+            "sku": "C5-01-02",
+            "description": "Lumen assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.05,
+            "line_total": 60.25
+          }
+        ]
+      }
+    },
+    {
+      "id": "25883a9dd53e2c75",
+      "path": "c5_family_01/goods_receipt_01_08.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_01",
+      "table_style": "classic",
+      "supplier_name": "Lumen Data Centers",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Lumen Data Centers",
+        "document_number": "C5-GRN-0001-08",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-03-13",
+        "currency": "USD",
+        "subtotal": "82.15",
+        "tax": "6.57",
+        "total": "88.72",
+        "line_items": [
+          {
+            "sku": "C5-01-00",
+            "description": "Lumen assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.61,
+            "line_total": 34.83
+          },
+          {
+            "sku": "C5-01-01",
+            "description": "Lumen assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.83,
+            "line_total": 47.32
+          }
+        ]
+      }
+    },
+    {
+      "id": "03714ecdaf0b2489",
+      "path": "c5_family_01/invoice_01_09.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_01",
+      "table_style": "pipe",
+      "supplier_name": "Lumen Data Centers",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan",
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Lumen Data Centers",
+        "document_number": "C5-INV-0001-09",
+        "invoice_number": "C5-INV-0001-09",
+        "po_reference": "C5-PO-0001",
+        "document_date": "2026-03-14",
+        "currency": "USD",
+        "subtotal": "142.40",
+        "tax": "11.39",
+        "total": "153.79",
+        "line_items": [
+          {
+            "sku": "C5-01-00",
+            "description": "Lumen assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 11.61,
+            "line_total": 34.83
+          },
+          {
+            "sku": "C5-01-01",
+            "description": "Lumen assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 11.83,
+            "line_total": 47.32
+          },
+          {
+            "sku": "C5-01-02",
+            "description": "Lumen assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.05,
+            "line_total": 60.25
+          }
+        ]
+      }
+    },
+    {
+      "id": "47c55612152b5e6c",
+      "path": "c5_family_02/invoice_02_00.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_02",
+      "table_style": "classic",
+      "supplier_name": "Copper Creek Tooling",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Copper Creek Tooling",
+        "document_number": "C5-INV-0002-00",
+        "invoice_number": "C5-INV-0002-00",
+        "po_reference": "C5-PO-0002",
+        "document_date": "2026-04-05",
+        "currency": "USD",
+        "subtotal": "109.28",
+        "tax": "8.74",
+        "total": "118.02",
+        "line_items": [
+          {
+            "sku": "C5-02-00",
+            "description": "Copper assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 12.02,
+            "line_total": 48.08
+          },
+          {
+            "sku": "C5-02-01",
+            "description": "Copper assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.24,
+            "line_total": 61.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "81f51f1b68a6b87e",
+      "path": "c5_family_02/purchase_order_02_01.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_02",
+      "table_style": "pipe",
+      "supplier_name": "Copper Creek Tooling",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Copper Creek Tooling",
+        "document_number": "C5-PO-0002",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0002",
+        "document_date": "2026-04-06",
+        "currency": "USD",
+        "subtotal": "184.04",
+        "tax": "14.72",
+        "total": "198.76",
+        "line_items": [
+          {
+            "sku": "C5-02-00",
+            "description": "Copper assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 12.02,
+            "line_total": 48.08
+          },
+          {
+            "sku": "C5-02-01",
+            "description": "Copper assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.24,
+            "line_total": 61.2
+          },
+          {
+            "sku": "C5-02-02",
+            "description": "Copper assembly module 3 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.46,
+            "line_total": 74.76
+          }
+        ]
+      }
+    },
+    {
+      "id": "68652fd3ee6ad5ab",
+      "path": "c5_family_02/goods_receipt_02_02.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_02",
+      "table_style": "classic",
+      "supplier_name": "Copper Creek Tooling",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Copper Creek Tooling",
+        "document_number": "C5-GRN-0002-02",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-04-07",
+        "currency": "USD",
+        "subtotal": "109.28",
+        "tax": "8.74",
+        "total": "118.02",
+        "line_items": [
+          {
+            "sku": "C5-02-00",
+            "description": "Copper assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 12.02,
+            "line_total": 48.08
+          },
+          {
+            "sku": "C5-02-01",
+            "description": "Copper assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.24,
+            "line_total": 61.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "390cd214d0096062",
+      "path": "c5_family_02/invoice_02_03.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_02",
+      "table_style": "pipe",
+      "supplier_name": "Copper Creek Tooling",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Copper Creek Tooling",
+        "document_number": "C5-INV-0002-03",
+        "invoice_number": "C5-INV-0002-03",
+        "po_reference": "C5-PO-0002",
+        "document_date": "2026-04-08",
+        "currency": "USD",
+        "subtotal": "184.04",
+        "tax": "14.72",
+        "total": "198.76",
+        "line_items": [
+          {
+            "sku": "C5-02-00",
+            "description": "Copper assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 12.02,
+            "line_total": 48.08
+          },
+          {
+            "sku": "C5-02-01",
+            "description": "Copper assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.24,
+            "line_total": 61.2
+          },
+          {
+            "sku": "C5-02-02",
+            "description": "Copper assembly module 3 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.46,
+            "line_total": 74.76
+          }
+        ]
+      }
+    },
+    {
+      "id": "227f7d103cbeca08",
+      "path": "c5_family_02/purchase_order_02_04.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_02",
+      "table_style": "classic",
+      "supplier_name": "Copper Creek Tooling",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Copper Creek Tooling",
+        "document_number": "C5-PO-0002",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0002",
+        "document_date": "2026-04-09",
+        "currency": "USD",
+        "subtotal": "109.28",
+        "tax": "8.74",
+        "total": "118.02",
+        "line_items": [
+          {
+            "sku": "C5-02-00",
+            "description": "Copper assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 12.02,
+            "line_total": 48.08
+          },
+          {
+            "sku": "C5-02-01",
+            "description": "Copper assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.24,
+            "line_total": 61.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "adcc6a88dbfbd9a1",
+      "path": "c5_family_02/goods_receipt_02_05.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_02",
+      "table_style": "pipe",
+      "supplier_name": "Copper Creek Tooling",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Copper Creek Tooling",
+        "document_number": "C5-GRN-0002-05",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-04-10",
+        "currency": "USD",
+        "subtotal": "184.04",
+        "tax": "14.72",
+        "total": "198.76",
+        "line_items": [
+          {
+            "sku": "C5-02-00",
+            "description": "Copper assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 12.02,
+            "line_total": 48.08
+          },
+          {
+            "sku": "C5-02-01",
+            "description": "Copper assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.24,
+            "line_total": 61.2
+          },
+          {
+            "sku": "C5-02-02",
+            "description": "Copper assembly module 3 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.46,
+            "line_total": 74.76
+          }
+        ]
+      }
+    },
+    {
+      "id": "eb676ceafbc282c5",
+      "path": "c5_family_02/invoice_02_06.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_02",
+      "table_style": "classic",
+      "supplier_name": "Copper Creek Tooling",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Copper Creek Tooling",
+        "document_number": "C5-INV-0002-06",
+        "invoice_number": "C5-INV-0002-06",
+        "po_reference": "C5-PO-0002",
+        "document_date": "2026-04-11",
+        "currency": "USD",
+        "subtotal": "109.28",
+        "tax": "8.74",
+        "total": "118.02",
+        "line_items": [
+          {
+            "sku": "C5-02-00",
+            "description": "Copper assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 12.02,
+            "line_total": 48.08
+          },
+          {
+            "sku": "C5-02-01",
+            "description": "Copper assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.24,
+            "line_total": 61.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "d379cbb6d7c924b6",
+      "path": "c5_family_02/purchase_order_02_07.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_02",
+      "table_style": "pipe",
+      "supplier_name": "Copper Creek Tooling",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Copper Creek Tooling",
+        "document_number": "C5-PO-0002",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0002",
+        "document_date": "2026-04-12",
+        "currency": "USD",
+        "subtotal": "184.04",
+        "tax": "14.72",
+        "total": "198.76",
+        "line_items": [
+          {
+            "sku": "C5-02-00",
+            "description": "Copper assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 12.02,
+            "line_total": 48.08
+          },
+          {
+            "sku": "C5-02-01",
+            "description": "Copper assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.24,
+            "line_total": 61.2
+          },
+          {
+            "sku": "C5-02-02",
+            "description": "Copper assembly module 3 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.46,
+            "line_total": 74.76
+          }
+        ]
+      }
+    },
+    {
+      "id": "242aa5a3ca087b87",
+      "path": "c5_family_02/goods_receipt_02_08.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_02",
+      "table_style": "classic",
+      "supplier_name": "Copper Creek Tooling",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Copper Creek Tooling",
+        "document_number": "C5-GRN-0002-08",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-04-13",
+        "currency": "USD",
+        "subtotal": "109.28",
+        "tax": "8.74",
+        "total": "118.02",
+        "line_items": [
+          {
+            "sku": "C5-02-00",
+            "description": "Copper assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 12.02,
+            "line_total": 48.08
+          },
+          {
+            "sku": "C5-02-01",
+            "description": "Copper assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.24,
+            "line_total": 61.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "45376d1ff9b12241",
+      "path": "c5_family_02/invoice_02_09.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_02",
+      "table_style": "pipe",
+      "supplier_name": "Copper Creek Tooling",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan",
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Copper Creek Tooling",
+        "document_number": "C5-INV-0002-09",
+        "invoice_number": "C5-INV-0002-09",
+        "po_reference": "C5-PO-0002",
+        "document_date": "2026-04-14",
+        "currency": "USD",
+        "subtotal": "184.04",
+        "tax": "14.72",
+        "total": "198.76",
+        "line_items": [
+          {
+            "sku": "C5-02-00",
+            "description": "Copper assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 12.02,
+            "line_total": 48.08
+          },
+          {
+            "sku": "C5-02-01",
+            "description": "Copper assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.24,
+            "line_total": 61.2
+          },
+          {
+            "sku": "C5-02-02",
+            "description": "Copper assembly module 3 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.46,
+            "line_total": 74.76
+          }
+        ]
+      }
+    },
+    {
+      "id": "57f5a8c1c86a061c",
+      "path": "c5_family_03/invoice_03_00.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_03",
+      "table_style": "classic",
+      "supplier_name": "Aster Transit Parts",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Aster Transit Parts",
+        "document_number": "C5-INV-0003-00",
+        "invoice_number": "C5-INV-0003-00",
+        "po_reference": "C5-PO-0003",
+        "document_date": "2026-05-05",
+        "currency": "USD",
+        "subtotal": "138.05",
+        "tax": "11.04",
+        "total": "149.09",
+        "line_items": [
+          {
+            "sku": "C5-03-00",
+            "description": "Aster assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.43,
+            "line_total": 62.15
+          },
+          {
+            "sku": "C5-03-01",
+            "description": "Aster assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.65,
+            "line_total": 75.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "2f74139553d88162",
+      "path": "c5_family_03/purchase_order_03_01.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_03",
+      "table_style": "pipe",
+      "supplier_name": "Aster Transit Parts",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Aster Transit Parts",
+        "document_number": "C5-PO-0003",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0003",
+        "document_date": "2026-05-06",
+        "currency": "USD",
+        "subtotal": "163.79",
+        "tax": "13.10",
+        "total": "176.89",
+        "line_items": [
+          {
+            "sku": "C5-03-00",
+            "description": "Aster assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.43,
+            "line_total": 62.15
+          },
+          {
+            "sku": "C5-03-01",
+            "description": "Aster assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.65,
+            "line_total": 75.9
+          },
+          {
+            "sku": "C5-03-02",
+            "description": "Aster assembly module 3 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 12.87,
+            "line_total": 25.74
+          }
+        ]
+      }
+    },
+    {
+      "id": "921d7c3258e6b868",
+      "path": "c5_family_03/goods_receipt_03_02.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_03",
+      "table_style": "classic",
+      "supplier_name": "Aster Transit Parts",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Aster Transit Parts",
+        "document_number": "C5-GRN-0003-02",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-05-07",
+        "currency": "USD",
+        "subtotal": "138.05",
+        "tax": "11.04",
+        "total": "149.09",
+        "line_items": [
+          {
+            "sku": "C5-03-00",
+            "description": "Aster assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.43,
+            "line_total": 62.15
+          },
+          {
+            "sku": "C5-03-01",
+            "description": "Aster assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.65,
+            "line_total": 75.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "1df69bc46d359aa3",
+      "path": "c5_family_03/invoice_03_03.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_03",
+      "table_style": "pipe",
+      "supplier_name": "Aster Transit Parts",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Aster Transit Parts",
+        "document_number": "C5-INV-0003-03",
+        "invoice_number": "C5-INV-0003-03",
+        "po_reference": "C5-PO-0003",
+        "document_date": "2026-05-08",
+        "currency": "USD",
+        "subtotal": "163.79",
+        "tax": "13.10",
+        "total": "176.89",
+        "line_items": [
+          {
+            "sku": "C5-03-00",
+            "description": "Aster assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.43,
+            "line_total": 62.15
+          },
+          {
+            "sku": "C5-03-01",
+            "description": "Aster assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.65,
+            "line_total": 75.9
+          },
+          {
+            "sku": "C5-03-02",
+            "description": "Aster assembly module 3 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 12.87,
+            "line_total": 25.74
+          }
+        ]
+      }
+    },
+    {
+      "id": "5d30aa4552918deb",
+      "path": "c5_family_03/purchase_order_03_04.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_03",
+      "table_style": "classic",
+      "supplier_name": "Aster Transit Parts",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Aster Transit Parts",
+        "document_number": "C5-PO-0003",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0003",
+        "document_date": "2026-05-09",
+        "currency": "USD",
+        "subtotal": "138.05",
+        "tax": "11.04",
+        "total": "149.09",
+        "line_items": [
+          {
+            "sku": "C5-03-00",
+            "description": "Aster assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.43,
+            "line_total": 62.15
+          },
+          {
+            "sku": "C5-03-01",
+            "description": "Aster assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.65,
+            "line_total": 75.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "27a4c3ce4b4722c3",
+      "path": "c5_family_03/goods_receipt_03_05.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_03",
+      "table_style": "pipe",
+      "supplier_name": "Aster Transit Parts",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Aster Transit Parts",
+        "document_number": "C5-GRN-0003-05",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-05-10",
+        "currency": "USD",
+        "subtotal": "163.79",
+        "tax": "13.10",
+        "total": "176.89",
+        "line_items": [
+          {
+            "sku": "C5-03-00",
+            "description": "Aster assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.43,
+            "line_total": 62.15
+          },
+          {
+            "sku": "C5-03-01",
+            "description": "Aster assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.65,
+            "line_total": 75.9
+          },
+          {
+            "sku": "C5-03-02",
+            "description": "Aster assembly module 3 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 12.87,
+            "line_total": 25.74
+          }
+        ]
+      }
+    },
+    {
+      "id": "ed3d02e83d433e2d",
+      "path": "c5_family_03/invoice_03_06.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_03",
+      "table_style": "classic",
+      "supplier_name": "Aster Transit Parts",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Aster Transit Parts",
+        "document_number": "C5-INV-0003-06",
+        "invoice_number": "C5-INV-0003-06",
+        "po_reference": "C5-PO-0003",
+        "document_date": "2026-05-11",
+        "currency": "USD",
+        "subtotal": "138.05",
+        "tax": "11.04",
+        "total": "149.09",
+        "line_items": [
+          {
+            "sku": "C5-03-00",
+            "description": "Aster assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.43,
+            "line_total": 62.15
+          },
+          {
+            "sku": "C5-03-01",
+            "description": "Aster assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.65,
+            "line_total": 75.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "8888d95bddf14964",
+      "path": "c5_family_03/purchase_order_03_07.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_03",
+      "table_style": "pipe",
+      "supplier_name": "Aster Transit Parts",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Aster Transit Parts",
+        "document_number": "C5-PO-0003",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0003",
+        "document_date": "2026-05-12",
+        "currency": "USD",
+        "subtotal": "163.79",
+        "tax": "13.10",
+        "total": "176.89",
+        "line_items": [
+          {
+            "sku": "C5-03-00",
+            "description": "Aster assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.43,
+            "line_total": 62.15
+          },
+          {
+            "sku": "C5-03-01",
+            "description": "Aster assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.65,
+            "line_total": 75.9
+          },
+          {
+            "sku": "C5-03-02",
+            "description": "Aster assembly module 3 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 12.87,
+            "line_total": 25.74
+          }
+        ]
+      }
+    },
+    {
+      "id": "2105e0df80fe8cd1",
+      "path": "c5_family_03/goods_receipt_03_08.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_03",
+      "table_style": "classic",
+      "supplier_name": "Aster Transit Parts",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Aster Transit Parts",
+        "document_number": "C5-GRN-0003-08",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-05-13",
+        "currency": "USD",
+        "subtotal": "138.05",
+        "tax": "11.04",
+        "total": "149.09",
+        "line_items": [
+          {
+            "sku": "C5-03-00",
+            "description": "Aster assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.43,
+            "line_total": 62.15
+          },
+          {
+            "sku": "C5-03-01",
+            "description": "Aster assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.65,
+            "line_total": 75.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "81b05bbb08a0fce9",
+      "path": "c5_family_03/invoice_03_09.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_03",
+      "table_style": "pipe",
+      "supplier_name": "Aster Transit Parts",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan",
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Aster Transit Parts",
+        "document_number": "C5-INV-0003-09",
+        "invoice_number": "C5-INV-0003-09",
+        "po_reference": "C5-PO-0003",
+        "document_date": "2026-05-14",
+        "currency": "USD",
+        "subtotal": "163.79",
+        "tax": "13.10",
+        "total": "176.89",
+        "line_items": [
+          {
+            "sku": "C5-03-00",
+            "description": "Aster assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 12.43,
+            "line_total": 62.15
+          },
+          {
+            "sku": "C5-03-01",
+            "description": "Aster assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.65,
+            "line_total": 75.9
+          },
+          {
+            "sku": "C5-03-02",
+            "description": "Aster assembly module 3 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 12.87,
+            "line_total": 25.74
+          }
+        ]
+      }
+    },
+    {
+      "id": "f25b0c8db50b5f58",
+      "path": "c5_family_04/invoice_04_00.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_04",
+      "table_style": "classic",
+      "supplier_name": "NexGen Laboratory Co",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "NexGen Laboratory Co",
+        "document_number": "C5-INV-0004-00",
+        "invoice_number": "C5-INV-0004-00",
+        "po_reference": "C5-PO-0004",
+        "document_date": "2026-06-05",
+        "currency": "USD",
+        "subtotal": "103.16",
+        "tax": "8.25",
+        "total": "111.41",
+        "line_items": [
+          {
+            "sku": "C5-04-00",
+            "description": "NexGen assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.84,
+            "line_total": 77.04
+          },
+          {
+            "sku": "C5-04-01",
+            "description": "NexGen assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.06,
+            "line_total": 26.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "143adbd9dc0bb3a6",
+      "path": "c5_family_04/purchase_order_04_01.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_04",
+      "table_style": "pipe",
+      "supplier_name": "NexGen Laboratory Co",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "NexGen Laboratory Co",
+        "document_number": "C5-PO-0004",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0004",
+        "document_date": "2026-06-06",
+        "currency": "USD",
+        "subtotal": "143.00",
+        "tax": "11.44",
+        "total": "154.44",
+        "line_items": [
+          {
+            "sku": "C5-04-00",
+            "description": "NexGen assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.84,
+            "line_total": 77.04
+          },
+          {
+            "sku": "C5-04-01",
+            "description": "NexGen assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.06,
+            "line_total": 26.12
+          },
+          {
+            "sku": "C5-04-02",
+            "description": "NexGen assembly module 3 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.28,
+            "line_total": 39.84
+          }
+        ]
+      }
+    },
+    {
+      "id": "969af010b2ff5804",
+      "path": "c5_family_04/goods_receipt_04_02.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_04",
+      "table_style": "classic",
+      "supplier_name": "NexGen Laboratory Co",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "NexGen Laboratory Co",
+        "document_number": "C5-GRN-0004-02",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-06-07",
+        "currency": "USD",
+        "subtotal": "103.16",
+        "tax": "8.25",
+        "total": "111.41",
+        "line_items": [
+          {
+            "sku": "C5-04-00",
+            "description": "NexGen assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.84,
+            "line_total": 77.04
+          },
+          {
+            "sku": "C5-04-01",
+            "description": "NexGen assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.06,
+            "line_total": 26.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "75ee55a6275f00b4",
+      "path": "c5_family_04/invoice_04_03.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_04",
+      "table_style": "pipe",
+      "supplier_name": "NexGen Laboratory Co",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "NexGen Laboratory Co",
+        "document_number": "C5-INV-0004-03",
+        "invoice_number": "C5-INV-0004-03",
+        "po_reference": "C5-PO-0004",
+        "document_date": "2026-06-08",
+        "currency": "USD",
+        "subtotal": "143.00",
+        "tax": "11.44",
+        "total": "154.44",
+        "line_items": [
+          {
+            "sku": "C5-04-00",
+            "description": "NexGen assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.84,
+            "line_total": 77.04
+          },
+          {
+            "sku": "C5-04-01",
+            "description": "NexGen assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.06,
+            "line_total": 26.12
+          },
+          {
+            "sku": "C5-04-02",
+            "description": "NexGen assembly module 3 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.28,
+            "line_total": 39.84
+          }
+        ]
+      }
+    },
+    {
+      "id": "eda28bf2da5d177c",
+      "path": "c5_family_04/purchase_order_04_04.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_04",
+      "table_style": "classic",
+      "supplier_name": "NexGen Laboratory Co",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "NexGen Laboratory Co",
+        "document_number": "C5-PO-0004",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0004",
+        "document_date": "2026-06-09",
+        "currency": "USD",
+        "subtotal": "103.16",
+        "tax": "8.25",
+        "total": "111.41",
+        "line_items": [
+          {
+            "sku": "C5-04-00",
+            "description": "NexGen assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.84,
+            "line_total": 77.04
+          },
+          {
+            "sku": "C5-04-01",
+            "description": "NexGen assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.06,
+            "line_total": 26.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "d7cf34f59fcd3e57",
+      "path": "c5_family_04/goods_receipt_04_05.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_04",
+      "table_style": "pipe",
+      "supplier_name": "NexGen Laboratory Co",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "NexGen Laboratory Co",
+        "document_number": "C5-GRN-0004-05",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-06-10",
+        "currency": "USD",
+        "subtotal": "143.00",
+        "tax": "11.44",
+        "total": "154.44",
+        "line_items": [
+          {
+            "sku": "C5-04-00",
+            "description": "NexGen assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.84,
+            "line_total": 77.04
+          },
+          {
+            "sku": "C5-04-01",
+            "description": "NexGen assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.06,
+            "line_total": 26.12
+          },
+          {
+            "sku": "C5-04-02",
+            "description": "NexGen assembly module 3 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.28,
+            "line_total": 39.84
+          }
+        ]
+      }
+    },
+    {
+      "id": "a247ea31770aea16",
+      "path": "c5_family_04/invoice_04_06.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_04",
+      "table_style": "classic",
+      "supplier_name": "NexGen Laboratory Co",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "NexGen Laboratory Co",
+        "document_number": "C5-INV-0004-06",
+        "invoice_number": "C5-INV-0004-06",
+        "po_reference": "C5-PO-0004",
+        "document_date": "2026-06-11",
+        "currency": "USD",
+        "subtotal": "103.16",
+        "tax": "8.25",
+        "total": "111.41",
+        "line_items": [
+          {
+            "sku": "C5-04-00",
+            "description": "NexGen assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.84,
+            "line_total": 77.04
+          },
+          {
+            "sku": "C5-04-01",
+            "description": "NexGen assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.06,
+            "line_total": 26.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "bc00dbf09651afc0",
+      "path": "c5_family_04/purchase_order_04_07.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_04",
+      "table_style": "pipe",
+      "supplier_name": "NexGen Laboratory Co",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "NexGen Laboratory Co",
+        "document_number": "C5-PO-0004",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0004",
+        "document_date": "2026-06-12",
+        "currency": "USD",
+        "subtotal": "143.00",
+        "tax": "11.44",
+        "total": "154.44",
+        "line_items": [
+          {
+            "sku": "C5-04-00",
+            "description": "NexGen assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.84,
+            "line_total": 77.04
+          },
+          {
+            "sku": "C5-04-01",
+            "description": "NexGen assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.06,
+            "line_total": 26.12
+          },
+          {
+            "sku": "C5-04-02",
+            "description": "NexGen assembly module 3 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.28,
+            "line_total": 39.84
+          }
+        ]
+      }
+    },
+    {
+      "id": "29b112f030ba35ce",
+      "path": "c5_family_04/goods_receipt_04_08.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_04",
+      "table_style": "classic",
+      "supplier_name": "NexGen Laboratory Co",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "NexGen Laboratory Co",
+        "document_number": "C5-GRN-0004-08",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-06-13",
+        "currency": "USD",
+        "subtotal": "103.16",
+        "tax": "8.25",
+        "total": "111.41",
+        "line_items": [
+          {
+            "sku": "C5-04-00",
+            "description": "NexGen assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.84,
+            "line_total": 77.04
+          },
+          {
+            "sku": "C5-04-01",
+            "description": "NexGen assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.06,
+            "line_total": 26.12
+          }
+        ]
+      }
+    },
+    {
+      "id": "7ff6cb4fd096fe0c",
+      "path": "c5_family_04/invoice_04_09.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_04",
+      "table_style": "pipe",
+      "supplier_name": "NexGen Laboratory Co",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan",
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "NexGen Laboratory Co",
+        "document_number": "C5-INV-0004-09",
+        "invoice_number": "C5-INV-0004-09",
+        "po_reference": "C5-PO-0004",
+        "document_date": "2026-06-14",
+        "currency": "USD",
+        "subtotal": "143.00",
+        "tax": "11.44",
+        "total": "154.44",
+        "line_items": [
+          {
+            "sku": "C5-04-00",
+            "description": "NexGen assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 12.84,
+            "line_total": 77.04
+          },
+          {
+            "sku": "C5-04-01",
+            "description": "NexGen assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.06,
+            "line_total": 26.12
+          },
+          {
+            "sku": "C5-04-02",
+            "description": "NexGen assembly module 3 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.28,
+            "line_total": 39.84
+          }
+        ]
+      }
+    },
+    {
+      "id": "4f14e0c7de26d48f",
+      "path": "c5_family_05/invoice_05_00.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_05",
+      "table_style": "classic",
+      "supplier_name": "Red Mesa Fabricators",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Red Mesa Fabricators",
+        "document_number": "C5-INV-0005-00",
+        "invoice_number": "C5-INV-0005-00",
+        "po_reference": "C5-PO-0005",
+        "document_date": "2026-07-05",
+        "currency": "USD",
+        "subtotal": "66.91",
+        "tax": "5.35",
+        "total": "72.26",
+        "line_items": [
+          {
+            "sku": "C5-05-00",
+            "description": "Red assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.25,
+            "line_total": 26.5
+          },
+          {
+            "sku": "C5-05-01",
+            "description": "Red assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.47,
+            "line_total": 40.41
+          }
+        ]
+      }
+    },
+    {
+      "id": "d8ce68182b72c798",
+      "path": "c5_family_05/purchase_order_05_01.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_05",
+      "table_style": "pipe",
+      "supplier_name": "Red Mesa Fabricators",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Red Mesa Fabricators",
+        "document_number": "C5-PO-0005",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0005",
+        "document_date": "2026-07-06",
+        "currency": "USD",
+        "subtotal": "121.67",
+        "tax": "9.73",
+        "total": "131.40",
+        "line_items": [
+          {
+            "sku": "C5-05-00",
+            "description": "Red assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.25,
+            "line_total": 26.5
+          },
+          {
+            "sku": "C5-05-01",
+            "description": "Red assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.47,
+            "line_total": 40.41
+          },
+          {
+            "sku": "C5-05-02",
+            "description": "Red assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.69,
+            "line_total": 54.76
+          }
+        ]
+      }
+    },
+    {
+      "id": "087958cf00e57b86",
+      "path": "c5_family_05/goods_receipt_05_02.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_05",
+      "table_style": "classic",
+      "supplier_name": "Red Mesa Fabricators",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Red Mesa Fabricators",
+        "document_number": "C5-GRN-0005-02",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-07-07",
+        "currency": "USD",
+        "subtotal": "66.91",
+        "tax": "5.35",
+        "total": "72.26",
+        "line_items": [
+          {
+            "sku": "C5-05-00",
+            "description": "Red assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.25,
+            "line_total": 26.5
+          },
+          {
+            "sku": "C5-05-01",
+            "description": "Red assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.47,
+            "line_total": 40.41
+          }
+        ]
+      }
+    },
+    {
+      "id": "5b2daad2a0b0f442",
+      "path": "c5_family_05/invoice_05_03.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_05",
+      "table_style": "pipe",
+      "supplier_name": "Red Mesa Fabricators",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Red Mesa Fabricators",
+        "document_number": "C5-INV-0005-03",
+        "invoice_number": "C5-INV-0005-03",
+        "po_reference": "C5-PO-0005",
+        "document_date": "2026-07-08",
+        "currency": "USD",
+        "subtotal": "121.67",
+        "tax": "9.73",
+        "total": "131.40",
+        "line_items": [
+          {
+            "sku": "C5-05-00",
+            "description": "Red assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.25,
+            "line_total": 26.5
+          },
+          {
+            "sku": "C5-05-01",
+            "description": "Red assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.47,
+            "line_total": 40.41
+          },
+          {
+            "sku": "C5-05-02",
+            "description": "Red assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.69,
+            "line_total": 54.76
+          }
+        ]
+      }
+    },
+    {
+      "id": "7fa8a10989e391e2",
+      "path": "c5_family_05/purchase_order_05_04.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_05",
+      "table_style": "classic",
+      "supplier_name": "Red Mesa Fabricators",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Red Mesa Fabricators",
+        "document_number": "C5-PO-0005",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0005",
+        "document_date": "2026-07-09",
+        "currency": "USD",
+        "subtotal": "66.91",
+        "tax": "5.35",
+        "total": "72.26",
+        "line_items": [
+          {
+            "sku": "C5-05-00",
+            "description": "Red assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.25,
+            "line_total": 26.5
+          },
+          {
+            "sku": "C5-05-01",
+            "description": "Red assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.47,
+            "line_total": 40.41
+          }
+        ]
+      }
+    },
+    {
+      "id": "47abec0c40553f91",
+      "path": "c5_family_05/goods_receipt_05_05.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_05",
+      "table_style": "pipe",
+      "supplier_name": "Red Mesa Fabricators",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Red Mesa Fabricators",
+        "document_number": "C5-GRN-0005-05",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-07-10",
+        "currency": "USD",
+        "subtotal": "121.67",
+        "tax": "9.73",
+        "total": "131.40",
+        "line_items": [
+          {
+            "sku": "C5-05-00",
+            "description": "Red assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.25,
+            "line_total": 26.5
+          },
+          {
+            "sku": "C5-05-01",
+            "description": "Red assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.47,
+            "line_total": 40.41
+          },
+          {
+            "sku": "C5-05-02",
+            "description": "Red assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.69,
+            "line_total": 54.76
+          }
+        ]
+      }
+    },
+    {
+      "id": "27eb28f09f016388",
+      "path": "c5_family_05/invoice_05_06.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_05",
+      "table_style": "classic",
+      "supplier_name": "Red Mesa Fabricators",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Red Mesa Fabricators",
+        "document_number": "C5-INV-0005-06",
+        "invoice_number": "C5-INV-0005-06",
+        "po_reference": "C5-PO-0005",
+        "document_date": "2026-07-11",
+        "currency": "USD",
+        "subtotal": "66.91",
+        "tax": "5.35",
+        "total": "72.26",
+        "line_items": [
+          {
+            "sku": "C5-05-00",
+            "description": "Red assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.25,
+            "line_total": 26.5
+          },
+          {
+            "sku": "C5-05-01",
+            "description": "Red assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.47,
+            "line_total": 40.41
+          }
+        ]
+      }
+    },
+    {
+      "id": "e3fb4125695fbaaf",
+      "path": "c5_family_05/purchase_order_05_07.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_05",
+      "table_style": "pipe",
+      "supplier_name": "Red Mesa Fabricators",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Red Mesa Fabricators",
+        "document_number": "C5-PO-0005",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0005",
+        "document_date": "2026-07-12",
+        "currency": "USD",
+        "subtotal": "121.67",
+        "tax": "9.73",
+        "total": "131.40",
+        "line_items": [
+          {
+            "sku": "C5-05-00",
+            "description": "Red assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.25,
+            "line_total": 26.5
+          },
+          {
+            "sku": "C5-05-01",
+            "description": "Red assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.47,
+            "line_total": 40.41
+          },
+          {
+            "sku": "C5-05-02",
+            "description": "Red assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.69,
+            "line_total": 54.76
+          }
+        ]
+      }
+    },
+    {
+      "id": "0b1e28de246f5dbc",
+      "path": "c5_family_05/goods_receipt_05_08.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_05",
+      "table_style": "classic",
+      "supplier_name": "Red Mesa Fabricators",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Red Mesa Fabricators",
+        "document_number": "C5-GRN-0005-08",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-07-13",
+        "currency": "USD",
+        "subtotal": "66.91",
+        "tax": "5.35",
+        "total": "72.26",
+        "line_items": [
+          {
+            "sku": "C5-05-00",
+            "description": "Red assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.25,
+            "line_total": 26.5
+          },
+          {
+            "sku": "C5-05-01",
+            "description": "Red assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.47,
+            "line_total": 40.41
+          }
+        ]
+      }
+    },
+    {
+      "id": "3b53174502eb9437",
+      "path": "c5_family_05/invoice_05_09.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_05",
+      "table_style": "pipe",
+      "supplier_name": "Red Mesa Fabricators",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan",
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Red Mesa Fabricators",
+        "document_number": "C5-INV-0005-09",
+        "invoice_number": "C5-INV-0005-09",
+        "po_reference": "C5-PO-0005",
+        "document_date": "2026-07-14",
+        "currency": "USD",
+        "subtotal": "121.67",
+        "tax": "9.73",
+        "total": "131.40",
+        "line_items": [
+          {
+            "sku": "C5-05-00",
+            "description": "Red assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 13.25,
+            "line_total": 26.5
+          },
+          {
+            "sku": "C5-05-01",
+            "description": "Red assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.47,
+            "line_total": 40.41
+          },
+          {
+            "sku": "C5-05-02",
+            "description": "Red assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.69,
+            "line_total": 54.76
+          }
+        ]
+      }
+    },
+    {
+      "id": "d29c608860b9f258",
+      "path": "c5_family_06/invoice_06_00.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_06",
+      "table_style": "classic",
+      "supplier_name": "Polar Hearth Foods",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Polar Hearth Foods",
+        "document_number": "C5-INV-0006-00",
+        "invoice_number": "C5-INV-0006-00",
+        "po_reference": "C5-PO-0006",
+        "document_date": "2026-08-05",
+        "currency": "USD",
+        "subtotal": "96.50",
+        "tax": "7.72",
+        "total": "104.22",
+        "line_items": [
+          {
+            "sku": "C5-06-00",
+            "description": "Polar assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.66,
+            "line_total": 40.98
+          },
+          {
+            "sku": "C5-06-01",
+            "description": "Polar assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.88,
+            "line_total": 55.52
+          }
+        ]
+      }
+    },
+    {
+      "id": "ba7b994e1b224304",
+      "path": "c5_family_06/purchase_order_06_01.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_06",
+      "table_style": "pipe",
+      "supplier_name": "Polar Hearth Foods",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Polar Hearth Foods",
+        "document_number": "C5-PO-0006",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0006",
+        "document_date": "2026-08-06",
+        "currency": "USD",
+        "subtotal": "167.00",
+        "tax": "13.36",
+        "total": "180.36",
+        "line_items": [
+          {
+            "sku": "C5-06-00",
+            "description": "Polar assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.66,
+            "line_total": 40.98
+          },
+          {
+            "sku": "C5-06-01",
+            "description": "Polar assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.88,
+            "line_total": 55.52
+          },
+          {
+            "sku": "C5-06-02",
+            "description": "Polar assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.1,
+            "line_total": 70.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "c08ec7c1a62e059c",
+      "path": "c5_family_06/goods_receipt_06_02.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_06",
+      "table_style": "classic",
+      "supplier_name": "Polar Hearth Foods",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Polar Hearth Foods",
+        "document_number": "C5-GRN-0006-02",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-08-07",
+        "currency": "USD",
+        "subtotal": "96.50",
+        "tax": "7.72",
+        "total": "104.22",
+        "line_items": [
+          {
+            "sku": "C5-06-00",
+            "description": "Polar assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.66,
+            "line_total": 40.98
+          },
+          {
+            "sku": "C5-06-01",
+            "description": "Polar assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.88,
+            "line_total": 55.52
+          }
+        ]
+      }
+    },
+    {
+      "id": "a555705ae9251552",
+      "path": "c5_family_06/invoice_06_03.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_06",
+      "table_style": "pipe",
+      "supplier_name": "Polar Hearth Foods",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Polar Hearth Foods",
+        "document_number": "C5-INV-0006-03",
+        "invoice_number": "C5-INV-0006-03",
+        "po_reference": "C5-PO-0006",
+        "document_date": "2026-08-08",
+        "currency": "USD",
+        "subtotal": "167.00",
+        "tax": "13.36",
+        "total": "180.36",
+        "line_items": [
+          {
+            "sku": "C5-06-00",
+            "description": "Polar assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.66,
+            "line_total": 40.98
+          },
+          {
+            "sku": "C5-06-01",
+            "description": "Polar assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.88,
+            "line_total": 55.52
+          },
+          {
+            "sku": "C5-06-02",
+            "description": "Polar assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.1,
+            "line_total": 70.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "7426c14b5fe22e60",
+      "path": "c5_family_06/purchase_order_06_04.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_06",
+      "table_style": "classic",
+      "supplier_name": "Polar Hearth Foods",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Polar Hearth Foods",
+        "document_number": "C5-PO-0006",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0006",
+        "document_date": "2026-08-09",
+        "currency": "USD",
+        "subtotal": "96.50",
+        "tax": "7.72",
+        "total": "104.22",
+        "line_items": [
+          {
+            "sku": "C5-06-00",
+            "description": "Polar assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.66,
+            "line_total": 40.98
+          },
+          {
+            "sku": "C5-06-01",
+            "description": "Polar assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.88,
+            "line_total": 55.52
+          }
+        ]
+      }
+    },
+    {
+      "id": "11d64f1b39a30dc2",
+      "path": "c5_family_06/goods_receipt_06_05.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_06",
+      "table_style": "pipe",
+      "supplier_name": "Polar Hearth Foods",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Polar Hearth Foods",
+        "document_number": "C5-GRN-0006-05",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-08-10",
+        "currency": "USD",
+        "subtotal": "167.00",
+        "tax": "13.36",
+        "total": "180.36",
+        "line_items": [
+          {
+            "sku": "C5-06-00",
+            "description": "Polar assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.66,
+            "line_total": 40.98
+          },
+          {
+            "sku": "C5-06-01",
+            "description": "Polar assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.88,
+            "line_total": 55.52
+          },
+          {
+            "sku": "C5-06-02",
+            "description": "Polar assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.1,
+            "line_total": 70.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "8a4405722ca52887",
+      "path": "c5_family_06/invoice_06_06.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_06",
+      "table_style": "classic",
+      "supplier_name": "Polar Hearth Foods",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Polar Hearth Foods",
+        "document_number": "C5-INV-0006-06",
+        "invoice_number": "C5-INV-0006-06",
+        "po_reference": "C5-PO-0006",
+        "document_date": "2026-08-11",
+        "currency": "USD",
+        "subtotal": "96.50",
+        "tax": "7.72",
+        "total": "104.22",
+        "line_items": [
+          {
+            "sku": "C5-06-00",
+            "description": "Polar assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.66,
+            "line_total": 40.98
+          },
+          {
+            "sku": "C5-06-01",
+            "description": "Polar assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.88,
+            "line_total": 55.52
+          }
+        ]
+      }
+    },
+    {
+      "id": "ee7b272abf1f25c2",
+      "path": "c5_family_06/purchase_order_06_07.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_06",
+      "table_style": "pipe",
+      "supplier_name": "Polar Hearth Foods",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Polar Hearth Foods",
+        "document_number": "C5-PO-0006",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0006",
+        "document_date": "2026-08-12",
+        "currency": "USD",
+        "subtotal": "167.00",
+        "tax": "13.36",
+        "total": "180.36",
+        "line_items": [
+          {
+            "sku": "C5-06-00",
+            "description": "Polar assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.66,
+            "line_total": 40.98
+          },
+          {
+            "sku": "C5-06-01",
+            "description": "Polar assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.88,
+            "line_total": 55.52
+          },
+          {
+            "sku": "C5-06-02",
+            "description": "Polar assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.1,
+            "line_total": 70.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "6735ee2db067aee3",
+      "path": "c5_family_06/goods_receipt_06_08.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_06",
+      "table_style": "classic",
+      "supplier_name": "Polar Hearth Foods",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Polar Hearth Foods",
+        "document_number": "C5-GRN-0006-08",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-08-13",
+        "currency": "USD",
+        "subtotal": "96.50",
+        "tax": "7.72",
+        "total": "104.22",
+        "line_items": [
+          {
+            "sku": "C5-06-00",
+            "description": "Polar assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.66,
+            "line_total": 40.98
+          },
+          {
+            "sku": "C5-06-01",
+            "description": "Polar assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.88,
+            "line_total": 55.52
+          }
+        ]
+      }
+    },
+    {
+      "id": "8f74e29898523754",
+      "path": "c5_family_06/invoice_06_09.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_06",
+      "table_style": "pipe",
+      "supplier_name": "Polar Hearth Foods",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan",
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Polar Hearth Foods",
+        "document_number": "C5-INV-0006-09",
+        "invoice_number": "C5-INV-0006-09",
+        "po_reference": "C5-PO-0006",
+        "document_date": "2026-08-14",
+        "currency": "USD",
+        "subtotal": "167.00",
+        "tax": "13.36",
+        "total": "180.36",
+        "line_items": [
+          {
+            "sku": "C5-06-00",
+            "description": "Polar assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 13.66,
+            "line_total": 40.98
+          },
+          {
+            "sku": "C5-06-01",
+            "description": "Polar assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 13.88,
+            "line_total": 55.52
+          },
+          {
+            "sku": "C5-06-02",
+            "description": "Polar assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.1,
+            "line_total": 70.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "9d86bdd1e389dfbf",
+      "path": "c5_family_07/invoice_07_00.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_07",
+      "table_style": "classic",
+      "supplier_name": "Signal Peak Controls",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Signal Peak Controls",
+        "document_number": "C5-INV-0007-00",
+        "invoice_number": "C5-INV-0007-00",
+        "po_reference": "C5-PO-0007",
+        "document_date": "2026-09-05",
+        "currency": "USD",
+        "subtotal": "127.73",
+        "tax": "10.22",
+        "total": "137.95",
+        "line_items": [
+          {
+            "sku": "C5-07-00",
+            "description": "Signal assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 14.07,
+            "line_total": 56.28
+          },
+          {
+            "sku": "C5-07-01",
+            "description": "Signal assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.29,
+            "line_total": 71.45
+          }
+        ]
+      }
+    },
+    {
+      "id": "9e8688562d7210bf",
+      "path": "c5_family_07/purchase_order_07_01.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_07",
+      "table_style": "pipe",
+      "supplier_name": "Signal Peak Controls",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Signal Peak Controls",
+        "document_number": "C5-PO-0007",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0007",
+        "document_date": "2026-09-06",
+        "currency": "USD",
+        "subtotal": "214.79",
+        "tax": "17.18",
+        "total": "231.97",
+        "line_items": [
+          {
+            "sku": "C5-07-00",
+            "description": "Signal assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 14.07,
+            "line_total": 56.28
+          },
+          {
+            "sku": "C5-07-01",
+            "description": "Signal assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.29,
+            "line_total": 71.45
+          },
+          {
+            "sku": "C5-07-02",
+            "description": "Signal assembly module 3 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.51,
+            "line_total": 87.06
+          }
+        ]
+      }
+    },
+    {
+      "id": "691cfce1a0e8af8f",
+      "path": "c5_family_07/goods_receipt_07_02.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_07",
+      "table_style": "classic",
+      "supplier_name": "Signal Peak Controls",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Signal Peak Controls",
+        "document_number": "C5-GRN-0007-02",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-09-07",
+        "currency": "USD",
+        "subtotal": "127.73",
+        "tax": "10.22",
+        "total": "137.95",
+        "line_items": [
+          {
+            "sku": "C5-07-00",
+            "description": "Signal assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 14.07,
+            "line_total": 56.28
+          },
+          {
+            "sku": "C5-07-01",
+            "description": "Signal assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.29,
+            "line_total": 71.45
+          }
+        ]
+      }
+    },
+    {
+      "id": "4fbe9d0ebff5e710",
+      "path": "c5_family_07/invoice_07_03.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_07",
+      "table_style": "pipe",
+      "supplier_name": "Signal Peak Controls",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Signal Peak Controls",
+        "document_number": "C5-INV-0007-03",
+        "invoice_number": "C5-INV-0007-03",
+        "po_reference": "C5-PO-0007",
+        "document_date": "2026-09-08",
+        "currency": "USD",
+        "subtotal": "214.79",
+        "tax": "17.18",
+        "total": "231.97",
+        "line_items": [
+          {
+            "sku": "C5-07-00",
+            "description": "Signal assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 14.07,
+            "line_total": 56.28
+          },
+          {
+            "sku": "C5-07-01",
+            "description": "Signal assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.29,
+            "line_total": 71.45
+          },
+          {
+            "sku": "C5-07-02",
+            "description": "Signal assembly module 3 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.51,
+            "line_total": 87.06
+          }
+        ]
+      }
+    },
+    {
+      "id": "15109e9f48cdd09a",
+      "path": "c5_family_07/purchase_order_07_04.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_07",
+      "table_style": "classic",
+      "supplier_name": "Signal Peak Controls",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Signal Peak Controls",
+        "document_number": "C5-PO-0007",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0007",
+        "document_date": "2026-09-09",
+        "currency": "USD",
+        "subtotal": "127.73",
+        "tax": "10.22",
+        "total": "137.95",
+        "line_items": [
+          {
+            "sku": "C5-07-00",
+            "description": "Signal assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 14.07,
+            "line_total": 56.28
+          },
+          {
+            "sku": "C5-07-01",
+            "description": "Signal assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.29,
+            "line_total": 71.45
+          }
+        ]
+      }
+    },
+    {
+      "id": "1f8268136dd8cd85",
+      "path": "c5_family_07/goods_receipt_07_05.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_07",
+      "table_style": "pipe",
+      "supplier_name": "Signal Peak Controls",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Signal Peak Controls",
+        "document_number": "C5-GRN-0007-05",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-09-10",
+        "currency": "USD",
+        "subtotal": "214.79",
+        "tax": "17.18",
+        "total": "231.97",
+        "line_items": [
+          {
+            "sku": "C5-07-00",
+            "description": "Signal assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 14.07,
+            "line_total": 56.28
+          },
+          {
+            "sku": "C5-07-01",
+            "description": "Signal assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.29,
+            "line_total": 71.45
+          },
+          {
+            "sku": "C5-07-02",
+            "description": "Signal assembly module 3 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.51,
+            "line_total": 87.06
+          }
+        ]
+      }
+    },
+    {
+      "id": "ee4a0c56c1b5c46f",
+      "path": "c5_family_07/invoice_07_06.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_07",
+      "table_style": "classic",
+      "supplier_name": "Signal Peak Controls",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Signal Peak Controls",
+        "document_number": "C5-INV-0007-06",
+        "invoice_number": "C5-INV-0007-06",
+        "po_reference": "C5-PO-0007",
+        "document_date": "2026-09-11",
+        "currency": "USD",
+        "subtotal": "127.73",
+        "tax": "10.22",
+        "total": "137.95",
+        "line_items": [
+          {
+            "sku": "C5-07-00",
+            "description": "Signal assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 14.07,
+            "line_total": 56.28
+          },
+          {
+            "sku": "C5-07-01",
+            "description": "Signal assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.29,
+            "line_total": 71.45
+          }
+        ]
+      }
+    },
+    {
+      "id": "f0477a454daa2b28",
+      "path": "c5_family_07/purchase_order_07_07.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_07",
+      "table_style": "pipe",
+      "supplier_name": "Signal Peak Controls",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Signal Peak Controls",
+        "document_number": "C5-PO-0007",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0007",
+        "document_date": "2026-09-12",
+        "currency": "USD",
+        "subtotal": "214.79",
+        "tax": "17.18",
+        "total": "231.97",
+        "line_items": [
+          {
+            "sku": "C5-07-00",
+            "description": "Signal assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 14.07,
+            "line_total": 56.28
+          },
+          {
+            "sku": "C5-07-01",
+            "description": "Signal assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.29,
+            "line_total": 71.45
+          },
+          {
+            "sku": "C5-07-02",
+            "description": "Signal assembly module 3 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.51,
+            "line_total": 87.06
+          }
+        ]
+      }
+    },
+    {
+      "id": "24a207dfe337ded1",
+      "path": "c5_family_07/goods_receipt_07_08.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_07",
+      "table_style": "classic",
+      "supplier_name": "Signal Peak Controls",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Signal Peak Controls",
+        "document_number": "C5-GRN-0007-08",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-09-13",
+        "currency": "USD",
+        "subtotal": "127.73",
+        "tax": "10.22",
+        "total": "137.95",
+        "line_items": [
+          {
+            "sku": "C5-07-00",
+            "description": "Signal assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 14.07,
+            "line_total": 56.28
+          },
+          {
+            "sku": "C5-07-01",
+            "description": "Signal assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.29,
+            "line_total": 71.45
+          }
+        ]
+      }
+    },
+    {
+      "id": "4e8039c8971507db",
+      "path": "c5_family_07/invoice_07_09.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_07",
+      "table_style": "pipe",
+      "supplier_name": "Signal Peak Controls",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan",
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Signal Peak Controls",
+        "document_number": "C5-INV-0007-09",
+        "invoice_number": "C5-INV-0007-09",
+        "po_reference": "C5-PO-0007",
+        "document_date": "2026-09-14",
+        "currency": "USD",
+        "subtotal": "214.79",
+        "tax": "17.18",
+        "total": "231.97",
+        "line_items": [
+          {
+            "sku": "C5-07-00",
+            "description": "Signal assembly module 1 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 14.07,
+            "line_total": 56.28
+          },
+          {
+            "sku": "C5-07-01",
+            "description": "Signal assembly module 2 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.29,
+            "line_total": 71.45
+          },
+          {
+            "sku": "C5-07-02",
+            "description": "Signal assembly module 3 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.51,
+            "line_total": 87.06
+          }
+        ]
+      }
+    },
+    {
+      "id": "789593f21f3dd798",
+      "path": "c5_family_08/invoice_08_00.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_08",
+      "table_style": "classic",
+      "supplier_name": "Boreal Circuit Works",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Boreal Circuit Works",
+        "document_number": "C5-INV-0008-00",
+        "invoice_number": "C5-INV-0008-00",
+        "po_reference": "C5-PO-0008",
+        "document_date": "2026-10-05",
+        "currency": "USD",
+        "subtotal": "160.60",
+        "tax": "12.85",
+        "total": "173.45",
+        "line_items": [
+          {
+            "sku": "C5-08-00",
+            "description": "Boreal assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.48,
+            "line_total": 72.4
+          },
+          {
+            "sku": "C5-08-01",
+            "description": "Boreal assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.7,
+            "line_total": 88.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "9f279a0429d9ac21",
+      "path": "c5_family_08/purchase_order_08_01.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_08",
+      "table_style": "pipe",
+      "supplier_name": "Boreal Circuit Works",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Boreal Circuit Works",
+        "document_number": "C5-PO-0008",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0008",
+        "document_date": "2026-10-06",
+        "currency": "USD",
+        "subtotal": "190.44",
+        "tax": "15.24",
+        "total": "205.68",
+        "line_items": [
+          {
+            "sku": "C5-08-00",
+            "description": "Boreal assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.48,
+            "line_total": 72.4
+          },
+          {
+            "sku": "C5-08-01",
+            "description": "Boreal assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.7,
+            "line_total": 88.2
+          },
+          {
+            "sku": "C5-08-02",
+            "description": "Boreal assembly module 3 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 14.92,
+            "line_total": 29.84
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9760976b82bac3a",
+      "path": "c5_family_08/goods_receipt_08_02.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_08",
+      "table_style": "classic",
+      "supplier_name": "Boreal Circuit Works",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Boreal Circuit Works",
+        "document_number": "C5-GRN-0008-02",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-10-07",
+        "currency": "USD",
+        "subtotal": "160.60",
+        "tax": "12.85",
+        "total": "173.45",
+        "line_items": [
+          {
+            "sku": "C5-08-00",
+            "description": "Boreal assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.48,
+            "line_total": 72.4
+          },
+          {
+            "sku": "C5-08-01",
+            "description": "Boreal assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.7,
+            "line_total": 88.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "37d34838f6f51544",
+      "path": "c5_family_08/invoice_08_03.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_08",
+      "table_style": "pipe",
+      "supplier_name": "Boreal Circuit Works",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Boreal Circuit Works",
+        "document_number": "C5-INV-0008-03",
+        "invoice_number": "C5-INV-0008-03",
+        "po_reference": "C5-PO-0008",
+        "document_date": "2026-10-08",
+        "currency": "USD",
+        "subtotal": "190.44",
+        "tax": "15.24",
+        "total": "205.68",
+        "line_items": [
+          {
+            "sku": "C5-08-00",
+            "description": "Boreal assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.48,
+            "line_total": 72.4
+          },
+          {
+            "sku": "C5-08-01",
+            "description": "Boreal assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.7,
+            "line_total": 88.2
+          },
+          {
+            "sku": "C5-08-02",
+            "description": "Boreal assembly module 3 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 14.92,
+            "line_total": 29.84
+          }
+        ]
+      }
+    },
+    {
+      "id": "57357ad029631713",
+      "path": "c5_family_08/purchase_order_08_04.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_08",
+      "table_style": "classic",
+      "supplier_name": "Boreal Circuit Works",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Boreal Circuit Works",
+        "document_number": "C5-PO-0008",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0008",
+        "document_date": "2026-10-09",
+        "currency": "USD",
+        "subtotal": "160.60",
+        "tax": "12.85",
+        "total": "173.45",
+        "line_items": [
+          {
+            "sku": "C5-08-00",
+            "description": "Boreal assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.48,
+            "line_total": 72.4
+          },
+          {
+            "sku": "C5-08-01",
+            "description": "Boreal assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.7,
+            "line_total": 88.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "6b72cd655694cf46",
+      "path": "c5_family_08/goods_receipt_08_05.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_08",
+      "table_style": "pipe",
+      "supplier_name": "Boreal Circuit Works",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Boreal Circuit Works",
+        "document_number": "C5-GRN-0008-05",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-10-10",
+        "currency": "USD",
+        "subtotal": "190.44",
+        "tax": "15.24",
+        "total": "205.68",
+        "line_items": [
+          {
+            "sku": "C5-08-00",
+            "description": "Boreal assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.48,
+            "line_total": 72.4
+          },
+          {
+            "sku": "C5-08-01",
+            "description": "Boreal assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.7,
+            "line_total": 88.2
+          },
+          {
+            "sku": "C5-08-02",
+            "description": "Boreal assembly module 3 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 14.92,
+            "line_total": 29.84
+          }
+        ]
+      }
+    },
+    {
+      "id": "43f12d5bee27f643",
+      "path": "c5_family_08/invoice_08_06.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_08",
+      "table_style": "classic",
+      "supplier_name": "Boreal Circuit Works",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Boreal Circuit Works",
+        "document_number": "C5-INV-0008-06",
+        "invoice_number": "C5-INV-0008-06",
+        "po_reference": "C5-PO-0008",
+        "document_date": "2026-10-11",
+        "currency": "USD",
+        "subtotal": "160.60",
+        "tax": "12.85",
+        "total": "173.45",
+        "line_items": [
+          {
+            "sku": "C5-08-00",
+            "description": "Boreal assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.48,
+            "line_total": 72.4
+          },
+          {
+            "sku": "C5-08-01",
+            "description": "Boreal assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.7,
+            "line_total": 88.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "e38dfc9cfce9dea8",
+      "path": "c5_family_08/purchase_order_08_07.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_08",
+      "table_style": "pipe",
+      "supplier_name": "Boreal Circuit Works",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Boreal Circuit Works",
+        "document_number": "C5-PO-0008",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0008",
+        "document_date": "2026-10-12",
+        "currency": "USD",
+        "subtotal": "190.44",
+        "tax": "15.24",
+        "total": "205.68",
+        "line_items": [
+          {
+            "sku": "C5-08-00",
+            "description": "Boreal assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.48,
+            "line_total": 72.4
+          },
+          {
+            "sku": "C5-08-01",
+            "description": "Boreal assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.7,
+            "line_total": 88.2
+          },
+          {
+            "sku": "C5-08-02",
+            "description": "Boreal assembly module 3 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 14.92,
+            "line_total": 29.84
+          }
+        ]
+      }
+    },
+    {
+      "id": "c2a6071067744651",
+      "path": "c5_family_08/goods_receipt_08_08.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_08",
+      "table_style": "classic",
+      "supplier_name": "Boreal Circuit Works",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Boreal Circuit Works",
+        "document_number": "C5-GRN-0008-08",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-10-13",
+        "currency": "USD",
+        "subtotal": "160.60",
+        "tax": "12.85",
+        "total": "173.45",
+        "line_items": [
+          {
+            "sku": "C5-08-00",
+            "description": "Boreal assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.48,
+            "line_total": 72.4
+          },
+          {
+            "sku": "C5-08-01",
+            "description": "Boreal assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.7,
+            "line_total": 88.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "ad3d70652b18067f",
+      "path": "c5_family_08/invoice_08_09.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_08",
+      "table_style": "pipe",
+      "supplier_name": "Boreal Circuit Works",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan",
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Boreal Circuit Works",
+        "document_number": "C5-INV-0008-09",
+        "invoice_number": "C5-INV-0008-09",
+        "po_reference": "C5-PO-0008",
+        "document_date": "2026-10-14",
+        "currency": "USD",
+        "subtotal": "190.44",
+        "tax": "15.24",
+        "total": "205.68",
+        "line_items": [
+          {
+            "sku": "C5-08-00",
+            "description": "Boreal assembly module 1 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 14.48,
+            "line_total": 72.4
+          },
+          {
+            "sku": "C5-08-01",
+            "description": "Boreal assembly module 2 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.7,
+            "line_total": 88.2
+          },
+          {
+            "sku": "C5-08-02",
+            "description": "Boreal assembly module 3 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 14.92,
+            "line_total": 29.84
+          }
+        ]
+      }
+    },
+    {
+      "id": "77ad46ae03dc5318",
+      "path": "c5_family_09/invoice_09_00.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_09",
+      "table_style": "classic",
+      "supplier_name": "Harborline Maritime",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Harborline Maritime",
+        "document_number": "C5-INV-0009-00",
+        "invoice_number": "C5-INV-0009-00",
+        "po_reference": "C5-PO-0009",
+        "document_date": "2026-02-05",
+        "currency": "USD",
+        "subtotal": "119.56",
+        "tax": "9.56",
+        "total": "129.12",
+        "line_items": [
+          {
+            "sku": "C5-09-00",
+            "description": "Harborline assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.89,
+            "line_total": 89.34
+          },
+          {
+            "sku": "C5-09-01",
+            "description": "Harborline assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.11,
+            "line_total": 30.22
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca92e2e0f2f846b3",
+      "path": "c5_family_09/purchase_order_09_01.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_09",
+      "table_style": "pipe",
+      "supplier_name": "Harborline Maritime",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Harborline Maritime",
+        "document_number": "C5-PO-0009",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0009",
+        "document_date": "2026-02-06",
+        "currency": "USD",
+        "subtotal": "165.55",
+        "tax": "13.24",
+        "total": "178.79",
+        "line_items": [
+          {
+            "sku": "C5-09-00",
+            "description": "Harborline assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.89,
+            "line_total": 89.34
+          },
+          {
+            "sku": "C5-09-01",
+            "description": "Harborline assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.11,
+            "line_total": 30.22
+          },
+          {
+            "sku": "C5-09-02",
+            "description": "Harborline assembly module 3 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.33,
+            "line_total": 45.99
+          }
+        ]
+      }
+    },
+    {
+      "id": "e87a7e0161f2a7e5",
+      "path": "c5_family_09/goods_receipt_09_02.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_09",
+      "table_style": "classic",
+      "supplier_name": "Harborline Maritime",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Harborline Maritime",
+        "document_number": "C5-GRN-0009-02",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-02-07",
+        "currency": "USD",
+        "subtotal": "119.56",
+        "tax": "9.56",
+        "total": "129.12",
+        "line_items": [
+          {
+            "sku": "C5-09-00",
+            "description": "Harborline assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.89,
+            "line_total": 89.34
+          },
+          {
+            "sku": "C5-09-01",
+            "description": "Harborline assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.11,
+            "line_total": 30.22
+          }
+        ]
+      }
+    },
+    {
+      "id": "3c98c86ab0c79971",
+      "path": "c5_family_09/invoice_09_03.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_09",
+      "table_style": "pipe",
+      "supplier_name": "Harborline Maritime",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Harborline Maritime",
+        "document_number": "C5-INV-0009-03",
+        "invoice_number": "C5-INV-0009-03",
+        "po_reference": "C5-PO-0009",
+        "document_date": "2026-02-08",
+        "currency": "USD",
+        "subtotal": "165.55",
+        "tax": "13.24",
+        "total": "178.79",
+        "line_items": [
+          {
+            "sku": "C5-09-00",
+            "description": "Harborline assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.89,
+            "line_total": 89.34
+          },
+          {
+            "sku": "C5-09-01",
+            "description": "Harborline assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.11,
+            "line_total": 30.22
+          },
+          {
+            "sku": "C5-09-02",
+            "description": "Harborline assembly module 3 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.33,
+            "line_total": 45.99
+          }
+        ]
+      }
+    },
+    {
+      "id": "bebc8cd7e9d0fe7a",
+      "path": "c5_family_09/purchase_order_09_04.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_09",
+      "table_style": "classic",
+      "supplier_name": "Harborline Maritime",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Harborline Maritime",
+        "document_number": "C5-PO-0009",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0009",
+        "document_date": "2026-02-09",
+        "currency": "USD",
+        "subtotal": "119.56",
+        "tax": "9.56",
+        "total": "129.12",
+        "line_items": [
+          {
+            "sku": "C5-09-00",
+            "description": "Harborline assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.89,
+            "line_total": 89.34
+          },
+          {
+            "sku": "C5-09-01",
+            "description": "Harborline assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.11,
+            "line_total": 30.22
+          }
+        ]
+      }
+    },
+    {
+      "id": "2a457004ec97d181",
+      "path": "c5_family_09/goods_receipt_09_05.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_09",
+      "table_style": "pipe",
+      "supplier_name": "Harborline Maritime",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Harborline Maritime",
+        "document_number": "C5-GRN-0009-05",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-02-10",
+        "currency": "USD",
+        "subtotal": "165.55",
+        "tax": "13.24",
+        "total": "178.79",
+        "line_items": [
+          {
+            "sku": "C5-09-00",
+            "description": "Harborline assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.89,
+            "line_total": 89.34
+          },
+          {
+            "sku": "C5-09-01",
+            "description": "Harborline assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.11,
+            "line_total": 30.22
+          },
+          {
+            "sku": "C5-09-02",
+            "description": "Harborline assembly module 3 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.33,
+            "line_total": 45.99
+          }
+        ]
+      }
+    },
+    {
+      "id": "6a1b6dd95ebe35d8",
+      "path": "c5_family_09/invoice_09_06.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_09",
+      "table_style": "classic",
+      "supplier_name": "Harborline Maritime",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Harborline Maritime",
+        "document_number": "C5-INV-0009-06",
+        "invoice_number": "C5-INV-0009-06",
+        "po_reference": "C5-PO-0009",
+        "document_date": "2026-02-11",
+        "currency": "USD",
+        "subtotal": "119.56",
+        "tax": "9.56",
+        "total": "129.12",
+        "line_items": [
+          {
+            "sku": "C5-09-00",
+            "description": "Harborline assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.89,
+            "line_total": 89.34
+          },
+          {
+            "sku": "C5-09-01",
+            "description": "Harborline assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.11,
+            "line_total": 30.22
+          }
+        ]
+      }
+    },
+    {
+      "id": "df117099980030e3",
+      "path": "c5_family_09/purchase_order_09_07.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_09",
+      "table_style": "pipe",
+      "supplier_name": "Harborline Maritime",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Harborline Maritime",
+        "document_number": "C5-PO-0009",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0009",
+        "document_date": "2026-02-12",
+        "currency": "USD",
+        "subtotal": "165.55",
+        "tax": "13.24",
+        "total": "178.79",
+        "line_items": [
+          {
+            "sku": "C5-09-00",
+            "description": "Harborline assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.89,
+            "line_total": 89.34
+          },
+          {
+            "sku": "C5-09-01",
+            "description": "Harborline assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.11,
+            "line_total": 30.22
+          },
+          {
+            "sku": "C5-09-02",
+            "description": "Harborline assembly module 3 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.33,
+            "line_total": 45.99
+          }
+        ]
+      }
+    },
+    {
+      "id": "86af08a166f725f6",
+      "path": "c5_family_09/goods_receipt_09_08.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_09",
+      "table_style": "classic",
+      "supplier_name": "Harborline Maritime",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Harborline Maritime",
+        "document_number": "C5-GRN-0009-08",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-02-13",
+        "currency": "USD",
+        "subtotal": "119.56",
+        "tax": "9.56",
+        "total": "129.12",
+        "line_items": [
+          {
+            "sku": "C5-09-00",
+            "description": "Harborline assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.89,
+            "line_total": 89.34
+          },
+          {
+            "sku": "C5-09-01",
+            "description": "Harborline assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.11,
+            "line_total": 30.22
+          }
+        ]
+      }
+    },
+    {
+      "id": "728fa0b6f3923baa",
+      "path": "c5_family_09/invoice_09_09.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_09",
+      "table_style": "pipe",
+      "supplier_name": "Harborline Maritime",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan",
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Harborline Maritime",
+        "document_number": "C5-INV-0009-09",
+        "invoice_number": "C5-INV-0009-09",
+        "po_reference": "C5-PO-0009",
+        "document_date": "2026-02-14",
+        "currency": "USD",
+        "subtotal": "165.55",
+        "tax": "13.24",
+        "total": "178.79",
+        "line_items": [
+          {
+            "sku": "C5-09-00",
+            "description": "Harborline assembly module 1 \u2014 extended description line",
+            "qty": 6,
+            "unit_price": 14.89,
+            "line_total": 89.34
+          },
+          {
+            "sku": "C5-09-01",
+            "description": "Harborline assembly module 2 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.11,
+            "line_total": 30.22
+          },
+          {
+            "sku": "C5-09-02",
+            "description": "Harborline assembly module 3 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.33,
+            "line_total": 45.99
+          }
+        ]
+      }
+    },
+    {
+      "id": "66021a1245468049",
+      "path": "c5_family_10/invoice_10_00.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_10",
+      "table_style": "classic",
+      "supplier_name": "Ironwood Agricultural",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Ironwood Agricultural",
+        "document_number": "C5-INV-0010-00",
+        "invoice_number": "C5-INV-0010-00",
+        "po_reference": "C5-PO-0010",
+        "document_date": "2026-03-05",
+        "currency": "USD",
+        "subtotal": "77.16",
+        "tax": "6.17",
+        "total": "83.33",
+        "line_items": [
+          {
+            "sku": "C5-10-00",
+            "description": "Ironwood assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.3,
+            "line_total": 30.6
+          },
+          {
+            "sku": "C5-10-01",
+            "description": "Ironwood assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.52,
+            "line_total": 46.56
+          }
+        ]
+      }
+    },
+    {
+      "id": "75981733be8e9694",
+      "path": "c5_family_10/purchase_order_10_01.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_10",
+      "table_style": "pipe",
+      "supplier_name": "Ironwood Agricultural",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Ironwood Agricultural",
+        "document_number": "C5-PO-0010",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0010",
+        "document_date": "2026-03-06",
+        "currency": "USD",
+        "subtotal": "140.12",
+        "tax": "11.21",
+        "total": "151.33",
+        "line_items": [
+          {
+            "sku": "C5-10-00",
+            "description": "Ironwood assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.3,
+            "line_total": 30.6
+          },
+          {
+            "sku": "C5-10-01",
+            "description": "Ironwood assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.52,
+            "line_total": 46.56
+          },
+          {
+            "sku": "C5-10-02",
+            "description": "Ironwood assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.74,
+            "line_total": 62.96
+          }
+        ]
+      }
+    },
+    {
+      "id": "2f6503d286e2199d",
+      "path": "c5_family_10/goods_receipt_10_02.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_10",
+      "table_style": "classic",
+      "supplier_name": "Ironwood Agricultural",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Ironwood Agricultural",
+        "document_number": "C5-GRN-0010-02",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-03-07",
+        "currency": "USD",
+        "subtotal": "77.16",
+        "tax": "6.17",
+        "total": "83.33",
+        "line_items": [
+          {
+            "sku": "C5-10-00",
+            "description": "Ironwood assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.3,
+            "line_total": 30.6
+          },
+          {
+            "sku": "C5-10-01",
+            "description": "Ironwood assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.52,
+            "line_total": 46.56
+          }
+        ]
+      }
+    },
+    {
+      "id": "841926041df854c8",
+      "path": "c5_family_10/invoice_10_03.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_10",
+      "table_style": "pipe",
+      "supplier_name": "Ironwood Agricultural",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Ironwood Agricultural",
+        "document_number": "C5-INV-0010-03",
+        "invoice_number": "C5-INV-0010-03",
+        "po_reference": "C5-PO-0010",
+        "document_date": "2026-03-08",
+        "currency": "USD",
+        "subtotal": "140.12",
+        "tax": "11.21",
+        "total": "151.33",
+        "line_items": [
+          {
+            "sku": "C5-10-00",
+            "description": "Ironwood assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.3,
+            "line_total": 30.6
+          },
+          {
+            "sku": "C5-10-01",
+            "description": "Ironwood assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.52,
+            "line_total": 46.56
+          },
+          {
+            "sku": "C5-10-02",
+            "description": "Ironwood assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.74,
+            "line_total": 62.96
+          }
+        ]
+      }
+    },
+    {
+      "id": "02d645e2bf6b84eb",
+      "path": "c5_family_10/purchase_order_10_04.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_10",
+      "table_style": "classic",
+      "supplier_name": "Ironwood Agricultural",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Ironwood Agricultural",
+        "document_number": "C5-PO-0010",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0010",
+        "document_date": "2026-03-09",
+        "currency": "USD",
+        "subtotal": "77.16",
+        "tax": "6.17",
+        "total": "83.33",
+        "line_items": [
+          {
+            "sku": "C5-10-00",
+            "description": "Ironwood assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.3,
+            "line_total": 30.6
+          },
+          {
+            "sku": "C5-10-01",
+            "description": "Ironwood assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.52,
+            "line_total": 46.56
+          }
+        ]
+      }
+    },
+    {
+      "id": "e682926e72e8fe1d",
+      "path": "c5_family_10/goods_receipt_10_05.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_10",
+      "table_style": "pipe",
+      "supplier_name": "Ironwood Agricultural",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Ironwood Agricultural",
+        "document_number": "C5-GRN-0010-05",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-03-10",
+        "currency": "USD",
+        "subtotal": "140.12",
+        "tax": "11.21",
+        "total": "151.33",
+        "line_items": [
+          {
+            "sku": "C5-10-00",
+            "description": "Ironwood assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.3,
+            "line_total": 30.6
+          },
+          {
+            "sku": "C5-10-01",
+            "description": "Ironwood assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.52,
+            "line_total": 46.56
+          },
+          {
+            "sku": "C5-10-02",
+            "description": "Ironwood assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.74,
+            "line_total": 62.96
+          }
+        ]
+      }
+    },
+    {
+      "id": "ebf12e2b0d66b6b6",
+      "path": "c5_family_10/invoice_10_06.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_10",
+      "table_style": "classic",
+      "supplier_name": "Ironwood Agricultural",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Ironwood Agricultural",
+        "document_number": "C5-INV-0010-06",
+        "invoice_number": "C5-INV-0010-06",
+        "po_reference": "C5-PO-0010",
+        "document_date": "2026-03-11",
+        "currency": "USD",
+        "subtotal": "77.16",
+        "tax": "6.17",
+        "total": "83.33",
+        "line_items": [
+          {
+            "sku": "C5-10-00",
+            "description": "Ironwood assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.3,
+            "line_total": 30.6
+          },
+          {
+            "sku": "C5-10-01",
+            "description": "Ironwood assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.52,
+            "line_total": 46.56
+          }
+        ]
+      }
+    },
+    {
+      "id": "52f04731a5313e48",
+      "path": "c5_family_10/purchase_order_10_07.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_10",
+      "table_style": "pipe",
+      "supplier_name": "Ironwood Agricultural",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Ironwood Agricultural",
+        "document_number": "C5-PO-0010",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0010",
+        "document_date": "2026-03-12",
+        "currency": "USD",
+        "subtotal": "140.12",
+        "tax": "11.21",
+        "total": "151.33",
+        "line_items": [
+          {
+            "sku": "C5-10-00",
+            "description": "Ironwood assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.3,
+            "line_total": 30.6
+          },
+          {
+            "sku": "C5-10-01",
+            "description": "Ironwood assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.52,
+            "line_total": 46.56
+          },
+          {
+            "sku": "C5-10-02",
+            "description": "Ironwood assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.74,
+            "line_total": 62.96
+          }
+        ]
+      }
+    },
+    {
+      "id": "46bf801435f4e4b2",
+      "path": "c5_family_10/goods_receipt_10_08.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_10",
+      "table_style": "classic",
+      "supplier_name": "Ironwood Agricultural",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Ironwood Agricultural",
+        "document_number": "C5-GRN-0010-08",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-03-13",
+        "currency": "USD",
+        "subtotal": "77.16",
+        "tax": "6.17",
+        "total": "83.33",
+        "line_items": [
+          {
+            "sku": "C5-10-00",
+            "description": "Ironwood assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.3,
+            "line_total": 30.6
+          },
+          {
+            "sku": "C5-10-01",
+            "description": "Ironwood assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.52,
+            "line_total": 46.56
+          }
+        ]
+      }
+    },
+    {
+      "id": "efd45fcbdb26f415",
+      "path": "c5_family_10/invoice_10_09.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_10",
+      "table_style": "pipe",
+      "supplier_name": "Ironwood Agricultural",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan",
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Ironwood Agricultural",
+        "document_number": "C5-INV-0010-09",
+        "invoice_number": "C5-INV-0010-09",
+        "po_reference": "C5-PO-0010",
+        "document_date": "2026-03-14",
+        "currency": "USD",
+        "subtotal": "140.12",
+        "tax": "11.21",
+        "total": "151.33",
+        "line_items": [
+          {
+            "sku": "C5-10-00",
+            "description": "Ironwood assembly module 1 \u2014 extended description line",
+            "qty": 2,
+            "unit_price": 15.3,
+            "line_total": 30.6
+          },
+          {
+            "sku": "C5-10-01",
+            "description": "Ironwood assembly module 2 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.52,
+            "line_total": 46.56
+          },
+          {
+            "sku": "C5-10-02",
+            "description": "Ironwood assembly module 3 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.74,
+            "line_total": 62.96
+          }
+        ]
+      }
+    },
+    {
+      "id": "9bf44351080a0e58",
+      "path": "c5_family_11/invoice_11_00.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_11",
+      "table_style": "classic",
+      "supplier_name": "Citrine Solar Ltd",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Citrine Solar Ltd",
+        "document_number": "C5-INV-0011-00",
+        "invoice_number": "C5-INV-0011-00",
+        "po_reference": "C5-PO-0011",
+        "document_date": "2026-04-05",
+        "currency": "USD",
+        "subtotal": "110.85",
+        "tax": "8.87",
+        "total": "119.72",
+        "line_items": [
+          {
+            "sku": "C5-11-00",
+            "description": "Citrine assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.71,
+            "line_total": 47.13
+          },
+          {
+            "sku": "C5-11-01",
+            "description": "Citrine assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.93,
+            "line_total": 63.72
+          }
+        ]
+      }
+    },
+    {
+      "id": "816317007b906f7d",
+      "path": "c5_family_11/purchase_order_11_01.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_11",
+      "table_style": "pipe",
+      "supplier_name": "Citrine Solar Ltd",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Citrine Solar Ltd",
+        "document_number": "C5-PO-0011",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0011",
+        "document_date": "2026-04-06",
+        "currency": "USD",
+        "subtotal": "191.60",
+        "tax": "15.33",
+        "total": "206.93",
+        "line_items": [
+          {
+            "sku": "C5-11-00",
+            "description": "Citrine assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.71,
+            "line_total": 47.13
+          },
+          {
+            "sku": "C5-11-01",
+            "description": "Citrine assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.93,
+            "line_total": 63.72
+          },
+          {
+            "sku": "C5-11-02",
+            "description": "Citrine assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 16.15,
+            "line_total": 80.75
+          }
+        ]
+      }
+    },
+    {
+      "id": "862bf1d66d11dbdf",
+      "path": "c5_family_11/goods_receipt_11_02.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_11",
+      "table_style": "classic",
+      "supplier_name": "Citrine Solar Ltd",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Citrine Solar Ltd",
+        "document_number": "C5-GRN-0011-02",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-04-07",
+        "currency": "USD",
+        "subtotal": "110.85",
+        "tax": "8.87",
+        "total": "119.72",
+        "line_items": [
+          {
+            "sku": "C5-11-00",
+            "description": "Citrine assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.71,
+            "line_total": 47.13
+          },
+          {
+            "sku": "C5-11-01",
+            "description": "Citrine assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.93,
+            "line_total": 63.72
+          }
+        ]
+      }
+    },
+    {
+      "id": "0ae6bd6cd97c99f3",
+      "path": "c5_family_11/invoice_11_03.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_11",
+      "table_style": "pipe",
+      "supplier_name": "Citrine Solar Ltd",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Citrine Solar Ltd",
+        "document_number": "C5-INV-0011-03",
+        "invoice_number": "C5-INV-0011-03",
+        "po_reference": "C5-PO-0011",
+        "document_date": "2026-04-08",
+        "currency": "USD",
+        "subtotal": "191.60",
+        "tax": "15.33",
+        "total": "206.93",
+        "line_items": [
+          {
+            "sku": "C5-11-00",
+            "description": "Citrine assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.71,
+            "line_total": 47.13
+          },
+          {
+            "sku": "C5-11-01",
+            "description": "Citrine assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.93,
+            "line_total": 63.72
+          },
+          {
+            "sku": "C5-11-02",
+            "description": "Citrine assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 16.15,
+            "line_total": 80.75
+          }
+        ]
+      }
+    },
+    {
+      "id": "050c408b812c821e",
+      "path": "c5_family_11/purchase_order_11_04.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_11",
+      "table_style": "classic",
+      "supplier_name": "Citrine Solar Ltd",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Citrine Solar Ltd",
+        "document_number": "C5-PO-0011",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0011",
+        "document_date": "2026-04-09",
+        "currency": "USD",
+        "subtotal": "110.85",
+        "tax": "8.87",
+        "total": "119.72",
+        "line_items": [
+          {
+            "sku": "C5-11-00",
+            "description": "Citrine assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.71,
+            "line_total": 47.13
+          },
+          {
+            "sku": "C5-11-01",
+            "description": "Citrine assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.93,
+            "line_total": 63.72
+          }
+        ]
+      }
+    },
+    {
+      "id": "43c000dda9562885",
+      "path": "c5_family_11/goods_receipt_11_05.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_11",
+      "table_style": "pipe",
+      "supplier_name": "Citrine Solar Ltd",
+      "split": "sealed",
+      "flags": [
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Citrine Solar Ltd",
+        "document_number": "C5-GRN-0011-05",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-04-10",
+        "currency": "USD",
+        "subtotal": "191.60",
+        "tax": "15.33",
+        "total": "206.93",
+        "line_items": [
+          {
+            "sku": "C5-11-00",
+            "description": "Citrine assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.71,
+            "line_total": 47.13
+          },
+          {
+            "sku": "C5-11-01",
+            "description": "Citrine assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.93,
+            "line_total": 63.72
+          },
+          {
+            "sku": "C5-11-02",
+            "description": "Citrine assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 16.15,
+            "line_total": 80.75
+          }
+        ]
+      }
+    },
+    {
+      "id": "6374d54bd7916fc4",
+      "path": "c5_family_11/invoice_11_06.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_11",
+      "table_style": "classic",
+      "supplier_name": "Citrine Solar Ltd",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Citrine Solar Ltd",
+        "document_number": "C5-INV-0011-06",
+        "invoice_number": "C5-INV-0011-06",
+        "po_reference": "C5-PO-0011",
+        "document_date": "2026-04-11",
+        "currency": "USD",
+        "subtotal": "110.85",
+        "tax": "8.87",
+        "total": "119.72",
+        "line_items": [
+          {
+            "sku": "C5-11-00",
+            "description": "Citrine assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.71,
+            "line_total": 47.13
+          },
+          {
+            "sku": "C5-11-01",
+            "description": "Citrine assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.93,
+            "line_total": 63.72
+          }
+        ]
+      }
+    },
+    {
+      "id": "637893d4a85ac413",
+      "path": "c5_family_11/purchase_order_11_07.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_11",
+      "table_style": "pipe",
+      "supplier_name": "Citrine Solar Ltd",
+      "split": "sealed",
+      "flags": [
+        "low_dpi"
+      ],
+      "ground_truth": {
+        "document_type": "purchase_order",
+        "vendor": "Citrine Solar Ltd",
+        "document_number": "C5-PO-0011",
+        "invoice_number": null,
+        "po_reference": "C5-PO-0011",
+        "document_date": "2026-04-12",
+        "currency": "USD",
+        "subtotal": "191.60",
+        "tax": "15.33",
+        "total": "206.93",
+        "line_items": [
+          {
+            "sku": "C5-11-00",
+            "description": "Citrine assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.71,
+            "line_total": 47.13
+          },
+          {
+            "sku": "C5-11-01",
+            "description": "Citrine assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.93,
+            "line_total": 63.72
+          },
+          {
+            "sku": "C5-11-02",
+            "description": "Citrine assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 16.15,
+            "line_total": 80.75
+          }
+        ]
+      }
+    },
+    {
+      "id": "2ac0c1abd607ba98",
+      "path": "c5_family_11/goods_receipt_11_08.pdf",
+      "format": "digital_pdf",
+      "layout_family": "c5_family_11",
+      "table_style": "classic",
+      "supplier_name": "Citrine Solar Ltd",
+      "split": "sealed",
+      "flags": [],
+      "ground_truth": {
+        "document_type": "goods_receipt",
+        "vendor": "Citrine Solar Ltd",
+        "document_number": "C5-GRN-0011-08",
+        "invoice_number": null,
+        "po_reference": null,
+        "document_date": "2026-04-13",
+        "currency": "USD",
+        "subtotal": "110.85",
+        "tax": "8.87",
+        "total": "119.72",
+        "line_items": [
+          {
+            "sku": "C5-11-00",
+            "description": "Citrine assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.71,
+            "line_total": 47.13
+          },
+          {
+            "sku": "C5-11-01",
+            "description": "Citrine assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.93,
+            "line_total": 63.72
+          }
+        ]
+      }
+    },
+    {
+      "id": "2d01e29c94a4bfbc",
+      "path": "c5_family_11/invoice_11_09.png",
+      "format": "synthetic_scan_png",
+      "layout_family": "c5_family_11",
+      "table_style": "pipe",
+      "supplier_name": "Citrine Solar Ltd",
+      "split": "sealed",
+      "flags": [
+        "degraded_scan",
+        "skewed"
+      ],
+      "ground_truth": {
+        "document_type": "invoice",
+        "vendor": "Citrine Solar Ltd",
+        "document_number": "C5-INV-0011-09",
+        "invoice_number": "C5-INV-0011-09",
+        "po_reference": "C5-PO-0011",
+        "document_date": "2026-04-14",
+        "currency": "USD",
+        "subtotal": "191.60",
+        "tax": "15.33",
+        "total": "206.93",
+        "line_items": [
+          {
+            "sku": "C5-11-00",
+            "description": "Citrine assembly module 1 \u2014 extended description line",
+            "qty": 3,
+            "unit_price": 15.71,
+            "line_total": 47.13
+          },
+          {
+            "sku": "C5-11-01",
+            "description": "Citrine assembly module 2 \u2014 extended description line",
+            "qty": 4,
+            "unit_price": 15.93,
+            "line_total": 63.72
+          },
+          {
+            "sku": "C5-11-02",
+            "description": "Citrine assembly module 3 \u2014 extended description line",
+            "qty": 5,
+            "unit_price": 16.15,
+            "line_total": 80.75
+          }
+        ]
+      }
+    }
+  ]
+}

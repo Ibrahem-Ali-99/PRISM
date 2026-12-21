@@ -1,0 +1,19 @@
+{
+  "cohort": "development+calibration",
+  "frozen_config": "experiments\\phase5d_frozen_config.json",
+  "prior_results": "experiments/output/phase5c_readiness_evaluation.json",
+  "n_documents": 297,
+  "buckets": {
+    "unnecessary_manual_review": 59,
+    "correct_auto_ready": 209,
+    "correct_manual_review": 29
+  },
+  "automation_coverage_all": 0.7037,
+  "incorrect_automatic_readiness": 0,
+  "unnecessary_manual_review": 59,
+  "correct_manual_review": 29,
+  "operationally_eligible_invoices": 97,
+  "automation_coverage_eligible": 0.6598,
+  "incorrect_cases": [],
+  "note": "Production HybridMatcher only; scan_default_review_required policy active."
+}
