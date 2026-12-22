@@ -122,6 +122,8 @@ def assess_extraction_readiness(
 
     doc_type = payload.get("document_type") or "invoice"
     if doc_type == "invoice":
+        if not payload.get("line_items"):
+            reasons.append("missing_line_items")
         for money_key in ("subtotal", "tax", "total"):
             if money_key not in _critical_field_keys(payload):
                 continue
