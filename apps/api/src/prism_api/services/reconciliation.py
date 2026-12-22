@@ -4,14 +4,16 @@ from __future__ import annotations
 
 import time
 from datetime import UTC, datetime
-from decimal import Decimal
+from decimal import Decimal, InvalidOperation
 from uuid import UUID
 
 from sqlalchemy import func, select, update
 from sqlalchemy.orm import Session
 
 from prism_intelligence.reconciliation import ThreeWayReconciliationEngine
+from prism_intelligence.calibration import PRICE_DISCREPANCY_BLOCKER
 from prism_intelligence.reconciliation.types import (
+    ExceptionReason,
     GoodsReceiptLineSnapshot,
     GoodsReceiptSnapshot,
     InvoiceLineSnapshot,
@@ -106,6 +108,21 @@ def _review_field(fields: dict, key: str, default: str | None = None) -> str | N
     return str(raw)
 
 
+def _line_decimal(value: object) -> Decimal:
+    """Unreadable or non-finite values become 0, which reconciliation blocks."""
+    try:
+        number = Decimal(str(value))
+    except InvalidOperation:
+        return Decimal("0")
+    return number if number.is_finite() else Decimal("0")
+
+
+def _line_quantity(line: dict) -> Decimal:
+    """The extractor and review editor write `qty`; seed data writes `quantity`. Disagreement is unreadable."""
+    values = {_line_decimal(line[key]) for key in ("qty", "quantity") if line.get(key) is not None}
+    return values.pop() if len(values) == 1 else Decimal("0")
+
+
 def materialize_supplier_invoice_from_document(db: Session, document: Document) -> SupplierInvoice | None:
     payload = document.review_payload or {}
     fields = payload.get("fields") or {}
@@ -143,8 +160,10 @@ def materialize_supplier_invoice_from_document(db: Session, document: Document) 
     subtotal = Decimal(str(_review_field(fields, "subtotal", "0") or "0"))
     tax = Decimal(str(_review_field(fields, "tax_total") or _review_field(fields, "tax") or "0"))
     total = Decimal(str(_review_field(fields, "total_due") or _review_field(fields, "total") or "0"))
-    if not subtotal and line_items:
-        subtotal = sum(Decimal(str(li.get("quantity", 0))) * Decimal(str(li.get("unit_price", 0))) for li in line_items)
+    freight = Decimal(str(_review_field(fields, "freight", "0") or "0"))
+    # Never derive the subtotal from the lines: it is what they are checked against.
+    if not subtotal and total:
+        subtotal = total - tax - freight
 
     dup = db.scalar(
         select(SupplierInvoice).where(
@@ -162,6 +181,7 @@ def materialize_supplier_invoice_from_document(db: Session, document: Document) 
         inv.purchase_order_id = po.id if po else None
         inv.subtotal = subtotal
         inv.tax_total = tax
+        inv.freight_total = freight
         inv.grand_total = total or (subtotal + tax)
         inv.duplicate_of_id = dup.id if dup else None
         db.execute(
@@ -177,6 +197,7 @@ def materialize_supplier_invoice_from_document(db: Session, document: Document) 
             currency=(po.currency if po else "USD"),
             subtotal=subtotal,
             tax_total=tax,
+            freight_total=freight,
             grand_total=total or (subtotal + tax),
             duplicate_of_id=dup.id if dup else None,
         )
@@ -207,8 +228,9 @@ def materialize_supplier_invoice_from_document(db: Session, document: Document) 
                 po_line_id = pol.id if pol else None
             if not po_line_id and len(pols_on_po) == 1:
                 po_line_id = pols_on_po[0].id
-        qty = Decimal(str(li.get("quantity", 0)))
-        unit_price = Decimal(str(li.get("unit_price", 0)))
+        qty = _line_quantity(li)
+        unit_price = _line_decimal(li.get("unit_price"))
+        printed_total = li.get("line_total")
         db.add(
             SupplierInvoiceLine(
                 tenant_id=document.tenant_id,
@@ -220,7 +242,7 @@ def materialize_supplier_invoice_from_document(db: Session, document: Document) 
                 quantity=qty,
                 unit_price=unit_price,
                 uom_code=li.get("uom"),
-                line_subtotal=qty * unit_price,
+                line_subtotal=qty * unit_price if printed_total is None else _line_decimal(printed_total),
                 entity_match_status=em.status.value if em else None,
             )
         )
@@ -228,12 +250,7 @@ def materialize_supplier_invoice_from_document(db: Session, document: Document) 
     return inv
 
 
-def _build_context(db: Session, tenant_id: UUID, inv: SupplierInvoice, policy: TolerancePolicy) -> ReconciliationContext:
-    lines_db = db.scalars(
-        select(SupplierInvoiceLine)
-        .where(SupplierInvoiceLine.supplier_invoice_id == inv.id)
-        .order_by(SupplierInvoiceLine.line_index)
-    ).all()
+def invoice_snapshot(inv: SupplierInvoice, lines_db: list[SupplierInvoiceLine]) -> InvoiceSnapshot:
     invoice_lines = [
         InvoiceLineSnapshot(
             id=str(ln.id),
@@ -264,6 +281,16 @@ def _build_context(db: Session, tenant_id: UUID, inv: SupplierInvoice, policy: T
         duplicate_of_invoice_id=str(inv.duplicate_of_id) if inv.duplicate_of_id else None,
         extraction_has_critical_error=False,
     )
+    return inv_snap
+
+
+def _build_context(db: Session, tenant_id: UUID, inv: SupplierInvoice, policy: TolerancePolicy) -> ReconciliationContext:
+    lines_db = db.scalars(
+        select(SupplierInvoiceLine)
+        .where(SupplierInvoiceLine.supplier_invoice_id == inv.id)
+        .order_by(SupplierInvoiceLine.line_index)
+    ).all()
+    inv_snap = invoice_snapshot(inv, lines_db)
 
     po_snap = None
     if inv.purchase_order_id:
@@ -419,9 +446,26 @@ def run_reconciliation(db: Session, tenant_id: UUID, supplier_invoice_id: UUID) 
                 evidence=exc.evidence,
             )
         )
+    _record_price_readiness(db, inv, any(e.reason == ExceptionReason.PRICE_DISCREPANCY for e in result.exceptions))
     db.commit()
     db.refresh(run)
     return run
+
+
+def _record_price_readiness(db: Session, inv: SupplierInvoice, has_price_gap: bool) -> None:
+    """A price gap withdraws "ready without correction". It does not stop a person approving the variance."""
+    document = db.get(Document, inv.document_id) if inv.document_id else None
+    if not document or not isinstance(document.review_payload, dict):
+        return
+    readiness = dict(document.review_payload.get("approval_readiness") or {})
+    reasons = [r for r in readiness.get("reasons") or [] if r != PRICE_DISCREPANCY_BLOCKER]
+    if not has_price_gap and len(reasons) == len(readiness.get("reasons") or []):
+        return
+    readiness["reasons"] = reasons + ([PRICE_DISCREPANCY_BLOCKER] if has_price_gap else [])
+    readiness["ready_for_approval_without_correction"] = not (
+        has_price_gap or readiness.get("requires_human_intervention")
+    )
+    document.review_payload = {**document.review_payload, "approval_readiness": readiness}
 
 
 def reconcile_document(db: Session, document_id: UUID, tenant_id: UUID) -> ReconciliationRun | None:

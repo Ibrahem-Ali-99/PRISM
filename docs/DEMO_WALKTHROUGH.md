@@ -26,6 +26,9 @@ $env:DATABASE_URL="postgresql+psycopg://prism:prism_dev_only@127.0.0.1:5433/pris
 
 Evidence: `experiments/output/phase4b_fresh_integration.json`
 
+This script injects hand-written invoice fields after upload, so it exercises ERP sync, not extraction. For a run that
+keeps the extractor output, use `experiments/run_phase9_e2e_unmodified_extraction.py`.
+
 ## Recorded public demo
 
 Use `NEXT_PUBLIC_SHOWCASE_MODE=1` and fixtures from `scripts/record_showcase_snapshot.py` — no live ERP writes.

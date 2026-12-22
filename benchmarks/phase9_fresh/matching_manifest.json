@@ -1,0 +1,2146 @@
+{
+  "schema_version": 1,
+  "tenant_id": "tenant_benchmark",
+  "catalog": {
+    "suppliers": [
+      {
+        "id": "sup_p9_46699994",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Axiom Industrial",
+        "aliases": [
+          "Axiom Industrial",
+          "Axiom Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_02712388",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Briar Industrial",
+        "aliases": [
+          "Briar Industrial",
+          "Briar Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_eb21d6eb",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Cinder Industrial",
+        "aliases": [
+          "Cinder Industrial",
+          "Cinder Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_75f5ec5d",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Dusk Industrial",
+        "aliases": [
+          "Dusk Industrial",
+          "Dusk Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_ca9b6b90",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Ember Industrial",
+        "aliases": [
+          "Ember Industrial",
+          "Ember Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_776f34ed",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Fjord Industrial",
+        "aliases": [
+          "Fjord Industrial",
+          "Fjord Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_d16660c0",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Grove Industrial",
+        "aliases": [
+          "Grove Industrial",
+          "Grove Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_d82fbd20",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Haven Industrial",
+        "aliases": [
+          "Haven Industrial",
+          "Haven Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_e9bc8bde",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Iris Industrial",
+        "aliases": [
+          "Iris Industrial",
+          "Iris Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_20d2843d",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Juniper Industrial",
+        "aliases": [
+          "Juniper Industrial",
+          "Juniper Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_ef8a2207",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Kestrel Industrial",
+        "aliases": [
+          "Kestrel Industrial",
+          "Kestrel Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_51ad63c5",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Lumen Industrial",
+        "aliases": [
+          "Lumen Industrial",
+          "Lumen Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_396849bd",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Mason Industrial",
+        "aliases": [
+          "Mason Industrial",
+          "Mason Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_daf631ea",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Nimbus Industrial",
+        "aliases": [
+          "Nimbus Industrial",
+          "Nimbus Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_054207c3",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Oriel Industrial",
+        "aliases": [
+          "Oriel Industrial",
+          "Oriel Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_55e6db20",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Pillar Industrial",
+        "aliases": [
+          "Pillar Industrial",
+          "Pillar Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_7ed727fc",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Quartz Industrial",
+        "aliases": [
+          "Quartz Industrial",
+          "Quartz Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_8655d1b7",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Raven Industrial",
+        "aliases": [
+          "Raven Industrial",
+          "Raven Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_ce373774",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Solace Industrial",
+        "aliases": [
+          "Solace Industrial",
+          "Solace Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_58b193c1",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Tundra Industrial",
+        "aliases": [
+          "Tundra Industrial",
+          "Tundra Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_c55d602b",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Umber Industrial",
+        "aliases": [
+          "Umber Industrial",
+          "Umber Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_bc7b76f8",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Violet Industrial",
+        "aliases": [
+          "Violet Industrial",
+          "Violet Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_6f9f7194",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Weld Industrial",
+        "aliases": [
+          "Weld Industrial",
+          "Weld Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_a4c9e691",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Xenon Industrial",
+        "aliases": [
+          "Xenon Industrial",
+          "Xenon Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_de282054",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Yield Industrial",
+        "aliases": [
+          "Yield Industrial",
+          "Yield Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_9b6b9a9f",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Zephyr Industrial",
+        "aliases": [
+          "Zephyr Industrial",
+          "Zephyr Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_d91c62d6",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Anchor Industrial",
+        "aliases": [
+          "Anchor Industrial",
+          "Anchor Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_4a720540",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Brook Industrial",
+        "aliases": [
+          "Brook Industrial",
+          "Brook Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_4a65f9d9",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Canyon Industrial",
+        "aliases": [
+          "Canyon Industrial",
+          "Canyon Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_6edfb238",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Delta Industrial",
+        "aliases": [
+          "Delta Industrial",
+          "Delta Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_0fa0400d",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Echo Industrial",
+        "aliases": [
+          "Echo Industrial",
+          "Echo Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_fdb156fe",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Frost Industrial",
+        "aliases": [
+          "Frost Industrial",
+          "Frost Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_70c90423",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Glade Industrial",
+        "aliases": [
+          "Glade Industrial",
+          "Glade Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_768a337a",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Harbor Industrial",
+        "aliases": [
+          "Harbor Industrial",
+          "Harbor Ltd"
+        ]
+      },
+      {
+        "id": "sup_p9_910ffa37",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Iron Industrial",
+        "aliases": [
+          "Iron Industrial",
+          "Iron Ltd"
+        ]
+      }
+    ],
+    "products": [
+      {
+        "id": "prd_p9_b2c60f2a27",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Axiom Industrial assembly 0",
+        "sku": "SKU-00-0",
+        "supplier_ids": [
+          "sup_p9_46699994"
+        ],
+        "supplier_skus": {
+          "sup_p9_46699994": "SKU-00-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_5b99caab96",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Axiom Industrial assembly 1",
+        "sku": "SKU-00-1",
+        "supplier_ids": [
+          "sup_p9_46699994"
+        ],
+        "supplier_skus": {
+          "sup_p9_46699994": "SKU-00-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_3d734982d4",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Axiom Industrial assembly 2",
+        "sku": "SKU-00-2",
+        "supplier_ids": [
+          "sup_p9_46699994"
+        ],
+        "supplier_skus": {
+          "sup_p9_46699994": "SKU-00-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_4fe096a497",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Axiom Industrial assembly 3",
+        "sku": "SKU-00-3",
+        "supplier_ids": [
+          "sup_p9_46699994"
+        ],
+        "supplier_skus": {
+          "sup_p9_46699994": "SKU-00-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_18b5da113e",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Briar Industrial assembly 0",
+        "sku": "SKU-01-0",
+        "supplier_ids": [
+          "sup_p9_02712388"
+        ],
+        "supplier_skus": {
+          "sup_p9_02712388": "SKU-01-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_66b676b14f",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Briar Industrial assembly 1",
+        "sku": "SKU-01-1",
+        "supplier_ids": [
+          "sup_p9_02712388"
+        ],
+        "supplier_skus": {
+          "sup_p9_02712388": "SKU-01-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_2163c6f9b1",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Briar Industrial assembly 2",
+        "sku": "SKU-01-2",
+        "supplier_ids": [
+          "sup_p9_02712388"
+        ],
+        "supplier_skus": {
+          "sup_p9_02712388": "SKU-01-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_c7bc7d14d9",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Briar Industrial assembly 3",
+        "sku": "SKU-01-3",
+        "supplier_ids": [
+          "sup_p9_02712388"
+        ],
+        "supplier_skus": {
+          "sup_p9_02712388": "SKU-01-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_5efca3c511",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Cinder Industrial assembly 0",
+        "sku": "SKU-02-0",
+        "supplier_ids": [
+          "sup_p9_eb21d6eb"
+        ],
+        "supplier_skus": {
+          "sup_p9_eb21d6eb": "SKU-02-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_6cd7895c60",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Cinder Industrial assembly 1",
+        "sku": "SKU-02-1",
+        "supplier_ids": [
+          "sup_p9_eb21d6eb"
+        ],
+        "supplier_skus": {
+          "sup_p9_eb21d6eb": "SKU-02-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_7110620439",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Cinder Industrial assembly 2",
+        "sku": "SKU-02-2",
+        "supplier_ids": [
+          "sup_p9_eb21d6eb"
+        ],
+        "supplier_skus": {
+          "sup_p9_eb21d6eb": "SKU-02-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_f54aeaa715",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Cinder Industrial assembly 3",
+        "sku": "SKU-02-3",
+        "supplier_ids": [
+          "sup_p9_eb21d6eb"
+        ],
+        "supplier_skus": {
+          "sup_p9_eb21d6eb": "SKU-02-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_2c63cf7f6d",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Dusk Industrial assembly 0",
+        "sku": "SKU-03-0",
+        "supplier_ids": [
+          "sup_p9_75f5ec5d"
+        ],
+        "supplier_skus": {
+          "sup_p9_75f5ec5d": "SKU-03-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_4a1dc7299c",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Dusk Industrial assembly 1",
+        "sku": "SKU-03-1",
+        "supplier_ids": [
+          "sup_p9_75f5ec5d"
+        ],
+        "supplier_skus": {
+          "sup_p9_75f5ec5d": "SKU-03-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_ad1b5bb310",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Dusk Industrial assembly 2",
+        "sku": "SKU-03-2",
+        "supplier_ids": [
+          "sup_p9_75f5ec5d"
+        ],
+        "supplier_skus": {
+          "sup_p9_75f5ec5d": "SKU-03-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_7150ab98eb",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Dusk Industrial assembly 3",
+        "sku": "SKU-03-3",
+        "supplier_ids": [
+          "sup_p9_75f5ec5d"
+        ],
+        "supplier_skus": {
+          "sup_p9_75f5ec5d": "SKU-03-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_ca44c36787",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Ember Industrial assembly 0",
+        "sku": "SKU-04-0",
+        "supplier_ids": [
+          "sup_p9_ca9b6b90"
+        ],
+        "supplier_skus": {
+          "sup_p9_ca9b6b90": "SKU-04-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_88e65e4d69",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Ember Industrial assembly 1",
+        "sku": "SKU-04-1",
+        "supplier_ids": [
+          "sup_p9_ca9b6b90"
+        ],
+        "supplier_skus": {
+          "sup_p9_ca9b6b90": "SKU-04-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_85576600ce",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Ember Industrial assembly 2",
+        "sku": "SKU-04-2",
+        "supplier_ids": [
+          "sup_p9_ca9b6b90"
+        ],
+        "supplier_skus": {
+          "sup_p9_ca9b6b90": "SKU-04-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_c8372da097",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Ember Industrial assembly 3",
+        "sku": "SKU-04-3",
+        "supplier_ids": [
+          "sup_p9_ca9b6b90"
+        ],
+        "supplier_skus": {
+          "sup_p9_ca9b6b90": "SKU-04-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_3ff69766d9",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Fjord Industrial assembly 0",
+        "sku": "SKU-05-0",
+        "supplier_ids": [
+          "sup_p9_776f34ed"
+        ],
+        "supplier_skus": {
+          "sup_p9_776f34ed": "SKU-05-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_b5d27706b8",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Fjord Industrial assembly 1",
+        "sku": "SKU-05-1",
+        "supplier_ids": [
+          "sup_p9_776f34ed"
+        ],
+        "supplier_skus": {
+          "sup_p9_776f34ed": "SKU-05-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_4e99ac35f1",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Fjord Industrial assembly 2",
+        "sku": "SKU-05-2",
+        "supplier_ids": [
+          "sup_p9_776f34ed"
+        ],
+        "supplier_skus": {
+          "sup_p9_776f34ed": "SKU-05-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_9e6b0626ba",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Fjord Industrial assembly 3",
+        "sku": "SKU-05-3",
+        "supplier_ids": [
+          "sup_p9_776f34ed"
+        ],
+        "supplier_skus": {
+          "sup_p9_776f34ed": "SKU-05-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_528220e004",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Grove Industrial assembly 0",
+        "sku": "SKU-06-0",
+        "supplier_ids": [
+          "sup_p9_d16660c0"
+        ],
+        "supplier_skus": {
+          "sup_p9_d16660c0": "SKU-06-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_52997d208f",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Grove Industrial assembly 1",
+        "sku": "SKU-06-1",
+        "supplier_ids": [
+          "sup_p9_d16660c0"
+        ],
+        "supplier_skus": {
+          "sup_p9_d16660c0": "SKU-06-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_0ed27cf807",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Grove Industrial assembly 2",
+        "sku": "SKU-06-2",
+        "supplier_ids": [
+          "sup_p9_d16660c0"
+        ],
+        "supplier_skus": {
+          "sup_p9_d16660c0": "SKU-06-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_647df7453f",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Grove Industrial assembly 3",
+        "sku": "SKU-06-3",
+        "supplier_ids": [
+          "sup_p9_d16660c0"
+        ],
+        "supplier_skus": {
+          "sup_p9_d16660c0": "SKU-06-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_530b169d69",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Haven Industrial assembly 0",
+        "sku": "SKU-07-0",
+        "supplier_ids": [
+          "sup_p9_d82fbd20"
+        ],
+        "supplier_skus": {
+          "sup_p9_d82fbd20": "SKU-07-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_f54bec96f9",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Haven Industrial assembly 1",
+        "sku": "SKU-07-1",
+        "supplier_ids": [
+          "sup_p9_d82fbd20"
+        ],
+        "supplier_skus": {
+          "sup_p9_d82fbd20": "SKU-07-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_af3ee36a8c",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Haven Industrial assembly 2",
+        "sku": "SKU-07-2",
+        "supplier_ids": [
+          "sup_p9_d82fbd20"
+        ],
+        "supplier_skus": {
+          "sup_p9_d82fbd20": "SKU-07-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_3724fc30fe",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Haven Industrial assembly 3",
+        "sku": "SKU-07-3",
+        "supplier_ids": [
+          "sup_p9_d82fbd20"
+        ],
+        "supplier_skus": {
+          "sup_p9_d82fbd20": "SKU-07-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_2fbacc5015",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Iris Industrial assembly 0",
+        "sku": "SKU-08-0",
+        "supplier_ids": [
+          "sup_p9_e9bc8bde"
+        ],
+        "supplier_skus": {
+          "sup_p9_e9bc8bde": "SKU-08-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_ad76d106a0",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Iris Industrial assembly 1",
+        "sku": "SKU-08-1",
+        "supplier_ids": [
+          "sup_p9_e9bc8bde"
+        ],
+        "supplier_skus": {
+          "sup_p9_e9bc8bde": "SKU-08-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_743e419958",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Iris Industrial assembly 2",
+        "sku": "SKU-08-2",
+        "supplier_ids": [
+          "sup_p9_e9bc8bde"
+        ],
+        "supplier_skus": {
+          "sup_p9_e9bc8bde": "SKU-08-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_9280a16c2d",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Iris Industrial assembly 3",
+        "sku": "SKU-08-3",
+        "supplier_ids": [
+          "sup_p9_e9bc8bde"
+        ],
+        "supplier_skus": {
+          "sup_p9_e9bc8bde": "SKU-08-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_c64ccdd816",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Juniper Industrial assembly 0",
+        "sku": "SKU-09-0",
+        "supplier_ids": [
+          "sup_p9_20d2843d"
+        ],
+        "supplier_skus": {
+          "sup_p9_20d2843d": "SKU-09-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_2a23a81a88",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Juniper Industrial assembly 1",
+        "sku": "SKU-09-1",
+        "supplier_ids": [
+          "sup_p9_20d2843d"
+        ],
+        "supplier_skus": {
+          "sup_p9_20d2843d": "SKU-09-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_20c3609676",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Juniper Industrial assembly 2",
+        "sku": "SKU-09-2",
+        "supplier_ids": [
+          "sup_p9_20d2843d"
+        ],
+        "supplier_skus": {
+          "sup_p9_20d2843d": "SKU-09-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_58867aa75d",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Juniper Industrial assembly 3",
+        "sku": "SKU-09-3",
+        "supplier_ids": [
+          "sup_p9_20d2843d"
+        ],
+        "supplier_skus": {
+          "sup_p9_20d2843d": "SKU-09-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_30de2e4448",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Kestrel Industrial assembly 0",
+        "sku": "SKU-10-0",
+        "supplier_ids": [
+          "sup_p9_ef8a2207"
+        ],
+        "supplier_skus": {
+          "sup_p9_ef8a2207": "SKU-10-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_45dc4beb27",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Kestrel Industrial assembly 1",
+        "sku": "SKU-10-1",
+        "supplier_ids": [
+          "sup_p9_ef8a2207"
+        ],
+        "supplier_skus": {
+          "sup_p9_ef8a2207": "SKU-10-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_796fa2ea2a",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Kestrel Industrial assembly 2",
+        "sku": "SKU-10-2",
+        "supplier_ids": [
+          "sup_p9_ef8a2207"
+        ],
+        "supplier_skus": {
+          "sup_p9_ef8a2207": "SKU-10-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_2740d9827d",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Kestrel Industrial assembly 3",
+        "sku": "SKU-10-3",
+        "supplier_ids": [
+          "sup_p9_ef8a2207"
+        ],
+        "supplier_skus": {
+          "sup_p9_ef8a2207": "SKU-10-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_2b9bc5221a",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Lumen Industrial assembly 0",
+        "sku": "SKU-11-0",
+        "supplier_ids": [
+          "sup_p9_51ad63c5"
+        ],
+        "supplier_skus": {
+          "sup_p9_51ad63c5": "SKU-11-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_d6f48d0591",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Lumen Industrial assembly 1",
+        "sku": "SKU-11-1",
+        "supplier_ids": [
+          "sup_p9_51ad63c5"
+        ],
+        "supplier_skus": {
+          "sup_p9_51ad63c5": "SKU-11-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_5b2f95b309",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Lumen Industrial assembly 2",
+        "sku": "SKU-11-2",
+        "supplier_ids": [
+          "sup_p9_51ad63c5"
+        ],
+        "supplier_skus": {
+          "sup_p9_51ad63c5": "SKU-11-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_bd67377da4",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Lumen Industrial assembly 3",
+        "sku": "SKU-11-3",
+        "supplier_ids": [
+          "sup_p9_51ad63c5"
+        ],
+        "supplier_skus": {
+          "sup_p9_51ad63c5": "SKU-11-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_3bb16d53ef",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Mason Industrial assembly 0",
+        "sku": "SKU-12-0",
+        "supplier_ids": [
+          "sup_p9_396849bd"
+        ],
+        "supplier_skus": {
+          "sup_p9_396849bd": "SKU-12-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_3e3b5b6eab",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Mason Industrial assembly 1",
+        "sku": "SKU-12-1",
+        "supplier_ids": [
+          "sup_p9_396849bd"
+        ],
+        "supplier_skus": {
+          "sup_p9_396849bd": "SKU-12-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_fc3f673056",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Mason Industrial assembly 2",
+        "sku": "SKU-12-2",
+        "supplier_ids": [
+          "sup_p9_396849bd"
+        ],
+        "supplier_skus": {
+          "sup_p9_396849bd": "SKU-12-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_39d257a882",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Mason Industrial assembly 3",
+        "sku": "SKU-12-3",
+        "supplier_ids": [
+          "sup_p9_396849bd"
+        ],
+        "supplier_skus": {
+          "sup_p9_396849bd": "SKU-12-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_a66e4082d5",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Nimbus Industrial assembly 0",
+        "sku": "SKU-13-0",
+        "supplier_ids": [
+          "sup_p9_daf631ea"
+        ],
+        "supplier_skus": {
+          "sup_p9_daf631ea": "SKU-13-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_6987985639",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Nimbus Industrial assembly 1",
+        "sku": "SKU-13-1",
+        "supplier_ids": [
+          "sup_p9_daf631ea"
+        ],
+        "supplier_skus": {
+          "sup_p9_daf631ea": "SKU-13-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_2b01db46c0",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Nimbus Industrial assembly 2",
+        "sku": "SKU-13-2",
+        "supplier_ids": [
+          "sup_p9_daf631ea"
+        ],
+        "supplier_skus": {
+          "sup_p9_daf631ea": "SKU-13-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_74eab11c1e",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Nimbus Industrial assembly 3",
+        "sku": "SKU-13-3",
+        "supplier_ids": [
+          "sup_p9_daf631ea"
+        ],
+        "supplier_skus": {
+          "sup_p9_daf631ea": "SKU-13-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_862798e086",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Oriel Industrial assembly 0",
+        "sku": "SKU-14-0",
+        "supplier_ids": [
+          "sup_p9_054207c3"
+        ],
+        "supplier_skus": {
+          "sup_p9_054207c3": "SKU-14-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_bf939a762a",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Oriel Industrial assembly 1",
+        "sku": "SKU-14-1",
+        "supplier_ids": [
+          "sup_p9_054207c3"
+        ],
+        "supplier_skus": {
+          "sup_p9_054207c3": "SKU-14-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_e7bd874e68",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Oriel Industrial assembly 2",
+        "sku": "SKU-14-2",
+        "supplier_ids": [
+          "sup_p9_054207c3"
+        ],
+        "supplier_skus": {
+          "sup_p9_054207c3": "SKU-14-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_4851e962a7",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Oriel Industrial assembly 3",
+        "sku": "SKU-14-3",
+        "supplier_ids": [
+          "sup_p9_054207c3"
+        ],
+        "supplier_skus": {
+          "sup_p9_054207c3": "SKU-14-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_99be0b71c5",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Pillar Industrial assembly 0",
+        "sku": "SKU-15-0",
+        "supplier_ids": [
+          "sup_p9_55e6db20"
+        ],
+        "supplier_skus": {
+          "sup_p9_55e6db20": "SKU-15-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_e2cdbc956a",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Pillar Industrial assembly 1",
+        "sku": "SKU-15-1",
+        "supplier_ids": [
+          "sup_p9_55e6db20"
+        ],
+        "supplier_skus": {
+          "sup_p9_55e6db20": "SKU-15-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_9ca0fd1c8e",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Pillar Industrial assembly 2",
+        "sku": "SKU-15-2",
+        "supplier_ids": [
+          "sup_p9_55e6db20"
+        ],
+        "supplier_skus": {
+          "sup_p9_55e6db20": "SKU-15-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_98942ce9d7",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Pillar Industrial assembly 3",
+        "sku": "SKU-15-3",
+        "supplier_ids": [
+          "sup_p9_55e6db20"
+        ],
+        "supplier_skus": {
+          "sup_p9_55e6db20": "SKU-15-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_89087f2dca",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Quartz Industrial assembly 0",
+        "sku": "SKU-16-0",
+        "supplier_ids": [
+          "sup_p9_7ed727fc"
+        ],
+        "supplier_skus": {
+          "sup_p9_7ed727fc": "SKU-16-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_321bdbd123",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Quartz Industrial assembly 1",
+        "sku": "SKU-16-1",
+        "supplier_ids": [
+          "sup_p9_7ed727fc"
+        ],
+        "supplier_skus": {
+          "sup_p9_7ed727fc": "SKU-16-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_241b7ff1b0",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Quartz Industrial assembly 2",
+        "sku": "SKU-16-2",
+        "supplier_ids": [
+          "sup_p9_7ed727fc"
+        ],
+        "supplier_skus": {
+          "sup_p9_7ed727fc": "SKU-16-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_9e86f1c9f0",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Quartz Industrial assembly 3",
+        "sku": "SKU-16-3",
+        "supplier_ids": [
+          "sup_p9_7ed727fc"
+        ],
+        "supplier_skus": {
+          "sup_p9_7ed727fc": "SKU-16-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_f450801fca",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Raven Industrial assembly 0",
+        "sku": "SKU-17-0",
+        "supplier_ids": [
+          "sup_p9_8655d1b7"
+        ],
+        "supplier_skus": {
+          "sup_p9_8655d1b7": "SKU-17-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_1c043bd0f1",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Raven Industrial assembly 1",
+        "sku": "SKU-17-1",
+        "supplier_ids": [
+          "sup_p9_8655d1b7"
+        ],
+        "supplier_skus": {
+          "sup_p9_8655d1b7": "SKU-17-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_d4e68340a2",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Raven Industrial assembly 2",
+        "sku": "SKU-17-2",
+        "supplier_ids": [
+          "sup_p9_8655d1b7"
+        ],
+        "supplier_skus": {
+          "sup_p9_8655d1b7": "SKU-17-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_7194eb9b25",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Raven Industrial assembly 3",
+        "sku": "SKU-17-3",
+        "supplier_ids": [
+          "sup_p9_8655d1b7"
+        ],
+        "supplier_skus": {
+          "sup_p9_8655d1b7": "SKU-17-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_909f854ed9",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Solace Industrial assembly 0",
+        "sku": "SKU-18-0",
+        "supplier_ids": [
+          "sup_p9_ce373774"
+        ],
+        "supplier_skus": {
+          "sup_p9_ce373774": "SKU-18-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_293bc935bf",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Solace Industrial assembly 1",
+        "sku": "SKU-18-1",
+        "supplier_ids": [
+          "sup_p9_ce373774"
+        ],
+        "supplier_skus": {
+          "sup_p9_ce373774": "SKU-18-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_7ca74fe632",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Solace Industrial assembly 2",
+        "sku": "SKU-18-2",
+        "supplier_ids": [
+          "sup_p9_ce373774"
+        ],
+        "supplier_skus": {
+          "sup_p9_ce373774": "SKU-18-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_fed719e42c",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Solace Industrial assembly 3",
+        "sku": "SKU-18-3",
+        "supplier_ids": [
+          "sup_p9_ce373774"
+        ],
+        "supplier_skus": {
+          "sup_p9_ce373774": "SKU-18-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_c84107daf6",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Tundra Industrial assembly 0",
+        "sku": "SKU-19-0",
+        "supplier_ids": [
+          "sup_p9_58b193c1"
+        ],
+        "supplier_skus": {
+          "sup_p9_58b193c1": "SKU-19-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_af1d57460d",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Tundra Industrial assembly 1",
+        "sku": "SKU-19-1",
+        "supplier_ids": [
+          "sup_p9_58b193c1"
+        ],
+        "supplier_skus": {
+          "sup_p9_58b193c1": "SKU-19-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_59ea10ecc8",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Tundra Industrial assembly 2",
+        "sku": "SKU-19-2",
+        "supplier_ids": [
+          "sup_p9_58b193c1"
+        ],
+        "supplier_skus": {
+          "sup_p9_58b193c1": "SKU-19-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_bdc09f1b65",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Tundra Industrial assembly 3",
+        "sku": "SKU-19-3",
+        "supplier_ids": [
+          "sup_p9_58b193c1"
+        ],
+        "supplier_skus": {
+          "sup_p9_58b193c1": "SKU-19-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_31b1867243",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Umber Industrial assembly 0",
+        "sku": "SKU-20-0",
+        "supplier_ids": [
+          "sup_p9_c55d602b"
+        ],
+        "supplier_skus": {
+          "sup_p9_c55d602b": "SKU-20-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_55a42d5fdc",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Umber Industrial assembly 1",
+        "sku": "SKU-20-1",
+        "supplier_ids": [
+          "sup_p9_c55d602b"
+        ],
+        "supplier_skus": {
+          "sup_p9_c55d602b": "SKU-20-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_39024bcaed",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Umber Industrial assembly 2",
+        "sku": "SKU-20-2",
+        "supplier_ids": [
+          "sup_p9_c55d602b"
+        ],
+        "supplier_skus": {
+          "sup_p9_c55d602b": "SKU-20-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_771ece2a13",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Umber Industrial assembly 3",
+        "sku": "SKU-20-3",
+        "supplier_ids": [
+          "sup_p9_c55d602b"
+        ],
+        "supplier_skus": {
+          "sup_p9_c55d602b": "SKU-20-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_0a7639eb45",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Violet Industrial assembly 0",
+        "sku": "SKU-21-0",
+        "supplier_ids": [
+          "sup_p9_bc7b76f8"
+        ],
+        "supplier_skus": {
+          "sup_p9_bc7b76f8": "SKU-21-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_7c87c1dec4",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Violet Industrial assembly 1",
+        "sku": "SKU-21-1",
+        "supplier_ids": [
+          "sup_p9_bc7b76f8"
+        ],
+        "supplier_skus": {
+          "sup_p9_bc7b76f8": "SKU-21-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_ae8d0e3455",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Violet Industrial assembly 2",
+        "sku": "SKU-21-2",
+        "supplier_ids": [
+          "sup_p9_bc7b76f8"
+        ],
+        "supplier_skus": {
+          "sup_p9_bc7b76f8": "SKU-21-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_5f658ff837",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Violet Industrial assembly 3",
+        "sku": "SKU-21-3",
+        "supplier_ids": [
+          "sup_p9_bc7b76f8"
+        ],
+        "supplier_skus": {
+          "sup_p9_bc7b76f8": "SKU-21-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_fb37e2be7b",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Weld Industrial assembly 0",
+        "sku": "SKU-22-0",
+        "supplier_ids": [
+          "sup_p9_6f9f7194"
+        ],
+        "supplier_skus": {
+          "sup_p9_6f9f7194": "SKU-22-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_7fefd76c0a",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Weld Industrial assembly 1",
+        "sku": "SKU-22-1",
+        "supplier_ids": [
+          "sup_p9_6f9f7194"
+        ],
+        "supplier_skus": {
+          "sup_p9_6f9f7194": "SKU-22-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_011905c00b",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Weld Industrial assembly 2",
+        "sku": "SKU-22-2",
+        "supplier_ids": [
+          "sup_p9_6f9f7194"
+        ],
+        "supplier_skus": {
+          "sup_p9_6f9f7194": "SKU-22-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_3de7ffc761",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Weld Industrial assembly 3",
+        "sku": "SKU-22-3",
+        "supplier_ids": [
+          "sup_p9_6f9f7194"
+        ],
+        "supplier_skus": {
+          "sup_p9_6f9f7194": "SKU-22-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_9113ac8a15",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Xenon Industrial assembly 0",
+        "sku": "SKU-23-0",
+        "supplier_ids": [
+          "sup_p9_a4c9e691"
+        ],
+        "supplier_skus": {
+          "sup_p9_a4c9e691": "SKU-23-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_cd49eebe79",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Xenon Industrial assembly 1",
+        "sku": "SKU-23-1",
+        "supplier_ids": [
+          "sup_p9_a4c9e691"
+        ],
+        "supplier_skus": {
+          "sup_p9_a4c9e691": "SKU-23-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_881ed306b1",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Xenon Industrial assembly 2",
+        "sku": "SKU-23-2",
+        "supplier_ids": [
+          "sup_p9_a4c9e691"
+        ],
+        "supplier_skus": {
+          "sup_p9_a4c9e691": "SKU-23-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_97a6f574fb",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Xenon Industrial assembly 3",
+        "sku": "SKU-23-3",
+        "supplier_ids": [
+          "sup_p9_a4c9e691"
+        ],
+        "supplier_skus": {
+          "sup_p9_a4c9e691": "SKU-23-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_f081e923c2",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Yield Industrial assembly 0",
+        "sku": "SKU-24-0",
+        "supplier_ids": [
+          "sup_p9_de282054"
+        ],
+        "supplier_skus": {
+          "sup_p9_de282054": "SKU-24-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_791cf1cc89",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Yield Industrial assembly 1",
+        "sku": "SKU-24-1",
+        "supplier_ids": [
+          "sup_p9_de282054"
+        ],
+        "supplier_skus": {
+          "sup_p9_de282054": "SKU-24-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_6dd6e1ee33",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Yield Industrial assembly 2",
+        "sku": "SKU-24-2",
+        "supplier_ids": [
+          "sup_p9_de282054"
+        ],
+        "supplier_skus": {
+          "sup_p9_de282054": "SKU-24-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_d22e1f02c1",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Yield Industrial assembly 3",
+        "sku": "SKU-24-3",
+        "supplier_ids": [
+          "sup_p9_de282054"
+        ],
+        "supplier_skus": {
+          "sup_p9_de282054": "SKU-24-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_cfc105d756",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Zephyr Industrial assembly 0",
+        "sku": "SKU-25-0",
+        "supplier_ids": [
+          "sup_p9_9b6b9a9f"
+        ],
+        "supplier_skus": {
+          "sup_p9_9b6b9a9f": "SKU-25-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_670596447f",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Zephyr Industrial assembly 1",
+        "sku": "SKU-25-1",
+        "supplier_ids": [
+          "sup_p9_9b6b9a9f"
+        ],
+        "supplier_skus": {
+          "sup_p9_9b6b9a9f": "SKU-25-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_f44e3b7a4b",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Zephyr Industrial assembly 2",
+        "sku": "SKU-25-2",
+        "supplier_ids": [
+          "sup_p9_9b6b9a9f"
+        ],
+        "supplier_skus": {
+          "sup_p9_9b6b9a9f": "SKU-25-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_a702847f0f",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Zephyr Industrial assembly 3",
+        "sku": "SKU-25-3",
+        "supplier_ids": [
+          "sup_p9_9b6b9a9f"
+        ],
+        "supplier_skus": {
+          "sup_p9_9b6b9a9f": "SKU-25-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_ae93e46b1b",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Anchor Industrial assembly 0",
+        "sku": "SKU-26-0",
+        "supplier_ids": [
+          "sup_p9_d91c62d6"
+        ],
+        "supplier_skus": {
+          "sup_p9_d91c62d6": "SKU-26-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_7a114a34f0",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Anchor Industrial assembly 1",
+        "sku": "SKU-26-1",
+        "supplier_ids": [
+          "sup_p9_d91c62d6"
+        ],
+        "supplier_skus": {
+          "sup_p9_d91c62d6": "SKU-26-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_31d0bda549",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Anchor Industrial assembly 2",
+        "sku": "SKU-26-2",
+        "supplier_ids": [
+          "sup_p9_d91c62d6"
+        ],
+        "supplier_skus": {
+          "sup_p9_d91c62d6": "SKU-26-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_b24b22d987",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Anchor Industrial assembly 3",
+        "sku": "SKU-26-3",
+        "supplier_ids": [
+          "sup_p9_d91c62d6"
+        ],
+        "supplier_skus": {
+          "sup_p9_d91c62d6": "SKU-26-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_e2da87842a",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Brook Industrial assembly 0",
+        "sku": "SKU-27-0",
+        "supplier_ids": [
+          "sup_p9_4a720540"
+        ],
+        "supplier_skus": {
+          "sup_p9_4a720540": "SKU-27-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_fd493944ea",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Brook Industrial assembly 1",
+        "sku": "SKU-27-1",
+        "supplier_ids": [
+          "sup_p9_4a720540"
+        ],
+        "supplier_skus": {
+          "sup_p9_4a720540": "SKU-27-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_5ad1efbb05",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Brook Industrial assembly 2",
+        "sku": "SKU-27-2",
+        "supplier_ids": [
+          "sup_p9_4a720540"
+        ],
+        "supplier_skus": {
+          "sup_p9_4a720540": "SKU-27-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_7dc67a497f",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Brook Industrial assembly 3",
+        "sku": "SKU-27-3",
+        "supplier_ids": [
+          "sup_p9_4a720540"
+        ],
+        "supplier_skus": {
+          "sup_p9_4a720540": "SKU-27-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_9e63e10f49",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Canyon Industrial assembly 0",
+        "sku": "SKU-28-0",
+        "supplier_ids": [
+          "sup_p9_4a65f9d9"
+        ],
+        "supplier_skus": {
+          "sup_p9_4a65f9d9": "SKU-28-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_98bf8fb228",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Canyon Industrial assembly 1",
+        "sku": "SKU-28-1",
+        "supplier_ids": [
+          "sup_p9_4a65f9d9"
+        ],
+        "supplier_skus": {
+          "sup_p9_4a65f9d9": "SKU-28-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_34ee64f157",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Canyon Industrial assembly 2",
+        "sku": "SKU-28-2",
+        "supplier_ids": [
+          "sup_p9_4a65f9d9"
+        ],
+        "supplier_skus": {
+          "sup_p9_4a65f9d9": "SKU-28-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_98ede13374",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Canyon Industrial assembly 3",
+        "sku": "SKU-28-3",
+        "supplier_ids": [
+          "sup_p9_4a65f9d9"
+        ],
+        "supplier_skus": {
+          "sup_p9_4a65f9d9": "SKU-28-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_8eca796e73",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Delta Industrial assembly 0",
+        "sku": "SKU-29-0",
+        "supplier_ids": [
+          "sup_p9_6edfb238"
+        ],
+        "supplier_skus": {
+          "sup_p9_6edfb238": "SKU-29-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_5424818c14",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Delta Industrial assembly 1",
+        "sku": "SKU-29-1",
+        "supplier_ids": [
+          "sup_p9_6edfb238"
+        ],
+        "supplier_skus": {
+          "sup_p9_6edfb238": "SKU-29-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_8d4bddecd9",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Delta Industrial assembly 2",
+        "sku": "SKU-29-2",
+        "supplier_ids": [
+          "sup_p9_6edfb238"
+        ],
+        "supplier_skus": {
+          "sup_p9_6edfb238": "SKU-29-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_6dffd14435",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Delta Industrial assembly 3",
+        "sku": "SKU-29-3",
+        "supplier_ids": [
+          "sup_p9_6edfb238"
+        ],
+        "supplier_skus": {
+          "sup_p9_6edfb238": "SKU-29-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_9b7a4be80b",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Echo Industrial assembly 0",
+        "sku": "SKU-30-0",
+        "supplier_ids": [
+          "sup_p9_0fa0400d"
+        ],
+        "supplier_skus": {
+          "sup_p9_0fa0400d": "SKU-30-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_a51c2c885c",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Echo Industrial assembly 1",
+        "sku": "SKU-30-1",
+        "supplier_ids": [
+          "sup_p9_0fa0400d"
+        ],
+        "supplier_skus": {
+          "sup_p9_0fa0400d": "SKU-30-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_40dad214b6",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Echo Industrial assembly 2",
+        "sku": "SKU-30-2",
+        "supplier_ids": [
+          "sup_p9_0fa0400d"
+        ],
+        "supplier_skus": {
+          "sup_p9_0fa0400d": "SKU-30-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_171a95a682",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Echo Industrial assembly 3",
+        "sku": "SKU-30-3",
+        "supplier_ids": [
+          "sup_p9_0fa0400d"
+        ],
+        "supplier_skus": {
+          "sup_p9_0fa0400d": "SKU-30-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_c25c4cc54e",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Frost Industrial assembly 0",
+        "sku": "SKU-31-0",
+        "supplier_ids": [
+          "sup_p9_fdb156fe"
+        ],
+        "supplier_skus": {
+          "sup_p9_fdb156fe": "SKU-31-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_8bfd570d0a",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Frost Industrial assembly 1",
+        "sku": "SKU-31-1",
+        "supplier_ids": [
+          "sup_p9_fdb156fe"
+        ],
+        "supplier_skus": {
+          "sup_p9_fdb156fe": "SKU-31-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_72233fcd4f",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Frost Industrial assembly 2",
+        "sku": "SKU-31-2",
+        "supplier_ids": [
+          "sup_p9_fdb156fe"
+        ],
+        "supplier_skus": {
+          "sup_p9_fdb156fe": "SKU-31-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_94630668f9",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Frost Industrial assembly 3",
+        "sku": "SKU-31-3",
+        "supplier_ids": [
+          "sup_p9_fdb156fe"
+        ],
+        "supplier_skus": {
+          "sup_p9_fdb156fe": "SKU-31-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_bb96ddaf67",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Glade Industrial assembly 0",
+        "sku": "SKU-32-0",
+        "supplier_ids": [
+          "sup_p9_70c90423"
+        ],
+        "supplier_skus": {
+          "sup_p9_70c90423": "SKU-32-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_749c59d871",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Glade Industrial assembly 1",
+        "sku": "SKU-32-1",
+        "supplier_ids": [
+          "sup_p9_70c90423"
+        ],
+        "supplier_skus": {
+          "sup_p9_70c90423": "SKU-32-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_e42a504233",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Glade Industrial assembly 2",
+        "sku": "SKU-32-2",
+        "supplier_ids": [
+          "sup_p9_70c90423"
+        ],
+        "supplier_skus": {
+          "sup_p9_70c90423": "SKU-32-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_10f694ecc4",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Glade Industrial assembly 3",
+        "sku": "SKU-32-3",
+        "supplier_ids": [
+          "sup_p9_70c90423"
+        ],
+        "supplier_skus": {
+          "sup_p9_70c90423": "SKU-32-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_1ddb128a00",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Harbor Industrial assembly 0",
+        "sku": "SKU-33-0",
+        "supplier_ids": [
+          "sup_p9_768a337a"
+        ],
+        "supplier_skus": {
+          "sup_p9_768a337a": "SKU-33-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_36af5bf8a0",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Harbor Industrial assembly 1",
+        "sku": "SKU-33-1",
+        "supplier_ids": [
+          "sup_p9_768a337a"
+        ],
+        "supplier_skus": {
+          "sup_p9_768a337a": "SKU-33-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_d37aa47fd2",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Harbor Industrial assembly 2",
+        "sku": "SKU-33-2",
+        "supplier_ids": [
+          "sup_p9_768a337a"
+        ],
+        "supplier_skus": {
+          "sup_p9_768a337a": "SKU-33-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_2cc94a8da1",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Harbor Industrial assembly 3",
+        "sku": "SKU-33-3",
+        "supplier_ids": [
+          "sup_p9_768a337a"
+        ],
+        "supplier_skus": {
+          "sup_p9_768a337a": "SKU-33-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_ff918f1974",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Iron Industrial assembly 0",
+        "sku": "SKU-34-0",
+        "supplier_ids": [
+          "sup_p9_910ffa37"
+        ],
+        "supplier_skus": {
+          "sup_p9_910ffa37": "SKU-34-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_c9822bbed3",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Iron Industrial assembly 1",
+        "sku": "SKU-34-1",
+        "supplier_ids": [
+          "sup_p9_910ffa37"
+        ],
+        "supplier_skus": {
+          "sup_p9_910ffa37": "SKU-34-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_503a3a7a2a",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Iron Industrial assembly 2",
+        "sku": "SKU-34-2",
+        "supplier_ids": [
+          "sup_p9_910ffa37"
+        ],
+        "supplier_skus": {
+          "sup_p9_910ffa37": "SKU-34-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p9_f82c472477",
+        "tenant_id": "tenant_benchmark",
+        "name": "P9 Iron Industrial assembly 3",
+        "sku": "SKU-34-3",
+        "supplier_ids": [
+          "sup_p9_910ffa37"
+        ],
+        "supplier_skus": {
+          "sup_p9_910ffa37": "SKU-34-3"
+        },
+        "aliases": []
+      }
+    ]
+  },
+  "note": "Phase 9 fresh holdout catalog"
+}

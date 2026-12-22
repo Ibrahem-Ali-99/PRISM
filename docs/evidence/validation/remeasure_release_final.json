@@ -1,0 +1,82 @@
+{
+  "label": "release",
+  "readiness_phase5d": {
+    "documents": 297,
+    "automation_all": {
+      "numerator": 195,
+      "denominator": 297,
+      "rate": 0.6566,
+      "wilson_95ci": [
+        0.6009,
+        0.7083
+      ]
+    },
+    "automation_eligible_invoices": {
+      "numerator": 56,
+      "denominator": 88,
+      "rate": 0.6364,
+      "wilson_95ci": [
+        0.5321,
+        0.7292
+      ]
+    },
+    "incorrect_auto_ready_header_fields_only": 0,
+    "incorrect_auto_ready_strict": {
+      "numerator": 0,
+      "denominator": 195,
+      "rate": 0.0,
+      "wilson_95ci": [
+        0.0,
+        0.0193
+      ]
+    },
+    "strict_components": {
+      "header_wrong": 0,
+      "lines_wrong": 0,
+      "invalid_invoice": 0
+    }
+  },
+  "extraction_phase5d_final": {
+    "digital_pdf": {
+      "documents": 40,
+      "critical_field_f1": 0.9524,
+      "line_cell_f1": 1.0
+    },
+    "synthetic_scan_png": {
+      "documents": 40,
+      "critical_field_f1": 0.6111,
+      "line_cell_f1": 0.175
+    },
+    "all": {
+      "documents": 80,
+      "critical_field_f1": 0.7868,
+      "line_cell_f1": 0.5632
+    }
+  },
+  "reconciliation_phase3b": {
+    "dev_and_calibration": {
+      "decision_accuracy": {
+        "numerator": 184,
+        "denominator": 184,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.9795,
+          1.0
+        ]
+      },
+      "false_passes": 0
+    },
+    "held_out": {
+      "decision_accuracy": {
+        "numerator": 26,
+        "denominator": 26,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.8713,
+          1.0
+        ]
+      },
+      "false_passes": 0
+    }
+  }
+}

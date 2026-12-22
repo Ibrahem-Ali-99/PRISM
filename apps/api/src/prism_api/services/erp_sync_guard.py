@@ -17,8 +17,11 @@ from prism_api.models import (
     ReconciliationRunStatus,
     SupplierInvoice,
     SupplierInvoiceLine,
+    TolerancePolicy,
 )
 from prism_api.services.odoo_client import OdooClient
+from prism_api.services.reconciliation import _policy_from_row, invoice_snapshot
+from prism_intelligence.reconciliation.engine import line_integrity_exceptions
 
 
 def revalidate_before_erp_sync(db: Session, *, operation) -> None:
@@ -31,6 +34,15 @@ def revalidate_before_erp_sync(db: Session, *, operation) -> None:
     inv = db.get(SupplierInvoice, operation.supplier_invoice_id)
     if not inv or inv.tenant_id != operation.tenant_id:
         raise ValueError("invoice_not_found")
+    # Approvals recorded before these checks existed must not reach the ERP.
+    policy_row = db.get(TolerancePolicy, run.tolerance_policy_id)
+    stored_lines = db.scalars(
+        select(SupplierInvoiceLine).where(SupplierInvoiceLine.supplier_invoice_id == inv.id)
+    ).all()
+    problems = line_integrity_exceptions(invoice_snapshot(inv, stored_lines), _policy_from_row(policy_row))
+    if problems:
+        raise ValueError(f"invoice_lines_invalid:{problems[0].message}")
+
     if not inv.purchase_order_id:
         raise ValueError("missing_purchase_order")
 

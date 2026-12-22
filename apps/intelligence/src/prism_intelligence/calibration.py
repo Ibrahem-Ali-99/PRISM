@@ -27,6 +27,14 @@ _BLOCKING_VALIDATION_PREFIXES = (
     "processing_error",
 )
 
+PRICE_DISCREPANCY_BLOCKER = "reconciliation_price_discrepancy"
+
+_ROLLUP_MISMATCH_PREFIXES = (
+    "line_items_vs_subtotal_mismatch",
+    "line_items_vs_total_mismatch",
+    "line_items_plus_tax_vs_total_mismatch",
+)
+
 
 @dataclass
 class ReadinessAssessment:
@@ -64,15 +72,16 @@ def _blocking_validation_errors(payload: dict[str, Any]) -> list[str]:
     errors = list(payload.get("validation_errors") or [])
     blocking: list[str] = []
     for err in errors:
+        if any(err.startswith(f"{pfx}:") for pfx in _ROLLUP_MISMATCH_PREFIXES):
+            continue
+        if err in _ROLLUP_MISMATCH_PREFIXES:
+            blocking.append(err)
+            continue
         if err.startswith("missing_required_field:"):
             blocking.append(err)
-        elif err in (
-            "financial_totals_inconsistent",
-            "critical_field_llm_unverified",
-            "line_items_vs_subtotal_mismatch",
-            "line_items_vs_total_mismatch",
-            "line_items_plus_tax_vs_total_mismatch",
-        ):
+        elif err == "financial_totals_inconsistent":
+            blocking.append(err)
+        elif err == "critical_field_llm_unverified":
             blocking.append(err)
         elif err.startswith("line_internal_inconsistent:"):
             blocking.append(err)
@@ -122,6 +131,8 @@ def assess_extraction_readiness(
 
     doc_type = payload.get("document_type") or "invoice"
     if doc_type == "invoice":
+        if not payload.get("line_items"):
+            reasons.append("missing_line_items")
         for money_key in ("subtotal", "tax", "total"):
             if money_key not in _critical_field_keys(payload):
                 continue
@@ -229,6 +240,9 @@ def assess_reconciliation_readiness(reconciliation_block: dict[str, Any] | None)
         blockers.append(f"reconciliation_outcome:{outcome or 'none'}")
     if reconciliation_block.get("critical_exception_count", 0) > 0:
         blockers.append("reconciliation_critical_exceptions")
+    # A price that differs from the purchase order has no recorded explanation: a person decides.
+    if "price_discrepancy" in (reconciliation_block.get("exception_reasons") or []):
+        blockers.append(PRICE_DISCREPANCY_BLOCKER)
     return blockers
 
 

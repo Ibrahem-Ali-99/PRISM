@@ -34,18 +34,32 @@ See [docs/architecture.md](docs/architecture.md).
 
 ---
 
-## Verified engineering benchmarks (synthetic)
+## Benchmarks (synthetic data)
 
-| Area | Highlight | Source |
-|------|-----------|--------|
-| Digital PDF critical F1 | **0.952** (n=40) | `phase5d_sealed_evaluation.json` |
-| Incorrect auto-readiness | **0** / 297 docs | `phase5d_readiness_evaluation.json` |
-| Eligible invoice automation | **66%** of **97** eligible invoices | `automation_coverage_eligible` (not the 297-doc denominator) |
-| Live ERP E2E | 1 new draft bill | `phase4b_fresh_integration.json` |
+**Release status: not ready as general invoice automation.**
 
-Full tables: [docs/BENCHMARK_REPORT.md](docs/BENCHMARK_REPORT.md)
+Unseen data, code frozen before generation (2026-12-22, before the fixes below):
 
-**Not claimed:** production customer SLAs; unattended scan-only AP.
+| Cohort | Digital field F1 | Digital line F1 | Valid digital automated | Incorrect auto-ready |
+|--------|------------------|-----------------|-------------------------|----------------------|
+| New suppliers, familiar templates (n=210) | 1.000 | 0.364 | 70/70 | **35/70** |
+| Unseen layouts and conventions (n=216) | 0.295 | 0.000 | 0/86 | 0/0 |
+
+The 35 incorrect cases had no extracted lines. The corrective release blocks them; re-scored on the same, now seen,
+cohort it automates 35/70 with 0 incorrect.
+
+Familiar templates the extractors were developed against (regression figures, corrective release):
+
+| Claim | Previously published (superseded) | Corrected |
+|-------|-----------------------------------|-----------|
+| Automation, all documents | 70.4% of 297 | 65.7% (195/297) |
+| Automation, eligible invoices | 66% of 97 | 63.6% (56/88) |
+| Incorrect auto-ready | 0 / 297, header fields only | 0/195, including line items (published code: 1/209) |
+| Digital PDF critical-field F1 | 0.952 (n=40) | 0.952; line items were 0.000 on the published code |
+
+Details, earlier results and their limits: [docs/BENCHMARK_REPORT.md](docs/BENCHMARK_REPORT.md)
+
+**Not claimed:** general-purpose invoice automation, scanned-document automation, production SLAs.
 
 ---
 
@@ -139,7 +153,7 @@ $env:PRISM_EVAL_PHASE5D="1"
 
 ## Project status
 
-[PRISM_STATUS.md](PRISM_STATUS.md) — phase history and release readiness.
+[PRISM_STATUS.md](PRISM_STATUS.md) — release readiness and limitations.
 
 ---
 
@@ -149,15 +163,15 @@ $env:PRISM_EVAL_PHASE5D="1"
 
 ### Evidence-backed bullets (portfolio description)
 
-- Built hybrid PDF/OCR extraction with **0.952 digital critical F1** on an independent sealed cohort (n=40).
-- Achieved **0 incorrect automatic approval** decisions across 297-document readiness evaluation.
-- Delivered genuine **Odoo 18** integration: authorized sync creates a verifiable draft vendor bill with readback.
-- Implemented three-way reconciliation, exception workflow, and reviewer/approver segregation.
+- Built a hybrid PDF/OCR invoice pipeline with catalog matching and three-way reconciliation, evaluated on frozen synthetic cohorts.
+- Delivered **Odoo 18** integration: authorized sync creates a draft vendor bill with readback, without duplicates on replay.
+- Implemented exception workflow and reviewer/approver segregation.
 
 ### Remaining limitations
 
-- Synthetic scan extraction **~0.57 F1** — manual review default for scans.
+- Extraction is template-specific and does not generalize to unseen layouts.
+- Releases before the corrective release passed invoices with missing or misread lines; do not use them.
+- Scanned documents require review; the worker image has no Tesseract.
 - Showcase mode is read-only; live demo requires local stack.
-- Line-item completeness on degraded scans remains weak.
 
-**Release readiness:** Portfolio demonstration **ready**; unattended production scan AP **not ready**.
+**Release readiness:** Suitable only as a template-specific demonstration; **not** general invoice automation.

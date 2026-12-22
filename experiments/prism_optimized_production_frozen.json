@@ -1,0 +1,33 @@
+{
+  "frozen_at": "2026-12-22T16:00:00Z",
+  "phase": "optimized_production_locked",
+  "locked": true,
+  "note": "Final optimized stack after bounded sprint. No further extraction changes. Includes pdfplumber tab-n normalize (default on), P8/commercial parsers, financial recovery, mandatory reconciliation when enabled in eval harness.",
+  "prior_configs": [
+    "experiments/phase8_optimized_frozen_config.json",
+    "experiments/phase7_frozen_config.json",
+    "experiments/phase5d_frozen_config.json"
+  ],
+  "extraction": {
+    "strategy": "hybrid",
+    "financial_recovery": true,
+    "table_extract": true,
+    "pdfplumber_tab_normalize": true
+  },
+  "entity_matching": {
+    "matcher": "hybrid",
+    "enable_semantic": false
+  },
+  "calibration": {
+    "min_critical_field_confidence": 0.75,
+    "min_entity_auto_confidence": 0.92,
+    "require_line_entity_matches_for_auto_ready": false,
+    "requires_reconciliation_for_auto_ready": true,
+    "advisory_validation_errors": [
+      "line_items_vs_subtotal_mismatch",
+      "line_items_vs_total_mismatch",
+      "line_items_plus_tax_vs_total_mismatch"
+    ],
+    "scan_default_review_required": true
+  }
+}

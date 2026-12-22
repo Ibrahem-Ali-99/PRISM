@@ -8,6 +8,11 @@ export function ShowcaseBanner() {
     >
       <strong>Recorded demonstration</strong> — metrics and documents are frozen fixtures. No live ERP writes or
       uploads; mutations are disabled in this mode.
+      <span className="block">
+        Document and reconciliation records were captured before the reconciliation fixes; a recorded &ldquo;passed&rdquo;
+        or &ldquo;ready&rdquo; status, or an invoiced quantity of 0, may be a result of those defects. Do not read them as current
+        behaviour.
+      </span>
     </div>
   );
 }

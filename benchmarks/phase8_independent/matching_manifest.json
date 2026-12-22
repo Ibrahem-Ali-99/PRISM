@@ -1,0 +1,2451 @@
+{
+  "schema_version": 1,
+  "tenant_id": "tenant_benchmark",
+  "catalog": {
+    "suppliers": [
+      {
+        "id": "sup_p8_983e10ea",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Sterling Wire Co",
+        "aliases": [
+          "Sterling Wire Co",
+          "Sterling Wire Co Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_a72f8b15",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Harbor Valve LLC",
+        "aliases": [
+          "Harbor Valve LLC",
+          "Harbor Valve LLC Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_7e8bdb1c",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Mesa Chemical Supply",
+        "aliases": [
+          "Mesa Chemical Supply",
+          "Mesa Chemical Supply Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_29175ea5",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Ridgeline Fasteners",
+        "aliases": [
+          "Ridgeline Fasteners",
+          "Ridgeline Fasteners Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_7335dfa8",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Cobalt Sensor Works",
+        "aliases": [
+          "Cobalt Sensor Works",
+          "Cobalt Sensor Works Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_5496cc2e",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Prairie Grain Milling",
+        "aliases": [
+          "Prairie Grain Milling",
+          "Prairie Grain Milling Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_075afce9",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Summit Pallet Group",
+        "aliases": [
+          "Summit Pallet Group",
+          "Summit Pallet Group Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_f6f4195e",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Nova Electric Motors",
+        "aliases": [
+          "Nova Electric Motors",
+          "Nova Electric Motors Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_4df633eb",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Cedar Packaging Ltd",
+        "aliases": [
+          "Cedar Packaging Ltd",
+          "Cedar Packaging Ltd Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_bce7e592",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Orion Hydraulics",
+        "aliases": [
+          "Orion Hydraulics",
+          "Orion Hydraulics Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_4f44a671",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Flint Refractory GmbH",
+        "aliases": [
+          "Flint Refractory GmbH",
+          "Flint Refractory GmbH Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_442867d2",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Lattice PCB Fabricators",
+        "aliases": [
+          "Lattice PCB Fabricators",
+          "Lattice PCB Fabricators Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_402ab22c",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Copperfield Tubing",
+        "aliases": [
+          "Copperfield Tubing",
+          "Copperfield Tubing Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_0c4e0aca",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Granite Industrial Coatings",
+        "aliases": [
+          "Granite Industrial Coatings",
+          "Granite Industrial Coatings Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_0ed9e326",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Larkspur Logistics",
+        "aliases": [
+          "Larkspur Logistics",
+          "Larkspur Logistics Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_7115b108",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Tidal Pump Technologies",
+        "aliases": [
+          "Tidal Pump Technologies",
+          "Tidal Pump Technologies Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_59c7f2e3",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Amber Adhesives SA",
+        "aliases": [
+          "Amber Adhesives SA",
+          "Amber Adhesives SA Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_129d415d",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Vertex Safety Gear",
+        "aliases": [
+          "Vertex Safety Gear",
+          "Vertex Safety Gear Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_238c69e0",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Willow Textile Imports",
+        "aliases": [
+          "Willow Textile Imports",
+          "Willow Textile Imports Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_96287763",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Zephyr Cooling Systems",
+        "aliases": [
+          "Zephyr Cooling Systems",
+          "Zephyr Cooling Systems Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_fa55abc0",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Irongate Foundry",
+        "aliases": [
+          "Irongate Foundry",
+          "Irongate Foundry Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_d7ef8813",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Marble Automation Inc",
+        "aliases": [
+          "Marble Automation Inc",
+          "Marble Automation Inc Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_cf9725b2",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Nimbus Cloud Racks",
+        "aliases": [
+          "Nimbus Cloud Racks",
+          "Nimbus Cloud Racks Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_e5e5c10a",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Opal Instrumentation",
+        "aliases": [
+          "Opal Instrumentation",
+          "Opal Instrumentation Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_06f51717",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Quartz Bearing Co",
+        "aliases": [
+          "Quartz Bearing Co",
+          "Quartz Bearing Co Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_ea163603",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Redwood Lumber Partners",
+        "aliases": [
+          "Redwood Lumber Partners",
+          "Redwood Lumber Partners Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_70984fec",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Sapphire Lens Labs",
+        "aliases": [
+          "Sapphire Lens Labs",
+          "Sapphire Lens Labs Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_35508d72",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Thunderbolt Cables",
+        "aliases": [
+          "Thunderbolt Cables",
+          "Thunderbolt Cables Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_df9b37d6",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Upland Ceramics",
+        "aliases": [
+          "Upland Ceramics",
+          "Upland Ceramics Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_753b3621",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Vivid Dye Works",
+        "aliases": [
+          "Vivid Dye Works",
+          "Vivid Dye Works Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_45b7e486",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Whitestone Aggregates",
+        "aliases": [
+          "Whitestone Aggregates",
+          "Whitestone Aggregates Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_8b55df0b",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Xenon Lighting EU",
+        "aliases": [
+          "Xenon Lighting EU",
+          "Xenon Lighting EU Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_5ab44168",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Yarn Works International",
+        "aliases": [
+          "Yarn Works International",
+          "Yarn Works International Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_36510d23",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Zinc Galvanizing PLC",
+        "aliases": [
+          "Zinc Galvanizing PLC",
+          "Zinc Galvanizing PLC Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_60347380",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Atlas Forge Tools",
+        "aliases": [
+          "Atlas Forge Tools",
+          "Atlas Forge Tools Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_d1c56a68",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Bridgewater Filters",
+        "aliases": [
+          "Bridgewater Filters",
+          "Bridgewater Filters Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_989db41b",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Cascade Hose & Fitting",
+        "aliases": [
+          "Cascade Hose & Fitting",
+          "Cascade Hose & Fitting Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_89b1f4a5",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Driftwood Marine Parts",
+        "aliases": [
+          "Driftwood Marine Parts",
+          "Driftwood Marine Parts Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_fbb476b2",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Ember Steel Treating",
+        "aliases": [
+          "Ember Steel Treating",
+          "Ember Steel Treating Ltd"
+        ]
+      },
+      {
+        "id": "sup_p8_ef215632",
+        "tenant_id": "tenant_benchmark",
+        "name": "P8 Falcon Robotics Parts",
+        "aliases": [
+          "Falcon Robotics Parts",
+          "Falcon Robotics Parts Ltd"
+        ]
+      }
+    ],
+    "products": [
+      {
+        "id": "prd_p8_eea468390d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Sterling grade-0 assembly 0-0",
+        "sku": "P8-00-0",
+        "supplier_ids": [
+          "sup_p8_983e10ea"
+        ],
+        "supplier_skus": {
+          "sup_p8_983e10ea": "P8-00-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_1a26d1f469",
+        "tenant_id": "tenant_benchmark",
+        "name": "Sterling grade-1 assembly 0-0",
+        "sku": "P8-00-1",
+        "supplier_ids": [
+          "sup_p8_983e10ea"
+        ],
+        "supplier_skus": {
+          "sup_p8_983e10ea": "P8-00-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_ca39e909e3",
+        "tenant_id": "tenant_benchmark",
+        "name": "Sterling grade-2 assembly 0-1",
+        "sku": "P8-00-2",
+        "supplier_ids": [
+          "sup_p8_983e10ea"
+        ],
+        "supplier_skus": {
+          "sup_p8_983e10ea": "P8-00-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_2ed314d0b4",
+        "tenant_id": "tenant_benchmark",
+        "name": "Sterling grade-3 assembly 0-2",
+        "sku": "P8-00-3",
+        "supplier_ids": [
+          "sup_p8_983e10ea"
+        ],
+        "supplier_skus": {
+          "sup_p8_983e10ea": "P8-00-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_eea38e095b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Harbor grade-0 assembly 1-0",
+        "sku": "P8-01-0",
+        "supplier_ids": [
+          "sup_p8_a72f8b15"
+        ],
+        "supplier_skus": {
+          "sup_p8_a72f8b15": "P8-01-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_f1a1e4c703",
+        "tenant_id": "tenant_benchmark",
+        "name": "Harbor grade-1 assembly 1-0",
+        "sku": "P8-01-1",
+        "supplier_ids": [
+          "sup_p8_a72f8b15"
+        ],
+        "supplier_skus": {
+          "sup_p8_a72f8b15": "P8-01-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_51a2bae34e",
+        "tenant_id": "tenant_benchmark",
+        "name": "Harbor grade-2 assembly 1-1",
+        "sku": "P8-01-2",
+        "supplier_ids": [
+          "sup_p8_a72f8b15"
+        ],
+        "supplier_skus": {
+          "sup_p8_a72f8b15": "P8-01-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_0b23824fb3",
+        "tenant_id": "tenant_benchmark",
+        "name": "Harbor grade-3 assembly 1-2",
+        "sku": "P8-01-3",
+        "supplier_ids": [
+          "sup_p8_a72f8b15"
+        ],
+        "supplier_skus": {
+          "sup_p8_a72f8b15": "P8-01-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_acf9b39239",
+        "tenant_id": "tenant_benchmark",
+        "name": "Mesa grade-0 assembly 2-0",
+        "sku": "P8-02-0",
+        "supplier_ids": [
+          "sup_p8_7e8bdb1c"
+        ],
+        "supplier_skus": {
+          "sup_p8_7e8bdb1c": "P8-02-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_0e68eff39c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Mesa grade-1 assembly 2-0",
+        "sku": "P8-02-1",
+        "supplier_ids": [
+          "sup_p8_7e8bdb1c"
+        ],
+        "supplier_skus": {
+          "sup_p8_7e8bdb1c": "P8-02-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_565619f52f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Mesa grade-2 assembly 2-1",
+        "sku": "P8-02-2",
+        "supplier_ids": [
+          "sup_p8_7e8bdb1c"
+        ],
+        "supplier_skus": {
+          "sup_p8_7e8bdb1c": "P8-02-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_3c2cc8588b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Mesa grade-3 assembly 2-2",
+        "sku": "P8-02-3",
+        "supplier_ids": [
+          "sup_p8_7e8bdb1c"
+        ],
+        "supplier_skus": {
+          "sup_p8_7e8bdb1c": "P8-02-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_001a0b0870",
+        "tenant_id": "tenant_benchmark",
+        "name": "Ridgeline grade-0 assembly 3-0",
+        "sku": "P8-03-0",
+        "supplier_ids": [
+          "sup_p8_29175ea5"
+        ],
+        "supplier_skus": {
+          "sup_p8_29175ea5": "P8-03-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_71a4cdbdc7",
+        "tenant_id": "tenant_benchmark",
+        "name": "Ridgeline grade-1 assembly 3-0",
+        "sku": "P8-03-1",
+        "supplier_ids": [
+          "sup_p8_29175ea5"
+        ],
+        "supplier_skus": {
+          "sup_p8_29175ea5": "P8-03-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_aa8bcbea68",
+        "tenant_id": "tenant_benchmark",
+        "name": "Ridgeline grade-2 assembly 3-1",
+        "sku": "P8-03-2",
+        "supplier_ids": [
+          "sup_p8_29175ea5"
+        ],
+        "supplier_skus": {
+          "sup_p8_29175ea5": "P8-03-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_f7573f6895",
+        "tenant_id": "tenant_benchmark",
+        "name": "Ridgeline grade-3 assembly 3-2",
+        "sku": "P8-03-3",
+        "supplier_ids": [
+          "sup_p8_29175ea5"
+        ],
+        "supplier_skus": {
+          "sup_p8_29175ea5": "P8-03-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_5651df4652",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cobalt grade-0 assembly 4-0",
+        "sku": "P8-04-0",
+        "supplier_ids": [
+          "sup_p8_7335dfa8"
+        ],
+        "supplier_skus": {
+          "sup_p8_7335dfa8": "P8-04-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_0b65460a33",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cobalt grade-1 assembly 4-0",
+        "sku": "P8-04-1",
+        "supplier_ids": [
+          "sup_p8_7335dfa8"
+        ],
+        "supplier_skus": {
+          "sup_p8_7335dfa8": "P8-04-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_bfedcb602f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cobalt grade-2 assembly 4-1",
+        "sku": "P8-04-2",
+        "supplier_ids": [
+          "sup_p8_7335dfa8"
+        ],
+        "supplier_skus": {
+          "sup_p8_7335dfa8": "P8-04-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_c2685ee9f6",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cobalt grade-3 assembly 4-2",
+        "sku": "P8-04-3",
+        "supplier_ids": [
+          "sup_p8_7335dfa8"
+        ],
+        "supplier_skus": {
+          "sup_p8_7335dfa8": "P8-04-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_4a35afaa13",
+        "tenant_id": "tenant_benchmark",
+        "name": "Prairie grade-0 assembly 5-0",
+        "sku": "P8-05-0",
+        "supplier_ids": [
+          "sup_p8_5496cc2e"
+        ],
+        "supplier_skus": {
+          "sup_p8_5496cc2e": "P8-05-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_8323e4c948",
+        "tenant_id": "tenant_benchmark",
+        "name": "Prairie grade-1 assembly 5-0",
+        "sku": "P8-05-1",
+        "supplier_ids": [
+          "sup_p8_5496cc2e"
+        ],
+        "supplier_skus": {
+          "sup_p8_5496cc2e": "P8-05-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_2ed481f572",
+        "tenant_id": "tenant_benchmark",
+        "name": "Prairie grade-2 assembly 5-1",
+        "sku": "P8-05-2",
+        "supplier_ids": [
+          "sup_p8_5496cc2e"
+        ],
+        "supplier_skus": {
+          "sup_p8_5496cc2e": "P8-05-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_60991694d4",
+        "tenant_id": "tenant_benchmark",
+        "name": "Prairie grade-3 assembly 5-2",
+        "sku": "P8-05-3",
+        "supplier_ids": [
+          "sup_p8_5496cc2e"
+        ],
+        "supplier_skus": {
+          "sup_p8_5496cc2e": "P8-05-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_fdb6ca0c5c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Summit grade-0 assembly 6-0",
+        "sku": "P8-06-0",
+        "supplier_ids": [
+          "sup_p8_075afce9"
+        ],
+        "supplier_skus": {
+          "sup_p8_075afce9": "P8-06-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_843a8765d6",
+        "tenant_id": "tenant_benchmark",
+        "name": "Summit grade-1 assembly 6-0",
+        "sku": "P8-06-1",
+        "supplier_ids": [
+          "sup_p8_075afce9"
+        ],
+        "supplier_skus": {
+          "sup_p8_075afce9": "P8-06-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_84b8caaae4",
+        "tenant_id": "tenant_benchmark",
+        "name": "Summit grade-2 assembly 6-1",
+        "sku": "P8-06-2",
+        "supplier_ids": [
+          "sup_p8_075afce9"
+        ],
+        "supplier_skus": {
+          "sup_p8_075afce9": "P8-06-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_d96679ad27",
+        "tenant_id": "tenant_benchmark",
+        "name": "Summit grade-3 assembly 6-2",
+        "sku": "P8-06-3",
+        "supplier_ids": [
+          "sup_p8_075afce9"
+        ],
+        "supplier_skus": {
+          "sup_p8_075afce9": "P8-06-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_61fc9a1722",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nova grade-0 assembly 7-0",
+        "sku": "P8-07-0",
+        "supplier_ids": [
+          "sup_p8_f6f4195e"
+        ],
+        "supplier_skus": {
+          "sup_p8_f6f4195e": "P8-07-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_64181c78cb",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nova grade-1 assembly 7-0",
+        "sku": "P8-07-1",
+        "supplier_ids": [
+          "sup_p8_f6f4195e"
+        ],
+        "supplier_skus": {
+          "sup_p8_f6f4195e": "P8-07-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_646822d48e",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nova grade-2 assembly 7-1",
+        "sku": "P8-07-2",
+        "supplier_ids": [
+          "sup_p8_f6f4195e"
+        ],
+        "supplier_skus": {
+          "sup_p8_f6f4195e": "P8-07-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_06c3dc034b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nova grade-3 assembly 7-2",
+        "sku": "P8-07-3",
+        "supplier_ids": [
+          "sup_p8_f6f4195e"
+        ],
+        "supplier_skus": {
+          "sup_p8_f6f4195e": "P8-07-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_48fc29073a",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cedar grade-0 assembly 8-0",
+        "sku": "P8-08-0",
+        "supplier_ids": [
+          "sup_p8_4df633eb"
+        ],
+        "supplier_skus": {
+          "sup_p8_4df633eb": "P8-08-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_359137bed2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cedar grade-1 assembly 8-0",
+        "sku": "P8-08-1",
+        "supplier_ids": [
+          "sup_p8_4df633eb"
+        ],
+        "supplier_skus": {
+          "sup_p8_4df633eb": "P8-08-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_e75b1fc2c8",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cedar grade-2 assembly 8-1",
+        "sku": "P8-08-2",
+        "supplier_ids": [
+          "sup_p8_4df633eb"
+        ],
+        "supplier_skus": {
+          "sup_p8_4df633eb": "P8-08-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_c941c81290",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cedar grade-3 assembly 8-2",
+        "sku": "P8-08-3",
+        "supplier_ids": [
+          "sup_p8_4df633eb"
+        ],
+        "supplier_skus": {
+          "sup_p8_4df633eb": "P8-08-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_d60c854517",
+        "tenant_id": "tenant_benchmark",
+        "name": "Orion grade-0 assembly 9-0",
+        "sku": "P8-09-0",
+        "supplier_ids": [
+          "sup_p8_bce7e592"
+        ],
+        "supplier_skus": {
+          "sup_p8_bce7e592": "P8-09-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_b10485ba0f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Orion grade-1 assembly 9-0",
+        "sku": "P8-09-1",
+        "supplier_ids": [
+          "sup_p8_bce7e592"
+        ],
+        "supplier_skus": {
+          "sup_p8_bce7e592": "P8-09-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_712962d72e",
+        "tenant_id": "tenant_benchmark",
+        "name": "Orion grade-2 assembly 9-1",
+        "sku": "P8-09-2",
+        "supplier_ids": [
+          "sup_p8_bce7e592"
+        ],
+        "supplier_skus": {
+          "sup_p8_bce7e592": "P8-09-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_f7a5c06054",
+        "tenant_id": "tenant_benchmark",
+        "name": "Orion grade-3 assembly 9-2",
+        "sku": "P8-09-3",
+        "supplier_ids": [
+          "sup_p8_bce7e592"
+        ],
+        "supplier_skus": {
+          "sup_p8_bce7e592": "P8-09-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_fbf7d4cbf9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Flint grade-0 assembly 10-0",
+        "sku": "P8-10-0",
+        "supplier_ids": [
+          "sup_p8_4f44a671"
+        ],
+        "supplier_skus": {
+          "sup_p8_4f44a671": "P8-10-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_3ad412542b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Flint grade-1 assembly 10-0",
+        "sku": "P8-10-1",
+        "supplier_ids": [
+          "sup_p8_4f44a671"
+        ],
+        "supplier_skus": {
+          "sup_p8_4f44a671": "P8-10-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_dd75f3731a",
+        "tenant_id": "tenant_benchmark",
+        "name": "Flint grade-2 assembly 10-1",
+        "sku": "P8-10-2",
+        "supplier_ids": [
+          "sup_p8_4f44a671"
+        ],
+        "supplier_skus": {
+          "sup_p8_4f44a671": "P8-10-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_837443f0d6",
+        "tenant_id": "tenant_benchmark",
+        "name": "Flint grade-3 assembly 10-2",
+        "sku": "P8-10-3",
+        "supplier_ids": [
+          "sup_p8_4f44a671"
+        ],
+        "supplier_skus": {
+          "sup_p8_4f44a671": "P8-10-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_1109211e2b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Lattice grade-0 assembly 11-0",
+        "sku": "P8-11-0",
+        "supplier_ids": [
+          "sup_p8_442867d2"
+        ],
+        "supplier_skus": {
+          "sup_p8_442867d2": "P8-11-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_62e92c37c1",
+        "tenant_id": "tenant_benchmark",
+        "name": "Lattice grade-1 assembly 11-0",
+        "sku": "P8-11-1",
+        "supplier_ids": [
+          "sup_p8_442867d2"
+        ],
+        "supplier_skus": {
+          "sup_p8_442867d2": "P8-11-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_6bd631dbb7",
+        "tenant_id": "tenant_benchmark",
+        "name": "Lattice grade-2 assembly 11-1",
+        "sku": "P8-11-2",
+        "supplier_ids": [
+          "sup_p8_442867d2"
+        ],
+        "supplier_skus": {
+          "sup_p8_442867d2": "P8-11-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_6b3610137b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Lattice grade-3 assembly 11-2",
+        "sku": "P8-11-3",
+        "supplier_ids": [
+          "sup_p8_442867d2"
+        ],
+        "supplier_skus": {
+          "sup_p8_442867d2": "P8-11-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_489a169eed",
+        "tenant_id": "tenant_benchmark",
+        "name": "Copperfield grade-0 assembly 12-0",
+        "sku": "P8-12-0",
+        "supplier_ids": [
+          "sup_p8_402ab22c"
+        ],
+        "supplier_skus": {
+          "sup_p8_402ab22c": "P8-12-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_eaf96f7a55",
+        "tenant_id": "tenant_benchmark",
+        "name": "Copperfield grade-1 assembly 12-0",
+        "sku": "P8-12-1",
+        "supplier_ids": [
+          "sup_p8_402ab22c"
+        ],
+        "supplier_skus": {
+          "sup_p8_402ab22c": "P8-12-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_b4fa91fe9d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Copperfield grade-2 assembly 12-1",
+        "sku": "P8-12-2",
+        "supplier_ids": [
+          "sup_p8_402ab22c"
+        ],
+        "supplier_skus": {
+          "sup_p8_402ab22c": "P8-12-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_bdc3c0f80b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Copperfield grade-3 assembly 12-2",
+        "sku": "P8-12-3",
+        "supplier_ids": [
+          "sup_p8_402ab22c"
+        ],
+        "supplier_skus": {
+          "sup_p8_402ab22c": "P8-12-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_9ebe42911a",
+        "tenant_id": "tenant_benchmark",
+        "name": "Granite grade-0 assembly 13-0",
+        "sku": "P8-13-0",
+        "supplier_ids": [
+          "sup_p8_0c4e0aca"
+        ],
+        "supplier_skus": {
+          "sup_p8_0c4e0aca": "P8-13-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_d50099feb3",
+        "tenant_id": "tenant_benchmark",
+        "name": "Granite grade-1 assembly 13-0",
+        "sku": "P8-13-1",
+        "supplier_ids": [
+          "sup_p8_0c4e0aca"
+        ],
+        "supplier_skus": {
+          "sup_p8_0c4e0aca": "P8-13-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_16a494fe58",
+        "tenant_id": "tenant_benchmark",
+        "name": "Granite grade-2 assembly 13-1",
+        "sku": "P8-13-2",
+        "supplier_ids": [
+          "sup_p8_0c4e0aca"
+        ],
+        "supplier_skus": {
+          "sup_p8_0c4e0aca": "P8-13-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_31fbc796b5",
+        "tenant_id": "tenant_benchmark",
+        "name": "Granite grade-3 assembly 13-2",
+        "sku": "P8-13-3",
+        "supplier_ids": [
+          "sup_p8_0c4e0aca"
+        ],
+        "supplier_skus": {
+          "sup_p8_0c4e0aca": "P8-13-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_5388afa752",
+        "tenant_id": "tenant_benchmark",
+        "name": "Larkspur grade-0 assembly 14-0",
+        "sku": "P8-14-0",
+        "supplier_ids": [
+          "sup_p8_0ed9e326"
+        ],
+        "supplier_skus": {
+          "sup_p8_0ed9e326": "P8-14-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_5a1dbb162d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Larkspur grade-1 assembly 14-0",
+        "sku": "P8-14-1",
+        "supplier_ids": [
+          "sup_p8_0ed9e326"
+        ],
+        "supplier_skus": {
+          "sup_p8_0ed9e326": "P8-14-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_c7590145e9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Larkspur grade-2 assembly 14-1",
+        "sku": "P8-14-2",
+        "supplier_ids": [
+          "sup_p8_0ed9e326"
+        ],
+        "supplier_skus": {
+          "sup_p8_0ed9e326": "P8-14-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_2b695ef24f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Larkspur grade-3 assembly 14-2",
+        "sku": "P8-14-3",
+        "supplier_ids": [
+          "sup_p8_0ed9e326"
+        ],
+        "supplier_skus": {
+          "sup_p8_0ed9e326": "P8-14-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_17e6947388",
+        "tenant_id": "tenant_benchmark",
+        "name": "Tidal grade-0 assembly 15-0",
+        "sku": "P8-15-0",
+        "supplier_ids": [
+          "sup_p8_7115b108"
+        ],
+        "supplier_skus": {
+          "sup_p8_7115b108": "P8-15-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_a9f056f0f1",
+        "tenant_id": "tenant_benchmark",
+        "name": "Tidal grade-1 assembly 15-0",
+        "sku": "P8-15-1",
+        "supplier_ids": [
+          "sup_p8_7115b108"
+        ],
+        "supplier_skus": {
+          "sup_p8_7115b108": "P8-15-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_2bbd962cd7",
+        "tenant_id": "tenant_benchmark",
+        "name": "Tidal grade-2 assembly 15-1",
+        "sku": "P8-15-2",
+        "supplier_ids": [
+          "sup_p8_7115b108"
+        ],
+        "supplier_skus": {
+          "sup_p8_7115b108": "P8-15-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_87fc24875b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Tidal grade-3 assembly 15-2",
+        "sku": "P8-15-3",
+        "supplier_ids": [
+          "sup_p8_7115b108"
+        ],
+        "supplier_skus": {
+          "sup_p8_7115b108": "P8-15-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_16e80836d2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Amber grade-0 assembly 16-0",
+        "sku": "P8-16-0",
+        "supplier_ids": [
+          "sup_p8_59c7f2e3"
+        ],
+        "supplier_skus": {
+          "sup_p8_59c7f2e3": "P8-16-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_d805509ad5",
+        "tenant_id": "tenant_benchmark",
+        "name": "Amber grade-1 assembly 16-0",
+        "sku": "P8-16-1",
+        "supplier_ids": [
+          "sup_p8_59c7f2e3"
+        ],
+        "supplier_skus": {
+          "sup_p8_59c7f2e3": "P8-16-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_3cd8531a20",
+        "tenant_id": "tenant_benchmark",
+        "name": "Amber grade-2 assembly 16-1",
+        "sku": "P8-16-2",
+        "supplier_ids": [
+          "sup_p8_59c7f2e3"
+        ],
+        "supplier_skus": {
+          "sup_p8_59c7f2e3": "P8-16-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_c2044b4400",
+        "tenant_id": "tenant_benchmark",
+        "name": "Amber grade-3 assembly 16-2",
+        "sku": "P8-16-3",
+        "supplier_ids": [
+          "sup_p8_59c7f2e3"
+        ],
+        "supplier_skus": {
+          "sup_p8_59c7f2e3": "P8-16-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_50f41a5169",
+        "tenant_id": "tenant_benchmark",
+        "name": "Vertex grade-0 assembly 17-0",
+        "sku": "P8-17-0",
+        "supplier_ids": [
+          "sup_p8_129d415d"
+        ],
+        "supplier_skus": {
+          "sup_p8_129d415d": "P8-17-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_247b5e49c1",
+        "tenant_id": "tenant_benchmark",
+        "name": "Vertex grade-1 assembly 17-0",
+        "sku": "P8-17-1",
+        "supplier_ids": [
+          "sup_p8_129d415d"
+        ],
+        "supplier_skus": {
+          "sup_p8_129d415d": "P8-17-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_fed9843d03",
+        "tenant_id": "tenant_benchmark",
+        "name": "Vertex grade-2 assembly 17-1",
+        "sku": "P8-17-2",
+        "supplier_ids": [
+          "sup_p8_129d415d"
+        ],
+        "supplier_skus": {
+          "sup_p8_129d415d": "P8-17-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_23668781e5",
+        "tenant_id": "tenant_benchmark",
+        "name": "Vertex grade-3 assembly 17-2",
+        "sku": "P8-17-3",
+        "supplier_ids": [
+          "sup_p8_129d415d"
+        ],
+        "supplier_skus": {
+          "sup_p8_129d415d": "P8-17-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_866de22833",
+        "tenant_id": "tenant_benchmark",
+        "name": "Willow grade-0 assembly 18-0",
+        "sku": "P8-18-0",
+        "supplier_ids": [
+          "sup_p8_238c69e0"
+        ],
+        "supplier_skus": {
+          "sup_p8_238c69e0": "P8-18-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_f173c6d45f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Willow grade-1 assembly 18-0",
+        "sku": "P8-18-1",
+        "supplier_ids": [
+          "sup_p8_238c69e0"
+        ],
+        "supplier_skus": {
+          "sup_p8_238c69e0": "P8-18-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_15b20fe246",
+        "tenant_id": "tenant_benchmark",
+        "name": "Willow grade-2 assembly 18-1",
+        "sku": "P8-18-2",
+        "supplier_ids": [
+          "sup_p8_238c69e0"
+        ],
+        "supplier_skus": {
+          "sup_p8_238c69e0": "P8-18-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_533acd8ff5",
+        "tenant_id": "tenant_benchmark",
+        "name": "Willow grade-3 assembly 18-2",
+        "sku": "P8-18-3",
+        "supplier_ids": [
+          "sup_p8_238c69e0"
+        ],
+        "supplier_skus": {
+          "sup_p8_238c69e0": "P8-18-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_ca25882e48",
+        "tenant_id": "tenant_benchmark",
+        "name": "Zephyr grade-0 assembly 19-0",
+        "sku": "P8-19-0",
+        "supplier_ids": [
+          "sup_p8_96287763"
+        ],
+        "supplier_skus": {
+          "sup_p8_96287763": "P8-19-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_c3115912ab",
+        "tenant_id": "tenant_benchmark",
+        "name": "Zephyr grade-1 assembly 19-0",
+        "sku": "P8-19-1",
+        "supplier_ids": [
+          "sup_p8_96287763"
+        ],
+        "supplier_skus": {
+          "sup_p8_96287763": "P8-19-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_0398647386",
+        "tenant_id": "tenant_benchmark",
+        "name": "Zephyr grade-2 assembly 19-1",
+        "sku": "P8-19-2",
+        "supplier_ids": [
+          "sup_p8_96287763"
+        ],
+        "supplier_skus": {
+          "sup_p8_96287763": "P8-19-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_caa38ec53d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Zephyr grade-3 assembly 19-2",
+        "sku": "P8-19-3",
+        "supplier_ids": [
+          "sup_p8_96287763"
+        ],
+        "supplier_skus": {
+          "sup_p8_96287763": "P8-19-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_176ebfa703",
+        "tenant_id": "tenant_benchmark",
+        "name": "Irongate grade-0 assembly 20-0",
+        "sku": "P8-20-0",
+        "supplier_ids": [
+          "sup_p8_fa55abc0"
+        ],
+        "supplier_skus": {
+          "sup_p8_fa55abc0": "P8-20-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_ef832661e6",
+        "tenant_id": "tenant_benchmark",
+        "name": "Irongate grade-1 assembly 20-0",
+        "sku": "P8-20-1",
+        "supplier_ids": [
+          "sup_p8_fa55abc0"
+        ],
+        "supplier_skus": {
+          "sup_p8_fa55abc0": "P8-20-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_83ab4ffdae",
+        "tenant_id": "tenant_benchmark",
+        "name": "Irongate grade-2 assembly 20-1",
+        "sku": "P8-20-2",
+        "supplier_ids": [
+          "sup_p8_fa55abc0"
+        ],
+        "supplier_skus": {
+          "sup_p8_fa55abc0": "P8-20-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_5377c37e0b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Irongate grade-3 assembly 20-2",
+        "sku": "P8-20-3",
+        "supplier_ids": [
+          "sup_p8_fa55abc0"
+        ],
+        "supplier_skus": {
+          "sup_p8_fa55abc0": "P8-20-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_98467f47e9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Marble grade-0 assembly 21-0",
+        "sku": "P8-21-0",
+        "supplier_ids": [
+          "sup_p8_d7ef8813"
+        ],
+        "supplier_skus": {
+          "sup_p8_d7ef8813": "P8-21-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_5d634d1b87",
+        "tenant_id": "tenant_benchmark",
+        "name": "Marble grade-1 assembly 21-0",
+        "sku": "P8-21-1",
+        "supplier_ids": [
+          "sup_p8_d7ef8813"
+        ],
+        "supplier_skus": {
+          "sup_p8_d7ef8813": "P8-21-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_417e99c04c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Marble grade-2 assembly 21-1",
+        "sku": "P8-21-2",
+        "supplier_ids": [
+          "sup_p8_d7ef8813"
+        ],
+        "supplier_skus": {
+          "sup_p8_d7ef8813": "P8-21-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_d2cfde7ddd",
+        "tenant_id": "tenant_benchmark",
+        "name": "Marble grade-3 assembly 21-2",
+        "sku": "P8-21-3",
+        "supplier_ids": [
+          "sup_p8_d7ef8813"
+        ],
+        "supplier_skus": {
+          "sup_p8_d7ef8813": "P8-21-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_c0d22f0b3a",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nimbus grade-0 assembly 22-0",
+        "sku": "P8-22-0",
+        "supplier_ids": [
+          "sup_p8_cf9725b2"
+        ],
+        "supplier_skus": {
+          "sup_p8_cf9725b2": "P8-22-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_5241486058",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nimbus grade-1 assembly 22-0",
+        "sku": "P8-22-1",
+        "supplier_ids": [
+          "sup_p8_cf9725b2"
+        ],
+        "supplier_skus": {
+          "sup_p8_cf9725b2": "P8-22-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_8435a895bc",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nimbus grade-2 assembly 22-1",
+        "sku": "P8-22-2",
+        "supplier_ids": [
+          "sup_p8_cf9725b2"
+        ],
+        "supplier_skus": {
+          "sup_p8_cf9725b2": "P8-22-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_bf8d61e3ef",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nimbus grade-3 assembly 22-2",
+        "sku": "P8-22-3",
+        "supplier_ids": [
+          "sup_p8_cf9725b2"
+        ],
+        "supplier_skus": {
+          "sup_p8_cf9725b2": "P8-22-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_731e9084c3",
+        "tenant_id": "tenant_benchmark",
+        "name": "Opal grade-0 assembly 23-0",
+        "sku": "P8-23-0",
+        "supplier_ids": [
+          "sup_p8_e5e5c10a"
+        ],
+        "supplier_skus": {
+          "sup_p8_e5e5c10a": "P8-23-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_69447ad74c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Opal grade-1 assembly 23-0",
+        "sku": "P8-23-1",
+        "supplier_ids": [
+          "sup_p8_e5e5c10a"
+        ],
+        "supplier_skus": {
+          "sup_p8_e5e5c10a": "P8-23-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_ee77a1e78e",
+        "tenant_id": "tenant_benchmark",
+        "name": "Opal grade-2 assembly 23-1",
+        "sku": "P8-23-2",
+        "supplier_ids": [
+          "sup_p8_e5e5c10a"
+        ],
+        "supplier_skus": {
+          "sup_p8_e5e5c10a": "P8-23-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_2801597465",
+        "tenant_id": "tenant_benchmark",
+        "name": "Opal grade-3 assembly 23-2",
+        "sku": "P8-23-3",
+        "supplier_ids": [
+          "sup_p8_e5e5c10a"
+        ],
+        "supplier_skus": {
+          "sup_p8_e5e5c10a": "P8-23-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_51abbc4b09",
+        "tenant_id": "tenant_benchmark",
+        "name": "Quartz grade-0 assembly 24-0",
+        "sku": "P8-24-0",
+        "supplier_ids": [
+          "sup_p8_06f51717"
+        ],
+        "supplier_skus": {
+          "sup_p8_06f51717": "P8-24-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_e69e6c469f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Quartz grade-1 assembly 24-0",
+        "sku": "P8-24-1",
+        "supplier_ids": [
+          "sup_p8_06f51717"
+        ],
+        "supplier_skus": {
+          "sup_p8_06f51717": "P8-24-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_b81ce2b2ae",
+        "tenant_id": "tenant_benchmark",
+        "name": "Quartz grade-2 assembly 24-1",
+        "sku": "P8-24-2",
+        "supplier_ids": [
+          "sup_p8_06f51717"
+        ],
+        "supplier_skus": {
+          "sup_p8_06f51717": "P8-24-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_01f35025fa",
+        "tenant_id": "tenant_benchmark",
+        "name": "Quartz grade-3 assembly 24-2",
+        "sku": "P8-24-3",
+        "supplier_ids": [
+          "sup_p8_06f51717"
+        ],
+        "supplier_skus": {
+          "sup_p8_06f51717": "P8-24-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_ed956f9e42",
+        "tenant_id": "tenant_benchmark",
+        "name": "Redwood grade-0 assembly 25-0",
+        "sku": "P8-25-0",
+        "supplier_ids": [
+          "sup_p8_ea163603"
+        ],
+        "supplier_skus": {
+          "sup_p8_ea163603": "P8-25-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_f6dd25e4d2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Redwood grade-1 assembly 25-0",
+        "sku": "P8-25-1",
+        "supplier_ids": [
+          "sup_p8_ea163603"
+        ],
+        "supplier_skus": {
+          "sup_p8_ea163603": "P8-25-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_fb16fbce88",
+        "tenant_id": "tenant_benchmark",
+        "name": "Redwood grade-2 assembly 25-1",
+        "sku": "P8-25-2",
+        "supplier_ids": [
+          "sup_p8_ea163603"
+        ],
+        "supplier_skus": {
+          "sup_p8_ea163603": "P8-25-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_15833fbc40",
+        "tenant_id": "tenant_benchmark",
+        "name": "Redwood grade-3 assembly 25-2",
+        "sku": "P8-25-3",
+        "supplier_ids": [
+          "sup_p8_ea163603"
+        ],
+        "supplier_skus": {
+          "sup_p8_ea163603": "P8-25-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_8728ee839f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Sapphire grade-0 assembly 26-0",
+        "sku": "P8-26-0",
+        "supplier_ids": [
+          "sup_p8_70984fec"
+        ],
+        "supplier_skus": {
+          "sup_p8_70984fec": "P8-26-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_fbff30f8f2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Sapphire grade-1 assembly 26-0",
+        "sku": "P8-26-1",
+        "supplier_ids": [
+          "sup_p8_70984fec"
+        ],
+        "supplier_skus": {
+          "sup_p8_70984fec": "P8-26-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_265a814611",
+        "tenant_id": "tenant_benchmark",
+        "name": "Sapphire grade-2 assembly 26-1",
+        "sku": "P8-26-2",
+        "supplier_ids": [
+          "sup_p8_70984fec"
+        ],
+        "supplier_skus": {
+          "sup_p8_70984fec": "P8-26-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_5a024ef305",
+        "tenant_id": "tenant_benchmark",
+        "name": "Sapphire grade-3 assembly 26-2",
+        "sku": "P8-26-3",
+        "supplier_ids": [
+          "sup_p8_70984fec"
+        ],
+        "supplier_skus": {
+          "sup_p8_70984fec": "P8-26-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_d8ad15bbe2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Thunderbolt grade-0 assembly 27-0",
+        "sku": "P8-27-0",
+        "supplier_ids": [
+          "sup_p8_35508d72"
+        ],
+        "supplier_skus": {
+          "sup_p8_35508d72": "P8-27-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_b5b9521be6",
+        "tenant_id": "tenant_benchmark",
+        "name": "Thunderbolt grade-1 assembly 27-0",
+        "sku": "P8-27-1",
+        "supplier_ids": [
+          "sup_p8_35508d72"
+        ],
+        "supplier_skus": {
+          "sup_p8_35508d72": "P8-27-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_80b96e6096",
+        "tenant_id": "tenant_benchmark",
+        "name": "Thunderbolt grade-2 assembly 27-1",
+        "sku": "P8-27-2",
+        "supplier_ids": [
+          "sup_p8_35508d72"
+        ],
+        "supplier_skus": {
+          "sup_p8_35508d72": "P8-27-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_f2b216254f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Thunderbolt grade-3 assembly 27-2",
+        "sku": "P8-27-3",
+        "supplier_ids": [
+          "sup_p8_35508d72"
+        ],
+        "supplier_skus": {
+          "sup_p8_35508d72": "P8-27-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_1ee9b57b34",
+        "tenant_id": "tenant_benchmark",
+        "name": "Upland grade-0 assembly 28-0",
+        "sku": "P8-28-0",
+        "supplier_ids": [
+          "sup_p8_df9b37d6"
+        ],
+        "supplier_skus": {
+          "sup_p8_df9b37d6": "P8-28-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_253edf8322",
+        "tenant_id": "tenant_benchmark",
+        "name": "Upland grade-1 assembly 28-0",
+        "sku": "P8-28-1",
+        "supplier_ids": [
+          "sup_p8_df9b37d6"
+        ],
+        "supplier_skus": {
+          "sup_p8_df9b37d6": "P8-28-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_9c9ed279bc",
+        "tenant_id": "tenant_benchmark",
+        "name": "Upland grade-2 assembly 28-1",
+        "sku": "P8-28-2",
+        "supplier_ids": [
+          "sup_p8_df9b37d6"
+        ],
+        "supplier_skus": {
+          "sup_p8_df9b37d6": "P8-28-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_37c2f51575",
+        "tenant_id": "tenant_benchmark",
+        "name": "Upland grade-3 assembly 28-2",
+        "sku": "P8-28-3",
+        "supplier_ids": [
+          "sup_p8_df9b37d6"
+        ],
+        "supplier_skus": {
+          "sup_p8_df9b37d6": "P8-28-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_ac3c1f1f68",
+        "tenant_id": "tenant_benchmark",
+        "name": "Vivid grade-0 assembly 29-0",
+        "sku": "P8-29-0",
+        "supplier_ids": [
+          "sup_p8_753b3621"
+        ],
+        "supplier_skus": {
+          "sup_p8_753b3621": "P8-29-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_423a94a7d9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Vivid grade-1 assembly 29-0",
+        "sku": "P8-29-1",
+        "supplier_ids": [
+          "sup_p8_753b3621"
+        ],
+        "supplier_skus": {
+          "sup_p8_753b3621": "P8-29-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_fad1c9f4d9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Vivid grade-2 assembly 29-1",
+        "sku": "P8-29-2",
+        "supplier_ids": [
+          "sup_p8_753b3621"
+        ],
+        "supplier_skus": {
+          "sup_p8_753b3621": "P8-29-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_e7ed7b8384",
+        "tenant_id": "tenant_benchmark",
+        "name": "Vivid grade-3 assembly 29-2",
+        "sku": "P8-29-3",
+        "supplier_ids": [
+          "sup_p8_753b3621"
+        ],
+        "supplier_skus": {
+          "sup_p8_753b3621": "P8-29-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_cebaf12320",
+        "tenant_id": "tenant_benchmark",
+        "name": "Whitestone grade-0 assembly 30-0",
+        "sku": "P8-30-0",
+        "supplier_ids": [
+          "sup_p8_45b7e486"
+        ],
+        "supplier_skus": {
+          "sup_p8_45b7e486": "P8-30-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_941852675d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Whitestone grade-1 assembly 30-0",
+        "sku": "P8-30-1",
+        "supplier_ids": [
+          "sup_p8_45b7e486"
+        ],
+        "supplier_skus": {
+          "sup_p8_45b7e486": "P8-30-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_05ee23fe97",
+        "tenant_id": "tenant_benchmark",
+        "name": "Whitestone grade-2 assembly 30-1",
+        "sku": "P8-30-2",
+        "supplier_ids": [
+          "sup_p8_45b7e486"
+        ],
+        "supplier_skus": {
+          "sup_p8_45b7e486": "P8-30-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_95eece4cd1",
+        "tenant_id": "tenant_benchmark",
+        "name": "Whitestone grade-3 assembly 30-2",
+        "sku": "P8-30-3",
+        "supplier_ids": [
+          "sup_p8_45b7e486"
+        ],
+        "supplier_skus": {
+          "sup_p8_45b7e486": "P8-30-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_b7aab17b54",
+        "tenant_id": "tenant_benchmark",
+        "name": "Xenon grade-0 assembly 31-0",
+        "sku": "P8-31-0",
+        "supplier_ids": [
+          "sup_p8_8b55df0b"
+        ],
+        "supplier_skus": {
+          "sup_p8_8b55df0b": "P8-31-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_c4fdaa79d6",
+        "tenant_id": "tenant_benchmark",
+        "name": "Xenon grade-1 assembly 31-0",
+        "sku": "P8-31-1",
+        "supplier_ids": [
+          "sup_p8_8b55df0b"
+        ],
+        "supplier_skus": {
+          "sup_p8_8b55df0b": "P8-31-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_a2cc0d5e4d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Xenon grade-2 assembly 31-1",
+        "sku": "P8-31-2",
+        "supplier_ids": [
+          "sup_p8_8b55df0b"
+        ],
+        "supplier_skus": {
+          "sup_p8_8b55df0b": "P8-31-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_39b4816d4b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Xenon grade-3 assembly 31-2",
+        "sku": "P8-31-3",
+        "supplier_ids": [
+          "sup_p8_8b55df0b"
+        ],
+        "supplier_skus": {
+          "sup_p8_8b55df0b": "P8-31-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_8046834b76",
+        "tenant_id": "tenant_benchmark",
+        "name": "Yarn grade-0 assembly 32-0",
+        "sku": "P8-32-0",
+        "supplier_ids": [
+          "sup_p8_5ab44168"
+        ],
+        "supplier_skus": {
+          "sup_p8_5ab44168": "P8-32-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_76a68fa015",
+        "tenant_id": "tenant_benchmark",
+        "name": "Yarn grade-1 assembly 32-0",
+        "sku": "P8-32-1",
+        "supplier_ids": [
+          "sup_p8_5ab44168"
+        ],
+        "supplier_skus": {
+          "sup_p8_5ab44168": "P8-32-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_3764388c07",
+        "tenant_id": "tenant_benchmark",
+        "name": "Yarn grade-2 assembly 32-1",
+        "sku": "P8-32-2",
+        "supplier_ids": [
+          "sup_p8_5ab44168"
+        ],
+        "supplier_skus": {
+          "sup_p8_5ab44168": "P8-32-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_ccdeebccbd",
+        "tenant_id": "tenant_benchmark",
+        "name": "Yarn grade-3 assembly 32-2",
+        "sku": "P8-32-3",
+        "supplier_ids": [
+          "sup_p8_5ab44168"
+        ],
+        "supplier_skus": {
+          "sup_p8_5ab44168": "P8-32-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_7574d154a5",
+        "tenant_id": "tenant_benchmark",
+        "name": "Zinc grade-0 assembly 33-0",
+        "sku": "P8-33-0",
+        "supplier_ids": [
+          "sup_p8_36510d23"
+        ],
+        "supplier_skus": {
+          "sup_p8_36510d23": "P8-33-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_9acff5d250",
+        "tenant_id": "tenant_benchmark",
+        "name": "Zinc grade-1 assembly 33-0",
+        "sku": "P8-33-1",
+        "supplier_ids": [
+          "sup_p8_36510d23"
+        ],
+        "supplier_skus": {
+          "sup_p8_36510d23": "P8-33-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_c5860ad9ce",
+        "tenant_id": "tenant_benchmark",
+        "name": "Zinc grade-2 assembly 33-1",
+        "sku": "P8-33-2",
+        "supplier_ids": [
+          "sup_p8_36510d23"
+        ],
+        "supplier_skus": {
+          "sup_p8_36510d23": "P8-33-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_9fd3cb5e7f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Zinc grade-3 assembly 33-2",
+        "sku": "P8-33-3",
+        "supplier_ids": [
+          "sup_p8_36510d23"
+        ],
+        "supplier_skus": {
+          "sup_p8_36510d23": "P8-33-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_01547cadac",
+        "tenant_id": "tenant_benchmark",
+        "name": "Atlas grade-0 assembly 34-0",
+        "sku": "P8-34-0",
+        "supplier_ids": [
+          "sup_p8_60347380"
+        ],
+        "supplier_skus": {
+          "sup_p8_60347380": "P8-34-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_eefbee4024",
+        "tenant_id": "tenant_benchmark",
+        "name": "Atlas grade-1 assembly 34-0",
+        "sku": "P8-34-1",
+        "supplier_ids": [
+          "sup_p8_60347380"
+        ],
+        "supplier_skus": {
+          "sup_p8_60347380": "P8-34-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_9935d3dc16",
+        "tenant_id": "tenant_benchmark",
+        "name": "Atlas grade-2 assembly 34-1",
+        "sku": "P8-34-2",
+        "supplier_ids": [
+          "sup_p8_60347380"
+        ],
+        "supplier_skus": {
+          "sup_p8_60347380": "P8-34-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_3f36d57b75",
+        "tenant_id": "tenant_benchmark",
+        "name": "Atlas grade-3 assembly 34-2",
+        "sku": "P8-34-3",
+        "supplier_ids": [
+          "sup_p8_60347380"
+        ],
+        "supplier_skus": {
+          "sup_p8_60347380": "P8-34-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_0d6c0982de",
+        "tenant_id": "tenant_benchmark",
+        "name": "Bridgewater grade-0 assembly 35-0",
+        "sku": "P8-35-0",
+        "supplier_ids": [
+          "sup_p8_d1c56a68"
+        ],
+        "supplier_skus": {
+          "sup_p8_d1c56a68": "P8-35-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_cae8cfd198",
+        "tenant_id": "tenant_benchmark",
+        "name": "Bridgewater grade-1 assembly 35-0",
+        "sku": "P8-35-1",
+        "supplier_ids": [
+          "sup_p8_d1c56a68"
+        ],
+        "supplier_skus": {
+          "sup_p8_d1c56a68": "P8-35-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_6a23ec1153",
+        "tenant_id": "tenant_benchmark",
+        "name": "Bridgewater grade-2 assembly 35-1",
+        "sku": "P8-35-2",
+        "supplier_ids": [
+          "sup_p8_d1c56a68"
+        ],
+        "supplier_skus": {
+          "sup_p8_d1c56a68": "P8-35-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_abdff84b0c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Bridgewater grade-3 assembly 35-2",
+        "sku": "P8-35-3",
+        "supplier_ids": [
+          "sup_p8_d1c56a68"
+        ],
+        "supplier_skus": {
+          "sup_p8_d1c56a68": "P8-35-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_897c8335d1",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cascade grade-0 assembly 36-0",
+        "sku": "P8-36-0",
+        "supplier_ids": [
+          "sup_p8_989db41b"
+        ],
+        "supplier_skus": {
+          "sup_p8_989db41b": "P8-36-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_d2d6e34e67",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cascade grade-1 assembly 36-0",
+        "sku": "P8-36-1",
+        "supplier_ids": [
+          "sup_p8_989db41b"
+        ],
+        "supplier_skus": {
+          "sup_p8_989db41b": "P8-36-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_4cab2fc55b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cascade grade-2 assembly 36-1",
+        "sku": "P8-36-2",
+        "supplier_ids": [
+          "sup_p8_989db41b"
+        ],
+        "supplier_skus": {
+          "sup_p8_989db41b": "P8-36-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_074aca256b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cascade grade-3 assembly 36-2",
+        "sku": "P8-36-3",
+        "supplier_ids": [
+          "sup_p8_989db41b"
+        ],
+        "supplier_skus": {
+          "sup_p8_989db41b": "P8-36-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_6ab3680913",
+        "tenant_id": "tenant_benchmark",
+        "name": "Driftwood grade-0 assembly 37-0",
+        "sku": "P8-37-0",
+        "supplier_ids": [
+          "sup_p8_89b1f4a5"
+        ],
+        "supplier_skus": {
+          "sup_p8_89b1f4a5": "P8-37-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_b424c3443a",
+        "tenant_id": "tenant_benchmark",
+        "name": "Driftwood grade-1 assembly 37-0",
+        "sku": "P8-37-1",
+        "supplier_ids": [
+          "sup_p8_89b1f4a5"
+        ],
+        "supplier_skus": {
+          "sup_p8_89b1f4a5": "P8-37-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_99628acc80",
+        "tenant_id": "tenant_benchmark",
+        "name": "Driftwood grade-2 assembly 37-1",
+        "sku": "P8-37-2",
+        "supplier_ids": [
+          "sup_p8_89b1f4a5"
+        ],
+        "supplier_skus": {
+          "sup_p8_89b1f4a5": "P8-37-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_953356d62e",
+        "tenant_id": "tenant_benchmark",
+        "name": "Driftwood grade-3 assembly 37-2",
+        "sku": "P8-37-3",
+        "supplier_ids": [
+          "sup_p8_89b1f4a5"
+        ],
+        "supplier_skus": {
+          "sup_p8_89b1f4a5": "P8-37-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_36f9839489",
+        "tenant_id": "tenant_benchmark",
+        "name": "Ember grade-0 assembly 38-0",
+        "sku": "P8-38-0",
+        "supplier_ids": [
+          "sup_p8_fbb476b2"
+        ],
+        "supplier_skus": {
+          "sup_p8_fbb476b2": "P8-38-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_25f4a760d6",
+        "tenant_id": "tenant_benchmark",
+        "name": "Ember grade-1 assembly 38-0",
+        "sku": "P8-38-1",
+        "supplier_ids": [
+          "sup_p8_fbb476b2"
+        ],
+        "supplier_skus": {
+          "sup_p8_fbb476b2": "P8-38-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_f388734b6b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Ember grade-2 assembly 38-1",
+        "sku": "P8-38-2",
+        "supplier_ids": [
+          "sup_p8_fbb476b2"
+        ],
+        "supplier_skus": {
+          "sup_p8_fbb476b2": "P8-38-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_bdee4ff76b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Ember grade-3 assembly 38-2",
+        "sku": "P8-38-3",
+        "supplier_ids": [
+          "sup_p8_fbb476b2"
+        ],
+        "supplier_skus": {
+          "sup_p8_fbb476b2": "P8-38-3"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_0813ecc262",
+        "tenant_id": "tenant_benchmark",
+        "name": "Falcon grade-0 assembly 39-0",
+        "sku": "P8-39-0",
+        "supplier_ids": [
+          "sup_p8_ef215632"
+        ],
+        "supplier_skus": {
+          "sup_p8_ef215632": "P8-39-0"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_9dee1ed67b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Falcon grade-1 assembly 39-0",
+        "sku": "P8-39-1",
+        "supplier_ids": [
+          "sup_p8_ef215632"
+        ],
+        "supplier_skus": {
+          "sup_p8_ef215632": "P8-39-1"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_869f088ff2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Falcon grade-2 assembly 39-1",
+        "sku": "P8-39-2",
+        "supplier_ids": [
+          "sup_p8_ef215632"
+        ],
+        "supplier_skus": {
+          "sup_p8_ef215632": "P8-39-2"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_p8_f33b5a62e2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Falcon grade-3 assembly 39-2",
+        "sku": "P8-39-3",
+        "supplier_ids": [
+          "sup_p8_ef215632"
+        ],
+        "supplier_skus": {
+          "sup_p8_ef215632": "P8-39-3"
+        },
+        "aliases": []
+      }
+    ]
+  },
+  "note": "Phase 8 final independent catalog \u2014 generated from suite manifest only."
+}

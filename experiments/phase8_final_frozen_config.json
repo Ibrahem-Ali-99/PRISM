@@ -1,0 +1,33 @@
+{
+  "frozen_at": "2026-12-22T14:40:00Z",
+  "implementation_note": "Commercial P8 invoice id + SKU parsers frozen before final eval run",
+  "phase": "8_final_independent",
+  "note": "Frozen before Phase 8 final independent eval: phase8_independent suite + catalog + procurement fixtures; production reconciliation required.",
+  "prior_configs": ["experiments/phase7_frozen_config.json"],
+  "dataset": {
+    "manifest": "benchmarks/phase8_independent/manifest.json",
+    "catalog": "benchmarks/phase8_independent/matching_manifest.json",
+    "procurement": "benchmarks/phase8_independent/procurement_fixtures.json"
+  },
+  "extraction": {
+    "strategy": "hybrid",
+    "financial_recovery": true,
+    "table_extract": true
+  },
+  "entity_matching": {
+    "matcher": "hybrid",
+    "enable_semantic": false,
+    "manifest_path": "benchmarks/phase8_independent/matching_manifest.json"
+  },
+  "calibration": {
+    "min_critical_field_confidence": 0.75,
+    "min_entity_auto_confidence": 0.92,
+    "require_line_entity_matches_for_auto_ready": false,
+    "requires_reconciliation_for_auto_ready": true,
+    "advisory_validation_errors": [
+      "line_items_vs_subtotal_mismatch",
+      "line_items_vs_total_mismatch",
+      "line_items_plus_tax_vs_total_mismatch"
+    ]
+  }
+}

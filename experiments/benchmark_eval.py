@@ -18,7 +18,12 @@ BENCHMARK_TENANT = "tenant_benchmark"
 
 
 def load_production_matcher(*, frozen: dict | None = None) -> HybridMatcher:
-    data = json.loads(MATCH_MANIFEST.read_text(encoding="utf-8"))
+    manifest_path = MATCH_MANIFEST
+    if frozen:
+        rel = (frozen.get("entity_matching") or {}).get("manifest_path")
+        if rel:
+            manifest_path = ROOT / rel
+    data = json.loads(manifest_path.read_text(encoding="utf-8"))
     suppliers = [
         CatalogSupplier(
             id=s["id"],

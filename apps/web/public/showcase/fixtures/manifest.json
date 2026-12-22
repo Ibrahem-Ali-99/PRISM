@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "2c751d89a4c7bd7ea2abb38c6d6ee6b8efaf89d145c407bfbbea63619a6ea1db",
+  "snapshot_sha256": "9b74ac5e0e0b48a15883e2baeccb25b6615885d4d7d28f01719b5c9e00701402",
   "scrubbed_for_public": true,
   "note": "No live API, ERP writes, or real customer data."
 }

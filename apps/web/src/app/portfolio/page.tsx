@@ -45,6 +45,9 @@ export default function PortfolioPage() {
           </ul>
           <p className="mt-8 text-[12px] text-white/45">
             Public metrics and screenshots use recorded synthetic evaluation cohorts — not customer production data.
+            Extraction works on the document templates it was built for and does not generalize to unseen layouts.
+            Scanned documents require human review. Invoices whose line items are not extracted are held for review.
+            On familiar templates 195 of 297 synthetic documents need no correction; on unseen layouts, 0 of 216 do.
           </p>
         </section>
 

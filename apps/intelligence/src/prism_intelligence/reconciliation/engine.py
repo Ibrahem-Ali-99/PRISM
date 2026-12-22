@@ -8,6 +8,7 @@ from prism_intelligence.reconciliation.money import money_delta, quantize_money
 from prism_intelligence.reconciliation.types import (
     ExceptionReason,
     GoodsReceiptLineSnapshot,
+    InvoiceSnapshot,
     PurchaseOrderLineSnapshot,
     ReconciliationContext,
     ReconciliationExceptionRecord,
@@ -56,6 +57,47 @@ def _aggregate_received(
     if po_line is not None:
         return po_line.received_qty
     return Decimal("0")
+
+
+def line_integrity_exceptions(
+    inv: InvoiceSnapshot, policy: TolerancePolicyConfig
+) -> list[ReconciliationExceptionRecord]:
+    """Fail closed when the lines and header cannot both be right: missing, partial or misread extraction.
+
+    Uses only the invoice itself, so it can also be re-run on stored invoices before an ERP write.
+    """
+
+    def _critical(reason: ExceptionReason, message: str, line_index: int | None = None):
+        return ReconciliationExceptionRecord(
+            reason=reason, severity="critical", message=message, line_index=line_index
+        )
+
+    found: list[ReconciliationExceptionRecord] = []
+    if not inv.lines:
+        found.append(_critical(ExceptionReason.EXTRACTION_ERROR, "Invoice has no line items to reconcile"))
+    for il in inv.lines:
+        if il.quantity <= 0 or il.unit_price < 0:
+            found.append(
+                _critical(ExceptionReason.EXTRACTION_ERROR, "Line quantity or unit price is missing or invalid",
+                          il.line_index)
+            )
+        elif not _amount_within_tolerance(il.quantity * il.unit_price, il.line_subtotal, policy):
+            found.append(
+                _critical(ExceptionReason.TOTAL_MISMATCH, "Quantity times unit price differs from the line total",
+                          il.line_index)
+            )
+    if inv.lines:
+        lines_total = quantize_money(sum((il.line_subtotal for il in inv.lines), Decimal("0")), inv.currency)
+        if not _amount_within_tolerance(lines_total, inv.subtotal, policy, header=True):
+            found.append(
+                _critical(ExceptionReason.TOTAL_MISMATCH, "Invoice lines do not add up to the invoice subtotal")
+            )
+    computed_grand = quantize_money(inv.subtotal + inv.tax_total + inv.freight_total, inv.currency)
+    if not _amount_within_tolerance(computed_grand, inv.grand_total, policy, header=True):
+        found.append(
+            _critical(ExceptionReason.TOTAL_MISMATCH, "Grand total does not match subtotal + tax + freight")
+        )
+    return found
 
 
 class ThreeWayReconciliationEngine:
@@ -370,17 +412,7 @@ class ThreeWayReconciliationEngine:
                 )
             )
 
-        computed_grand = quantize_money(inv.subtotal + inv.tax_total + inv.freight_total, inv.currency)
-        if not _amount_within_tolerance(computed_grand, inv.grand_total, policy, header=True):
-            global_exc.append(
-                ReconciliationExceptionRecord(
-                    reason=ExceptionReason.TOTAL_MISMATCH,
-                    severity="high",
-                    message="Grand total does not match subtotal + tax + freight",
-                    expected={"grand_total": str(computed_grand)},
-                    observed={"grand_total": str(inv.grand_total)},
-                )
-            )
+        global_exc.extend(line_integrity_exceptions(inv, policy))
 
         if any(e.severity == "critical" for e in global_exc) or any(
             e.reason in {ExceptionReason.SUPPLIER_MISMATCH, ExceptionReason.CURRENCY_MISMATCH} for e in global_exc

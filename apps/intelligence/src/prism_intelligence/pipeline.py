@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 import time
 from pathlib import Path
 
@@ -26,6 +27,7 @@ from prism_intelligence.representation import (
     ProcessingMetadata,
     UnifiedDocumentRepresentation,
 )
+from prism_intelligence.financial_consistency import recover_money_fields
 from prism_intelligence.validation import validate_representation
 
 CriticalFields = ["vendor", "invoice_number", "po_reference", "total", "document_number", "subtotal", "tax"]
@@ -220,6 +222,10 @@ def run_hybrid_extraction(path: Path) -> UnifiedDocumentRepresentation:
     elif len(providers) == 1 and providers[0] != "pdfplumber":
         method = providers[0]
 
+    fin_provider = providers[-1] if providers else "financial_recovery"
+    fin_meta: dict = {"actions": [], "rollup_explanation": None}
+    if os.environ.get("PRISM_FINANCIAL_RECOVERY", "1") != "0":
+        fields, lines, fin_meta = recover_money_fields(fields, lines, text, provider=fin_provider)
     rep = UnifiedDocumentRepresentation(
         document_type=doc_type,
         classification_confidence=cls_conf,
@@ -237,6 +243,8 @@ def run_hybrid_extraction(path: Path) -> UnifiedDocumentRepresentation:
             scan_source=is_scan or (routed_ocr and suffix in {".png", ".jpg", ".jpeg", ".webp"}),
             ollama_model="qwen2.5vl:3b" if routed_mm else None,
             routing_log=log,
+            financial_recovery_actions=list(fin_meta.get("actions") or []),
+            rollup_explanation=fin_meta.get("rollup_explanation"),
         ),
     )
     if not text and doc_type == DocumentType.UNKNOWN:

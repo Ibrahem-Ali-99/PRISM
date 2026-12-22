@@ -1,0 +1,39 @@
+{
+  "identical_cohort": "benchmarks/phase8_independent (200 invoices, mandatory reconciliation)",
+  "phase5d_style_baseline_tab_norm_off": {
+    "critical_field_f1": 0.9888,
+    "line_cell_f1": 0.8,
+    "valid_digital_automation": {
+      "numerator": 64,
+      "denominator": 80,
+      "rate": 0.8,
+      "wilson_95ci": [0.6995, 0.873]
+    },
+    "incorrect_auto_ready": 0,
+    "recon_false_pass": 0,
+    "source": "experiments/output/phase8_eval_baseline_p5d_style.json"
+  },
+  "phase8_pre_sprint_frozen": {
+    "note": "Same metrics as baseline (P8 parsers on, tab normalize off)",
+    "valid_digital_automation_rate": 0.8,
+    "line_cell_f1": 0.8
+  },
+  "phase8_optimized_sprint": {
+    "critical_field_f1": 1.0,
+    "line_cell_f1": 1.0,
+    "valid_digital_automation": {
+      "numerator": 80,
+      "denominator": 80,
+      "rate": 1.0,
+      "wilson_95ci": [0.9542, 1.0]
+    },
+    "incorrect_auto_ready": 0,
+    "recon_false_pass": 0,
+    "source": "experiments/output/phase8_eval_optimized_sprint.json",
+    "frozen_config": "experiments/phase8_optimized_frozen_config.json"
+  },
+  "ablation_16_tab_invoices": {
+    "invoices_recovered_by_pdfplumber_tab_normalize": 16,
+    "source": "experiments/output/phase8_sprint_ablation.json"
+  }
+}
