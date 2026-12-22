@@ -1,0 +1,51 @@
+{
+  "po_name": "P00017",
+  "field_overrides": false,
+  "steps_completed": [
+    "async_extraction",
+    "reconciliation",
+    "authorized_draft_bill"
+  ],
+  "celery_job_status": "succeeded",
+  "upload_to_job_complete_seconds": 1.72,
+  "reupload": {
+    "status_code": 200,
+    "duplicate_ingestion": true,
+    "same_document": true
+  },
+  "extracted_fields": {
+    "tax": "0.00",
+    "total": "175.00",
+    "vendor": "Acme Supplies LLC",
+    "currency": "USD",
+    "subtotal": "175.00",
+    "po_number": "",
+    "grn_number": "",
+    "po_reference": "P00017",
+    "document_date": "2026-12-22",
+    "invoice_number": "INV-E2E-a5f5cbb6",
+    "document_number": "INV-E2E-a5f5cbb6"
+  },
+  "extracted_line_items": [],
+  "reconciliation_outcome": "blocked",
+  "blocked_reasons": [
+    "Invoice has no line items to reconcile"
+  ],
+  "reviewer_attempts": {
+    "partial_lines": "blocked",
+    "quantity_over_received": "blocked",
+    "correct_lines": "passed"
+  },
+  "reviewer_entered_lines": true,
+  "reconciliation_outcome_after_correction": "passed",
+  "readiness_reasons": [],
+  "erp_write_blocked_before_authorization": true,
+  "operation_status": "succeeded",
+  "erp_external_id": "odoo:account.move:22",
+  "draft_bills_created": 1,
+  "additional_bills_after_replay": 0,
+  "bill_state": "draft",
+  "bill_amount_untaxed": 175.0,
+  "bill_line_count": 2,
+  "stopped_at": null
+}

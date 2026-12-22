@@ -1,0 +1,18 @@
+{
+  "frozen_at": "2026-12-22T16:05:00Z",
+  "evaluation_id": "phase9_fresh_holdout_single_pass",
+  "implementation_config": "experiments/prism_optimized_production_frozen.json",
+  "note": "Fresh cohort generated after optimization lock. Single evaluation pass — do not tune from results.",
+  "cohort_split": "fresh_holdout",
+  "dataset": {
+    "manifest": "benchmarks/phase9_fresh/manifest.json",
+    "catalog": "benchmarks/phase9_fresh/matching_manifest.json",
+    "procurement": "benchmarks/phase9_fresh/procurement_fixtures.json"
+  },
+  "entity_matching": {
+    "manifest_path": "benchmarks/phase9_fresh/matching_manifest.json"
+  },
+  "calibration": {
+    "requires_reconciliation_for_auto_ready": true
+  }
+}

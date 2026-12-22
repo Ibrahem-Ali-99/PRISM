@@ -1,0 +1,2650 @@
+{
+  "schema_version": 1,
+  "tenant_id": "tenant_benchmark",
+  "catalog": {
+    "suppliers": [
+      {
+        "id": "sup_d1200409f4",
+        "tenant_id": "tenant_benchmark",
+        "name": "Halvorsen Marine Supply AS",
+        "aliases": []
+      },
+      {
+        "id": "sup_7581a450d3",
+        "tenant_id": "tenant_benchmark",
+        "name": "Okafor Precision Castings",
+        "aliases": []
+      },
+      {
+        "id": "sup_cbd42f965a",
+        "tenant_id": "tenant_benchmark",
+        "name": "Delacroix Pneumatics SARL",
+        "aliases": []
+      },
+      {
+        "id": "sup_06619ee99f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Tanaka Bearing Works",
+        "aliases": []
+      },
+      {
+        "id": "sup_fefbb4b396",
+        "tenant_id": "tenant_benchmark",
+        "name": "Brightwell Coatings Ltd",
+        "aliases": []
+      },
+      {
+        "id": "sup_c585c1cc98",
+        "tenant_id": "tenant_benchmark",
+        "name": "Meridian Cable and Wire",
+        "aliases": []
+      },
+      {
+        "id": "sup_0a4e7ebe92",
+        "tenant_id": "tenant_benchmark",
+        "name": "Kovac Tooling d.o.o.",
+        "aliases": []
+      },
+      {
+        "id": "sup_8c598b9457",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pemberton Gasket Company",
+        "aliases": []
+      },
+      {
+        "id": "sup_e779e1905b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Sundaram Process Equipment",
+        "aliases": []
+      },
+      {
+        "id": "sup_f9541cd19c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Lindqvist Filtration AB",
+        "aliases": []
+      },
+      {
+        "id": "sup_7c79eb0c6d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Arroyo Electrical Distributors",
+        "aliases": []
+      },
+      {
+        "id": "sup_89b178541c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Castellan Fastening Systems",
+        "aliases": []
+      },
+      {
+        "id": "sup_7ce16b5238",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nordahl Hydraulik",
+        "aliases": []
+      },
+      {
+        "id": "sup_bb7cf63d42",
+        "tenant_id": "tenant_benchmark",
+        "name": "Whitcombe Abrasives",
+        "aliases": []
+      },
+      {
+        "id": "sup_125638a24b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Ferraro Valve Industries",
+        "aliases": []
+      },
+      {
+        "id": "sup_a653b41ee7",
+        "tenant_id": "tenant_benchmark",
+        "name": "Achterberg Packaging BV",
+        "aliases": []
+      },
+      {
+        "id": "sup_49d78881ae",
+        "tenant_id": "tenant_benchmark",
+        "name": "Mbeki Safety Products",
+        "aliases": []
+      },
+      {
+        "id": "sup_14010fd9e9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Volkov Instrument Plant",
+        "aliases": []
+      },
+      {
+        "id": "sup_bc3296aee2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Greenslade Lubricants",
+        "aliases": []
+      },
+      {
+        "id": "sup_188498d9fb",
+        "tenant_id": "tenant_benchmark",
+        "name": "Ibanez Refrigeration Parts",
+        "aliases": []
+      },
+      {
+        "id": "sup_27ddbd965e",
+        "tenant_id": "tenant_benchmark",
+        "name": "Fitzgerald Compressor Services",
+        "aliases": []
+      },
+      {
+        "id": "sup_39801d07ed",
+        "tenant_id": "tenant_benchmark",
+        "name": "Yamamoto Sensor Devices",
+        "aliases": []
+      },
+      {
+        "id": "sup_f094a08430",
+        "tenant_id": "tenant_benchmark",
+        "name": "Oyelaran Steel Stockists",
+        "aliases": []
+      },
+      {
+        "id": "sup_9730f6174b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Rasmussen Conveyor Parts",
+        "aliases": []
+      }
+    ],
+    "products": [
+      {
+        "id": "prd_7053417998",
+        "tenant_id": "tenant_benchmark",
+        "name": "Deep groove ball bearing",
+        "sku": "HX-20000",
+        "supplier_ids": [
+          "sup_d1200409f4"
+        ],
+        "supplier_skus": {
+          "sup_d1200409f4": "HX-20000"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_c7ce31682c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "HX-20001",
+        "supplier_ids": [
+          "sup_d1200409f4"
+        ],
+        "supplier_skus": {
+          "sup_d1200409f4": "HX-20001"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_bb54481195",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "HX-20002",
+        "supplier_ids": [
+          "sup_d1200409f4"
+        ],
+        "supplier_skus": {
+          "sup_d1200409f4": "HX-20002"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_66ed518a28",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "HX-20003",
+        "supplier_ids": [
+          "sup_d1200409f4"
+        ],
+        "supplier_skus": {
+          "sup_d1200409f4": "HX-20003"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_10e3651314",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "HX-20004",
+        "supplier_ids": [
+          "sup_d1200409f4"
+        ],
+        "supplier_skus": {
+          "sup_d1200409f4": "HX-20004"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_6a7efcd4f8",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "HX-20005",
+        "supplier_ids": [
+          "sup_d1200409f4"
+        ],
+        "supplier_skus": {
+          "sup_d1200409f4": "HX-20005"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_960d1e9866",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "HX-20006",
+        "supplier_ids": [
+          "sup_d1200409f4"
+        ],
+        "supplier_skus": {
+          "sup_d1200409f4": "HX-20006"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_377dc60535",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "HX-20007",
+        "supplier_ids": [
+          "sup_d1200409f4"
+        ],
+        "supplier_skus": {
+          "sup_d1200409f4": "HX-20007"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_12767f3858",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "BRG.6210.ZZ",
+        "supplier_ids": [
+          "sup_7581a450d3"
+        ],
+        "supplier_skus": {
+          "sup_7581a450d3": "BRG.6210.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_c41b3279e9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "BRG.6211.ZZ",
+        "supplier_ids": [
+          "sup_7581a450d3"
+        ],
+        "supplier_skus": {
+          "sup_7581a450d3": "BRG.6211.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_1c65b7f422",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "BRG.6212.ZZ",
+        "supplier_ids": [
+          "sup_7581a450d3"
+        ],
+        "supplier_skus": {
+          "sup_7581a450d3": "BRG.6212.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_8cfffa61ba",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "BRG.6213.ZZ",
+        "supplier_ids": [
+          "sup_7581a450d3"
+        ],
+        "supplier_skus": {
+          "sup_7581a450d3": "BRG.6213.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_08609d6ab9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "BRG.6214.ZZ",
+        "supplier_ids": [
+          "sup_7581a450d3"
+        ],
+        "supplier_skus": {
+          "sup_7581a450d3": "BRG.6214.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_a9e35161f2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "BRG.6215.ZZ",
+        "supplier_ids": [
+          "sup_7581a450d3"
+        ],
+        "supplier_skus": {
+          "sup_7581a450d3": "BRG.6215.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_62ef9ffbcd",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "BRG.6216.ZZ",
+        "supplier_ids": [
+          "sup_7581a450d3"
+        ],
+        "supplier_skus": {
+          "sup_7581a450d3": "BRG.6216.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_ad4580f0a7",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "BRG.6217.ZZ",
+        "supplier_ids": [
+          "sup_7581a450d3"
+        ],
+        "supplier_skus": {
+          "sup_7581a450d3": "BRG.6217.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_5f54bae631",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "4410020",
+        "supplier_ids": [
+          "sup_cbd42f965a"
+        ],
+        "supplier_skus": {
+          "sup_cbd42f965a": "4410020"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_0b1752128b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "4410021",
+        "supplier_ids": [
+          "sup_cbd42f965a"
+        ],
+        "supplier_skus": {
+          "sup_cbd42f965a": "4410021"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_64d6091cae",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "4410022",
+        "supplier_ids": [
+          "sup_cbd42f965a"
+        ],
+        "supplier_skus": {
+          "sup_cbd42f965a": "4410022"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_e72b2b2745",
+        "tenant_id": "tenant_benchmark",
+        "name": "Deep groove ball bearing",
+        "sku": "4410023",
+        "supplier_ids": [
+          "sup_cbd42f965a"
+        ],
+        "supplier_skus": {
+          "sup_cbd42f965a": "4410023"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_be3808979c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "4410024",
+        "supplier_ids": [
+          "sup_cbd42f965a"
+        ],
+        "supplier_skus": {
+          "sup_cbd42f965a": "4410024"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_2dc67c89b0",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "4410025",
+        "supplier_ids": [
+          "sup_cbd42f965a"
+        ],
+        "supplier_skus": {
+          "sup_cbd42f965a": "4410025"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_b6e7f309a9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "4410026",
+        "supplier_ids": [
+          "sup_cbd42f965a"
+        ],
+        "supplier_skus": {
+          "sup_cbd42f965a": "4410026"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_f912a5dc2b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "4410027",
+        "supplier_ids": [
+          "sup_cbd42f965a"
+        ],
+        "supplier_skus": {
+          "sup_cbd42f965a": "4410027"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_1a7cbade19",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "VLV/030/A",
+        "supplier_ids": [
+          "sup_06619ee99f"
+        ],
+        "supplier_skus": {
+          "sup_06619ee99f": "VLV/030/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_e00f3db369",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "VLV/031/A",
+        "supplier_ids": [
+          "sup_06619ee99f"
+        ],
+        "supplier_skus": {
+          "sup_06619ee99f": "VLV/031/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_edb9b47243",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "VLV/032/A",
+        "supplier_ids": [
+          "sup_06619ee99f"
+        ],
+        "supplier_skus": {
+          "sup_06619ee99f": "VLV/032/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_f2e78e8bb9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "VLV/033/A",
+        "supplier_ids": [
+          "sup_06619ee99f"
+        ],
+        "supplier_skus": {
+          "sup_06619ee99f": "VLV/033/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_51f47ea312",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "VLV/034/A",
+        "supplier_ids": [
+          "sup_06619ee99f"
+        ],
+        "supplier_skus": {
+          "sup_06619ee99f": "VLV/034/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_740d3ed43f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "VLV/035/A",
+        "supplier_ids": [
+          "sup_06619ee99f"
+        ],
+        "supplier_skus": {
+          "sup_06619ee99f": "VLV/035/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_dea7ec6ed7",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "VLV/036/A",
+        "supplier_ids": [
+          "sup_06619ee99f"
+        ],
+        "supplier_skus": {
+          "sup_06619ee99f": "VLV/036/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_dee1ac0644",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "VLV/037/A",
+        "supplier_ids": [
+          "sup_06619ee99f"
+        ],
+        "supplier_skus": {
+          "sup_06619ee99f": "VLV/037/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_2a52adae7a",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "KT00040",
+        "supplier_ids": [
+          "sup_fefbb4b396"
+        ],
+        "supplier_skus": {
+          "sup_fefbb4b396": "KT00040"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_c97fbd923b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "KT00041",
+        "supplier_ids": [
+          "sup_fefbb4b396"
+        ],
+        "supplier_skus": {
+          "sup_fefbb4b396": "KT00041"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_49ea7b1591",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "KT00042",
+        "supplier_ids": [
+          "sup_fefbb4b396"
+        ],
+        "supplier_skus": {
+          "sup_fefbb4b396": "KT00042"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_0b0e928410",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "KT00043",
+        "supplier_ids": [
+          "sup_fefbb4b396"
+        ],
+        "supplier_skus": {
+          "sup_fefbb4b396": "KT00043"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_f79d3c6d82",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "KT00044",
+        "supplier_ids": [
+          "sup_fefbb4b396"
+        ],
+        "supplier_skus": {
+          "sup_fefbb4b396": "KT00044"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_3ed535533f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "KT00045",
+        "supplier_ids": [
+          "sup_fefbb4b396"
+        ],
+        "supplier_skus": {
+          "sup_fefbb4b396": "KT00045"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_8c498b5d16",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "KT00046",
+        "supplier_ids": [
+          "sup_fefbb4b396"
+        ],
+        "supplier_skus": {
+          "sup_fefbb4b396": "KT00046"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_0bcf78c99c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "KT00047",
+        "supplier_ids": [
+          "sup_fefbb4b396"
+        ],
+        "supplier_skus": {
+          "sup_fefbb4b396": "KT00047"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_1debf65743",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "M-050-SS",
+        "supplier_ids": [
+          "sup_c585c1cc98"
+        ],
+        "supplier_skus": {
+          "sup_c585c1cc98": "M-050-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_c4de4d38d6",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "M-051-SS",
+        "supplier_ids": [
+          "sup_c585c1cc98"
+        ],
+        "supplier_skus": {
+          "sup_c585c1cc98": "M-051-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_22cba5961d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "M-052-SS",
+        "supplier_ids": [
+          "sup_c585c1cc98"
+        ],
+        "supplier_skus": {
+          "sup_c585c1cc98": "M-052-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_2a5ccaa6b0",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "M-053-SS",
+        "supplier_ids": [
+          "sup_c585c1cc98"
+        ],
+        "supplier_skus": {
+          "sup_c585c1cc98": "M-053-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_b5718350ea",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "M-054-SS",
+        "supplier_ids": [
+          "sup_c585c1cc98"
+        ],
+        "supplier_skus": {
+          "sup_c585c1cc98": "M-054-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_3d3256b34e",
+        "tenant_id": "tenant_benchmark",
+        "name": "Deep groove ball bearing",
+        "sku": "M-055-SS",
+        "supplier_ids": [
+          "sup_c585c1cc98"
+        ],
+        "supplier_skus": {
+          "sup_c585c1cc98": "M-055-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_0efeb5b260",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "M-056-SS",
+        "supplier_ids": [
+          "sup_c585c1cc98"
+        ],
+        "supplier_skus": {
+          "sup_c585c1cc98": "M-056-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_0b023c3a59",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "M-057-SS",
+        "supplier_ids": [
+          "sup_c585c1cc98"
+        ],
+        "supplier_skus": {
+          "sup_c585c1cc98": "M-057-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_aebf478e78",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "HX-20060",
+        "supplier_ids": [
+          "sup_0a4e7ebe92"
+        ],
+        "supplier_skus": {
+          "sup_0a4e7ebe92": "HX-20060"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_135537a0b1",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "HX-20061",
+        "supplier_ids": [
+          "sup_0a4e7ebe92"
+        ],
+        "supplier_skus": {
+          "sup_0a4e7ebe92": "HX-20061"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_c400b1b660",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "HX-20062",
+        "supplier_ids": [
+          "sup_0a4e7ebe92"
+        ],
+        "supplier_skus": {
+          "sup_0a4e7ebe92": "HX-20062"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_e691e9d06a",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "HX-20063",
+        "supplier_ids": [
+          "sup_0a4e7ebe92"
+        ],
+        "supplier_skus": {
+          "sup_0a4e7ebe92": "HX-20063"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_dc95a56b6f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "HX-20064",
+        "supplier_ids": [
+          "sup_0a4e7ebe92"
+        ],
+        "supplier_skus": {
+          "sup_0a4e7ebe92": "HX-20064"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_e63dec0de4",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "HX-20065",
+        "supplier_ids": [
+          "sup_0a4e7ebe92"
+        ],
+        "supplier_skus": {
+          "sup_0a4e7ebe92": "HX-20065"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_00f07821dc",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "HX-20066",
+        "supplier_ids": [
+          "sup_0a4e7ebe92"
+        ],
+        "supplier_skus": {
+          "sup_0a4e7ebe92": "HX-20066"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_05d2a6a3c1",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "HX-20067",
+        "supplier_ids": [
+          "sup_0a4e7ebe92"
+        ],
+        "supplier_skus": {
+          "sup_0a4e7ebe92": "HX-20067"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_7d2f0e5d9b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "BRG.6270.ZZ",
+        "supplier_ids": [
+          "sup_8c598b9457"
+        ],
+        "supplier_skus": {
+          "sup_8c598b9457": "BRG.6270.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_0cf2bd1d0a",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "BRG.6271.ZZ",
+        "supplier_ids": [
+          "sup_8c598b9457"
+        ],
+        "supplier_skus": {
+          "sup_8c598b9457": "BRG.6271.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_5238d71c2e",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "BRG.6272.ZZ",
+        "supplier_ids": [
+          "sup_8c598b9457"
+        ],
+        "supplier_skus": {
+          "sup_8c598b9457": "BRG.6272.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_392a15226c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "BRG.6273.ZZ",
+        "supplier_ids": [
+          "sup_8c598b9457"
+        ],
+        "supplier_skus": {
+          "sup_8c598b9457": "BRG.6273.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_17da2dee3c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "BRG.6274.ZZ",
+        "supplier_ids": [
+          "sup_8c598b9457"
+        ],
+        "supplier_skus": {
+          "sup_8c598b9457": "BRG.6274.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_d24d56a893",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "BRG.6275.ZZ",
+        "supplier_ids": [
+          "sup_8c598b9457"
+        ],
+        "supplier_skus": {
+          "sup_8c598b9457": "BRG.6275.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_63a924ec68",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "BRG.6276.ZZ",
+        "supplier_ids": [
+          "sup_8c598b9457"
+        ],
+        "supplier_skus": {
+          "sup_8c598b9457": "BRG.6276.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_3d0d2ecf14",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "BRG.6277.ZZ",
+        "supplier_ids": [
+          "sup_8c598b9457"
+        ],
+        "supplier_skus": {
+          "sup_8c598b9457": "BRG.6277.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_7a9dd0a511",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "4410080",
+        "supplier_ids": [
+          "sup_e779e1905b"
+        ],
+        "supplier_skus": {
+          "sup_e779e1905b": "4410080"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_b87e1bb7f4",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "4410081",
+        "supplier_ids": [
+          "sup_e779e1905b"
+        ],
+        "supplier_skus": {
+          "sup_e779e1905b": "4410081"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_824f21c5c2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "4410082",
+        "supplier_ids": [
+          "sup_e779e1905b"
+        ],
+        "supplier_skus": {
+          "sup_e779e1905b": "4410082"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_64aa39677b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "4410083",
+        "supplier_ids": [
+          "sup_e779e1905b"
+        ],
+        "supplier_skus": {
+          "sup_e779e1905b": "4410083"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_7db234f173",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "4410084",
+        "supplier_ids": [
+          "sup_e779e1905b"
+        ],
+        "supplier_skus": {
+          "sup_e779e1905b": "4410084"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_d4566e883c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "4410085",
+        "supplier_ids": [
+          "sup_e779e1905b"
+        ],
+        "supplier_skus": {
+          "sup_e779e1905b": "4410085"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_dc445c1161",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "4410086",
+        "supplier_ids": [
+          "sup_e779e1905b"
+        ],
+        "supplier_skus": {
+          "sup_e779e1905b": "4410086"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_e0a98a80c3",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "4410087",
+        "supplier_ids": [
+          "sup_e779e1905b"
+        ],
+        "supplier_skus": {
+          "sup_e779e1905b": "4410087"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_854f98fc73",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "VLV/090/A",
+        "supplier_ids": [
+          "sup_f9541cd19c"
+        ],
+        "supplier_skus": {
+          "sup_f9541cd19c": "VLV/090/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_83c98f9c95",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "VLV/091/A",
+        "supplier_ids": [
+          "sup_f9541cd19c"
+        ],
+        "supplier_skus": {
+          "sup_f9541cd19c": "VLV/091/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_5fac8cbe67",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "VLV/092/A",
+        "supplier_ids": [
+          "sup_f9541cd19c"
+        ],
+        "supplier_skus": {
+          "sup_f9541cd19c": "VLV/092/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_a892179d86",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "VLV/093/A",
+        "supplier_ids": [
+          "sup_f9541cd19c"
+        ],
+        "supplier_skus": {
+          "sup_f9541cd19c": "VLV/093/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_17c4f916ef",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "VLV/094/A",
+        "supplier_ids": [
+          "sup_f9541cd19c"
+        ],
+        "supplier_skus": {
+          "sup_f9541cd19c": "VLV/094/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_a42b99a74c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "VLV/095/A",
+        "supplier_ids": [
+          "sup_f9541cd19c"
+        ],
+        "supplier_skus": {
+          "sup_f9541cd19c": "VLV/095/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_dc84efd177",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "VLV/096/A",
+        "supplier_ids": [
+          "sup_f9541cd19c"
+        ],
+        "supplier_skus": {
+          "sup_f9541cd19c": "VLV/096/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_f3648728d1",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "VLV/097/A",
+        "supplier_ids": [
+          "sup_f9541cd19c"
+        ],
+        "supplier_skus": {
+          "sup_f9541cd19c": "VLV/097/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_231b0ffcbb",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "KT00100",
+        "supplier_ids": [
+          "sup_7c79eb0c6d"
+        ],
+        "supplier_skus": {
+          "sup_7c79eb0c6d": "KT00100"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_6bc79cba70",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "KT00101",
+        "supplier_ids": [
+          "sup_7c79eb0c6d"
+        ],
+        "supplier_skus": {
+          "sup_7c79eb0c6d": "KT00101"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_660e13b0fc",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "KT00102",
+        "supplier_ids": [
+          "sup_7c79eb0c6d"
+        ],
+        "supplier_skus": {
+          "sup_7c79eb0c6d": "KT00102"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_8b63dffdcc",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "KT00103",
+        "supplier_ids": [
+          "sup_7c79eb0c6d"
+        ],
+        "supplier_skus": {
+          "sup_7c79eb0c6d": "KT00103"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_564af413eb",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "KT00104",
+        "supplier_ids": [
+          "sup_7c79eb0c6d"
+        ],
+        "supplier_skus": {
+          "sup_7c79eb0c6d": "KT00104"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_e5be72dad3",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "KT00105",
+        "supplier_ids": [
+          "sup_7c79eb0c6d"
+        ],
+        "supplier_skus": {
+          "sup_7c79eb0c6d": "KT00105"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_0f507fa98e",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "KT00106",
+        "supplier_ids": [
+          "sup_7c79eb0c6d"
+        ],
+        "supplier_skus": {
+          "sup_7c79eb0c6d": "KT00106"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_c3604e0a80",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "KT00107",
+        "supplier_ids": [
+          "sup_7c79eb0c6d"
+        ],
+        "supplier_skus": {
+          "sup_7c79eb0c6d": "KT00107"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_467895f9d5",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "M-110-SS",
+        "supplier_ids": [
+          "sup_89b178541c"
+        ],
+        "supplier_skus": {
+          "sup_89b178541c": "M-110-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_026e01b051",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "M-111-SS",
+        "supplier_ids": [
+          "sup_89b178541c"
+        ],
+        "supplier_skus": {
+          "sup_89b178541c": "M-111-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_01b678c3b1",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "M-112-SS",
+        "supplier_ids": [
+          "sup_89b178541c"
+        ],
+        "supplier_skus": {
+          "sup_89b178541c": "M-112-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_37e50b5a9a",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "M-113-SS",
+        "supplier_ids": [
+          "sup_89b178541c"
+        ],
+        "supplier_skus": {
+          "sup_89b178541c": "M-113-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_a7f84b2fd3",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "M-114-SS",
+        "supplier_ids": [
+          "sup_89b178541c"
+        ],
+        "supplier_skus": {
+          "sup_89b178541c": "M-114-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_8f3e0e9c43",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "M-115-SS",
+        "supplier_ids": [
+          "sup_89b178541c"
+        ],
+        "supplier_skus": {
+          "sup_89b178541c": "M-115-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_76c7a7b50c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "M-116-SS",
+        "supplier_ids": [
+          "sup_89b178541c"
+        ],
+        "supplier_skus": {
+          "sup_89b178541c": "M-116-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_1bb031d97e",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "M-117-SS",
+        "supplier_ids": [
+          "sup_89b178541c"
+        ],
+        "supplier_skus": {
+          "sup_89b178541c": "M-117-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_77f9c9362f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "HX-20120",
+        "supplier_ids": [
+          "sup_7ce16b5238"
+        ],
+        "supplier_skus": {
+          "sup_7ce16b5238": "HX-20120"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_12d1043ed2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Deep groove ball bearing",
+        "sku": "HX-20121",
+        "supplier_ids": [
+          "sup_7ce16b5238"
+        ],
+        "supplier_skus": {
+          "sup_7ce16b5238": "HX-20121"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_2427ef179e",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "HX-20122",
+        "supplier_ids": [
+          "sup_7ce16b5238"
+        ],
+        "supplier_skus": {
+          "sup_7ce16b5238": "HX-20122"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_42975ca371",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "HX-20123",
+        "supplier_ids": [
+          "sup_7ce16b5238"
+        ],
+        "supplier_skus": {
+          "sup_7ce16b5238": "HX-20123"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_b9322f222b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "HX-20124",
+        "supplier_ids": [
+          "sup_7ce16b5238"
+        ],
+        "supplier_skus": {
+          "sup_7ce16b5238": "HX-20124"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_a2180ccea6",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "HX-20125",
+        "supplier_ids": [
+          "sup_7ce16b5238"
+        ],
+        "supplier_skus": {
+          "sup_7ce16b5238": "HX-20125"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_8fed3423d4",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "HX-20126",
+        "supplier_ids": [
+          "sup_7ce16b5238"
+        ],
+        "supplier_skus": {
+          "sup_7ce16b5238": "HX-20126"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_e8fd850a1c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "HX-20127",
+        "supplier_ids": [
+          "sup_7ce16b5238"
+        ],
+        "supplier_skus": {
+          "sup_7ce16b5238": "HX-20127"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_89fab279e2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "BRG.6330.ZZ",
+        "supplier_ids": [
+          "sup_bb7cf63d42"
+        ],
+        "supplier_skus": {
+          "sup_bb7cf63d42": "BRG.6330.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_926f91b19d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "BRG.6331.ZZ",
+        "supplier_ids": [
+          "sup_bb7cf63d42"
+        ],
+        "supplier_skus": {
+          "sup_bb7cf63d42": "BRG.6331.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_4f0a9d4a35",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "BRG.6332.ZZ",
+        "supplier_ids": [
+          "sup_bb7cf63d42"
+        ],
+        "supplier_skus": {
+          "sup_bb7cf63d42": "BRG.6332.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_ba55455145",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "BRG.6333.ZZ",
+        "supplier_ids": [
+          "sup_bb7cf63d42"
+        ],
+        "supplier_skus": {
+          "sup_bb7cf63d42": "BRG.6333.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_0084d03545",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "BRG.6334.ZZ",
+        "supplier_ids": [
+          "sup_bb7cf63d42"
+        ],
+        "supplier_skus": {
+          "sup_bb7cf63d42": "BRG.6334.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_3146ee750c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Deep groove ball bearing",
+        "sku": "BRG.6335.ZZ",
+        "supplier_ids": [
+          "sup_bb7cf63d42"
+        ],
+        "supplier_skus": {
+          "sup_bb7cf63d42": "BRG.6335.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_42a0da9f07",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "BRG.6336.ZZ",
+        "supplier_ids": [
+          "sup_bb7cf63d42"
+        ],
+        "supplier_skus": {
+          "sup_bb7cf63d42": "BRG.6336.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_bd25636a63",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "BRG.6337.ZZ",
+        "supplier_ids": [
+          "sup_bb7cf63d42"
+        ],
+        "supplier_skus": {
+          "sup_bb7cf63d42": "BRG.6337.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_bec9401b3d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "4410140",
+        "supplier_ids": [
+          "sup_125638a24b"
+        ],
+        "supplier_skus": {
+          "sup_125638a24b": "4410140"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_4ae311bf64",
+        "tenant_id": "tenant_benchmark",
+        "name": "Deep groove ball bearing",
+        "sku": "4410141",
+        "supplier_ids": [
+          "sup_125638a24b"
+        ],
+        "supplier_skus": {
+          "sup_125638a24b": "4410141"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_9dbcb15dfc",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "4410142",
+        "supplier_ids": [
+          "sup_125638a24b"
+        ],
+        "supplier_skus": {
+          "sup_125638a24b": "4410142"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_04d812f949",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "4410143",
+        "supplier_ids": [
+          "sup_125638a24b"
+        ],
+        "supplier_skus": {
+          "sup_125638a24b": "4410143"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_303287201b",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "4410144",
+        "supplier_ids": [
+          "sup_125638a24b"
+        ],
+        "supplier_skus": {
+          "sup_125638a24b": "4410144"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_bc1203d960",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "4410145",
+        "supplier_ids": [
+          "sup_125638a24b"
+        ],
+        "supplier_skus": {
+          "sup_125638a24b": "4410145"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_4eafabb78f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "4410146",
+        "supplier_ids": [
+          "sup_125638a24b"
+        ],
+        "supplier_skus": {
+          "sup_125638a24b": "4410146"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_688a4649ee",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "4410147",
+        "supplier_ids": [
+          "sup_125638a24b"
+        ],
+        "supplier_skus": {
+          "sup_125638a24b": "4410147"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_6dd3020bea",
+        "tenant_id": "tenant_benchmark",
+        "name": "Deep groove ball bearing",
+        "sku": "VLV/150/A",
+        "supplier_ids": [
+          "sup_a653b41ee7"
+        ],
+        "supplier_skus": {
+          "sup_a653b41ee7": "VLV/150/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_98e21abacd",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "VLV/151/A",
+        "supplier_ids": [
+          "sup_a653b41ee7"
+        ],
+        "supplier_skus": {
+          "sup_a653b41ee7": "VLV/151/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_0c1e68f8f0",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "VLV/152/A",
+        "supplier_ids": [
+          "sup_a653b41ee7"
+        ],
+        "supplier_skus": {
+          "sup_a653b41ee7": "VLV/152/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_48d28ca9b7",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "VLV/153/A",
+        "supplier_ids": [
+          "sup_a653b41ee7"
+        ],
+        "supplier_skus": {
+          "sup_a653b41ee7": "VLV/153/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_083e36bb7c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "VLV/154/A",
+        "supplier_ids": [
+          "sup_a653b41ee7"
+        ],
+        "supplier_skus": {
+          "sup_a653b41ee7": "VLV/154/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_c4b85c1918",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "VLV/155/A",
+        "supplier_ids": [
+          "sup_a653b41ee7"
+        ],
+        "supplier_skus": {
+          "sup_a653b41ee7": "VLV/155/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_399fe204e4",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "VLV/156/A",
+        "supplier_ids": [
+          "sup_a653b41ee7"
+        ],
+        "supplier_skus": {
+          "sup_a653b41ee7": "VLV/156/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_601c3b0641",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "VLV/157/A",
+        "supplier_ids": [
+          "sup_a653b41ee7"
+        ],
+        "supplier_skus": {
+          "sup_a653b41ee7": "VLV/157/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_c82e716019",
+        "tenant_id": "tenant_benchmark",
+        "name": "Deep groove ball bearing",
+        "sku": "KT00160",
+        "supplier_ids": [
+          "sup_49d78881ae"
+        ],
+        "supplier_skus": {
+          "sup_49d78881ae": "KT00160"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_dacefa38ee",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "KT00161",
+        "supplier_ids": [
+          "sup_49d78881ae"
+        ],
+        "supplier_skus": {
+          "sup_49d78881ae": "KT00161"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_5e719c14d4",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "KT00162",
+        "supplier_ids": [
+          "sup_49d78881ae"
+        ],
+        "supplier_skus": {
+          "sup_49d78881ae": "KT00162"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_2c5da22c42",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "KT00163",
+        "supplier_ids": [
+          "sup_49d78881ae"
+        ],
+        "supplier_skus": {
+          "sup_49d78881ae": "KT00163"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_0e3d2169bc",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "KT00164",
+        "supplier_ids": [
+          "sup_49d78881ae"
+        ],
+        "supplier_skus": {
+          "sup_49d78881ae": "KT00164"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_c7fffa9f3d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "KT00165",
+        "supplier_ids": [
+          "sup_49d78881ae"
+        ],
+        "supplier_skus": {
+          "sup_49d78881ae": "KT00165"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_2bb76866b3",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "KT00166",
+        "supplier_ids": [
+          "sup_49d78881ae"
+        ],
+        "supplier_skus": {
+          "sup_49d78881ae": "KT00166"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_2f8b3f53da",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "KT00167",
+        "supplier_ids": [
+          "sup_49d78881ae"
+        ],
+        "supplier_skus": {
+          "sup_49d78881ae": "KT00167"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_7188b69084",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "M-170-SS",
+        "supplier_ids": [
+          "sup_14010fd9e9"
+        ],
+        "supplier_skus": {
+          "sup_14010fd9e9": "M-170-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_7f5c0b2130",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "M-171-SS",
+        "supplier_ids": [
+          "sup_14010fd9e9"
+        ],
+        "supplier_skus": {
+          "sup_14010fd9e9": "M-171-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_60bd7a84be",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "M-172-SS",
+        "supplier_ids": [
+          "sup_14010fd9e9"
+        ],
+        "supplier_skus": {
+          "sup_14010fd9e9": "M-172-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_d5c3188d5d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "M-173-SS",
+        "supplier_ids": [
+          "sup_14010fd9e9"
+        ],
+        "supplier_skus": {
+          "sup_14010fd9e9": "M-173-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_95d62eb39d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "M-174-SS",
+        "supplier_ids": [
+          "sup_14010fd9e9"
+        ],
+        "supplier_skus": {
+          "sup_14010fd9e9": "M-174-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_3455338a37",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "M-175-SS",
+        "supplier_ids": [
+          "sup_14010fd9e9"
+        ],
+        "supplier_skus": {
+          "sup_14010fd9e9": "M-175-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_54266a5ee9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "M-176-SS",
+        "supplier_ids": [
+          "sup_14010fd9e9"
+        ],
+        "supplier_skus": {
+          "sup_14010fd9e9": "M-176-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_739d986bda",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "M-177-SS",
+        "supplier_ids": [
+          "sup_14010fd9e9"
+        ],
+        "supplier_skus": {
+          "sup_14010fd9e9": "M-177-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_1eaa4b580f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "HX-20180",
+        "supplier_ids": [
+          "sup_bc3296aee2"
+        ],
+        "supplier_skus": {
+          "sup_bc3296aee2": "HX-20180"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_b0b1052851",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "HX-20181",
+        "supplier_ids": [
+          "sup_bc3296aee2"
+        ],
+        "supplier_skus": {
+          "sup_bc3296aee2": "HX-20181"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_32ce507427",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "HX-20182",
+        "supplier_ids": [
+          "sup_bc3296aee2"
+        ],
+        "supplier_skus": {
+          "sup_bc3296aee2": "HX-20182"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_456b5d1e9f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "HX-20183",
+        "supplier_ids": [
+          "sup_bc3296aee2"
+        ],
+        "supplier_skus": {
+          "sup_bc3296aee2": "HX-20183"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_cf396ce7ea",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "HX-20184",
+        "supplier_ids": [
+          "sup_bc3296aee2"
+        ],
+        "supplier_skus": {
+          "sup_bc3296aee2": "HX-20184"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_590f519f97",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "HX-20185",
+        "supplier_ids": [
+          "sup_bc3296aee2"
+        ],
+        "supplier_skus": {
+          "sup_bc3296aee2": "HX-20185"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_4f299fcd33",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "HX-20186",
+        "supplier_ids": [
+          "sup_bc3296aee2"
+        ],
+        "supplier_skus": {
+          "sup_bc3296aee2": "HX-20186"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_e835c3b0cb",
+        "tenant_id": "tenant_benchmark",
+        "name": "Deep groove ball bearing",
+        "sku": "HX-20187",
+        "supplier_ids": [
+          "sup_bc3296aee2"
+        ],
+        "supplier_skus": {
+          "sup_bc3296aee2": "HX-20187"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_cda4ac062f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "BRG.6390.ZZ",
+        "supplier_ids": [
+          "sup_188498d9fb"
+        ],
+        "supplier_skus": {
+          "sup_188498d9fb": "BRG.6390.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_a980fab39f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "BRG.6391.ZZ",
+        "supplier_ids": [
+          "sup_188498d9fb"
+        ],
+        "supplier_skus": {
+          "sup_188498d9fb": "BRG.6391.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_db607ebf3d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "BRG.6392.ZZ",
+        "supplier_ids": [
+          "sup_188498d9fb"
+        ],
+        "supplier_skus": {
+          "sup_188498d9fb": "BRG.6392.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_2fa68b1454",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "BRG.6393.ZZ",
+        "supplier_ids": [
+          "sup_188498d9fb"
+        ],
+        "supplier_skus": {
+          "sup_188498d9fb": "BRG.6393.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_01933c4a09",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "BRG.6394.ZZ",
+        "supplier_ids": [
+          "sup_188498d9fb"
+        ],
+        "supplier_skus": {
+          "sup_188498d9fb": "BRG.6394.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_550d166ce1",
+        "tenant_id": "tenant_benchmark",
+        "name": "Deep groove ball bearing",
+        "sku": "BRG.6395.ZZ",
+        "supplier_ids": [
+          "sup_188498d9fb"
+        ],
+        "supplier_skus": {
+          "sup_188498d9fb": "BRG.6395.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_e5b630f0fe",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "BRG.6396.ZZ",
+        "supplier_ids": [
+          "sup_188498d9fb"
+        ],
+        "supplier_skus": {
+          "sup_188498d9fb": "BRG.6396.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_45b9e551bb",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "BRG.6397.ZZ",
+        "supplier_ids": [
+          "sup_188498d9fb"
+        ],
+        "supplier_skus": {
+          "sup_188498d9fb": "BRG.6397.ZZ"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_eb5357e903",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "4410200",
+        "supplier_ids": [
+          "sup_27ddbd965e"
+        ],
+        "supplier_skus": {
+          "sup_27ddbd965e": "4410200"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_60016ba856",
+        "tenant_id": "tenant_benchmark",
+        "name": "Deep groove ball bearing",
+        "sku": "4410201",
+        "supplier_ids": [
+          "sup_27ddbd965e"
+        ],
+        "supplier_skus": {
+          "sup_27ddbd965e": "4410201"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_7453558845",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "4410202",
+        "supplier_ids": [
+          "sup_27ddbd965e"
+        ],
+        "supplier_skus": {
+          "sup_27ddbd965e": "4410202"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_9727d4722c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "4410203",
+        "supplier_ids": [
+          "sup_27ddbd965e"
+        ],
+        "supplier_skus": {
+          "sup_27ddbd965e": "4410203"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_4c37ef23b3",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "4410204",
+        "supplier_ids": [
+          "sup_27ddbd965e"
+        ],
+        "supplier_skus": {
+          "sup_27ddbd965e": "4410204"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_50a40d5f28",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "4410205",
+        "supplier_ids": [
+          "sup_27ddbd965e"
+        ],
+        "supplier_skus": {
+          "sup_27ddbd965e": "4410205"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_74e59e79b9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "4410206",
+        "supplier_ids": [
+          "sup_27ddbd965e"
+        ],
+        "supplier_skus": {
+          "sup_27ddbd965e": "4410206"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_07481c5dab",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "4410207",
+        "supplier_ids": [
+          "sup_27ddbd965e"
+        ],
+        "supplier_skus": {
+          "sup_27ddbd965e": "4410207"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_4c6342df35",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "VLV/210/A",
+        "supplier_ids": [
+          "sup_39801d07ed"
+        ],
+        "supplier_skus": {
+          "sup_39801d07ed": "VLV/210/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_7a6ec2c59c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "VLV/211/A",
+        "supplier_ids": [
+          "sup_39801d07ed"
+        ],
+        "supplier_skus": {
+          "sup_39801d07ed": "VLV/211/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_45f7eae16f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "VLV/212/A",
+        "supplier_ids": [
+          "sup_39801d07ed"
+        ],
+        "supplier_skus": {
+          "sup_39801d07ed": "VLV/212/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_356008518c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "VLV/213/A",
+        "supplier_ids": [
+          "sup_39801d07ed"
+        ],
+        "supplier_skus": {
+          "sup_39801d07ed": "VLV/213/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_4aecd09a32",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "VLV/214/A",
+        "supplier_ids": [
+          "sup_39801d07ed"
+        ],
+        "supplier_skus": {
+          "sup_39801d07ed": "VLV/214/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_bac245e670",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "VLV/215/A",
+        "supplier_ids": [
+          "sup_39801d07ed"
+        ],
+        "supplier_skus": {
+          "sup_39801d07ed": "VLV/215/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_98f99da6c9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "VLV/216/A",
+        "supplier_ids": [
+          "sup_39801d07ed"
+        ],
+        "supplier_skus": {
+          "sup_39801d07ed": "VLV/216/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_6bc90e10d9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "VLV/217/A",
+        "supplier_ids": [
+          "sup_39801d07ed"
+        ],
+        "supplier_skus": {
+          "sup_39801d07ed": "VLV/217/A"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_b56471db5c",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "KT00220",
+        "supplier_ids": [
+          "sup_f094a08430"
+        ],
+        "supplier_skus": {
+          "sup_f094a08430": "KT00220"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_cbb372f7e2",
+        "tenant_id": "tenant_benchmark",
+        "name": "Proximity switch",
+        "sku": "KT00221",
+        "supplier_ids": [
+          "sup_f094a08430"
+        ],
+        "supplier_skus": {
+          "sup_f094a08430": "KT00221"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_15d5c547b4",
+        "tenant_id": "tenant_benchmark",
+        "name": "Deep groove ball bearing",
+        "sku": "KT00222",
+        "supplier_ids": [
+          "sup_f094a08430"
+        ],
+        "supplier_skus": {
+          "sup_f094a08430": "KT00222"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_27a3bc7296",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "KT00223",
+        "supplier_ids": [
+          "sup_f094a08430"
+        ],
+        "supplier_skus": {
+          "sup_f094a08430": "KT00223"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_a365966465",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "KT00224",
+        "supplier_ids": [
+          "sup_f094a08430"
+        ],
+        "supplier_skus": {
+          "sup_f094a08430": "KT00224"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_ae0f0ace18",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cutting disc 125mm",
+        "sku": "KT00225",
+        "supplier_ids": [
+          "sup_f094a08430"
+        ],
+        "supplier_skus": {
+          "sup_f094a08430": "KT00225"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_14a8aeb666",
+        "tenant_id": "tenant_benchmark",
+        "name": "Solenoid valve 24V",
+        "sku": "KT00226",
+        "supplier_ids": [
+          "sup_f094a08430"
+        ],
+        "supplier_skus": {
+          "sup_f094a08430": "KT00226"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_21272ed893",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "KT00227",
+        "supplier_ids": [
+          "sup_f094a08430"
+        ],
+        "supplier_skus": {
+          "sup_f094a08430": "KT00227"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_7cb088c035",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hex flange bolt M10",
+        "sku": "M-230-SS",
+        "supplier_ids": [
+          "sup_9730f6174b"
+        ],
+        "supplier_skus": {
+          "sup_9730f6174b": "M-230-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_d113235d3f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Braided hose assembly",
+        "sku": "M-231-SS",
+        "supplier_ids": [
+          "sup_9730f6174b"
+        ],
+        "supplier_skus": {
+          "sup_9730f6174b": "M-231-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_fa76c6e36d",
+        "tenant_id": "tenant_benchmark",
+        "name": "Nitrile O-ring kit",
+        "sku": "M-232-SS",
+        "supplier_ids": [
+          "sup_9730f6174b"
+        ],
+        "supplier_skus": {
+          "sup_9730f6174b": "M-232-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_83f41900b9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Gear pump seal set",
+        "sku": "M-233-SS",
+        "supplier_ids": [
+          "sup_9730f6174b"
+        ],
+        "supplier_skus": {
+          "sup_9730f6174b": "M-233-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_0c2b3e6172",
+        "tenant_id": "tenant_benchmark",
+        "name": "Pressure transmitter",
+        "sku": "M-234-SS",
+        "supplier_ids": [
+          "sup_9730f6174b"
+        ],
+        "supplier_skus": {
+          "sup_9730f6174b": "M-234-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_7f34b9e5a9",
+        "tenant_id": "tenant_benchmark",
+        "name": "Cable gland PG16",
+        "sku": "M-235-SS",
+        "supplier_ids": [
+          "sup_9730f6174b"
+        ],
+        "supplier_skus": {
+          "sup_9730f6174b": "M-235-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_6cf028fd92",
+        "tenant_id": "tenant_benchmark",
+        "name": "Hydraulic return filter",
+        "sku": "M-236-SS",
+        "supplier_ids": [
+          "sup_9730f6174b"
+        ],
+        "supplier_skus": {
+          "sup_9730f6174b": "M-236-SS"
+        },
+        "aliases": []
+      },
+      {
+        "id": "prd_c0a0591d0f",
+        "tenant_id": "tenant_benchmark",
+        "name": "Terminal block 4mm",
+        "sku": "M-237-SS",
+        "supplier_ids": [
+          "sup_9730f6174b"
+        ],
+        "supplier_skus": {
+          "sup_9730f6174b": "M-237-SS"
+        },
+        "aliases": []
+      }
+    ]
+  }
+}

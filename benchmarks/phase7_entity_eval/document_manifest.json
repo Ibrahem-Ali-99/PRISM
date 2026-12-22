@@ -1,0 +1,1379 @@
+{
+  "schema_version": 1,
+  "phase": "7_entity_eval",
+  "note": "Diagnostic-only: prior phase7_sealed without catalog; use this for automation coverage.",
+  "splits": {
+    "development": 72,
+    "calibration": 36,
+    "held_out": 12,
+    "sealed": 75
+  },
+  "total_documents": 195,
+  "documents": [
+    {
+      "id": "1d9d7a35ed7adf52",
+      "path": "../suite/development/family_00/invoice_00_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "080c2b25cdbcbb35",
+      "path": "../suite/development/family_00/invoice_00_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "fed0fd87dc590b51",
+      "path": "../suite/calibration/family_00/invoice_00_06.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "4d78f61b32c0db72",
+      "path": "../suite/held_out/family_00/invoice_00_09.png",
+      "format": "synthetic_scan_png",
+      "split": "held_out",
+      "source": "suite"
+    },
+    {
+      "id": "b77558b220fc78e0",
+      "path": "../suite/development/family_01/invoice_01_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "da3e480b1f6a1f71",
+      "path": "../suite/development/family_01/invoice_01_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "a205bc940595d35c",
+      "path": "../suite/calibration/family_01/invoice_01_06.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "a4b2de504277f768",
+      "path": "../suite/development/family_01/invoice_01_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "27f48266b82d2fbd",
+      "path": "../suite/development/family_02/invoice_02_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "053c8e02bd587037",
+      "path": "../suite/development/family_02/invoice_02_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "65f94cfcb11ba3a7",
+      "path": "../suite/calibration/family_02/invoice_02_06.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "923aed3463c054ba",
+      "path": "../suite/development/family_02/invoice_02_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "ee6a8aac5e9fd556",
+      "path": "../suite/development/family_03/invoice_03_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "c13019e5f27fce81",
+      "path": "../suite/calibration/family_03/invoice_03_03.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "64ac5820db934f40",
+      "path": "../suite/held_out/family_03/invoice_03_06.pdf",
+      "format": "digital_pdf",
+      "split": "held_out",
+      "source": "suite"
+    },
+    {
+      "id": "984e9ded46de5219",
+      "path": "../suite/development/family_03/invoice_03_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "792c88beba625730",
+      "path": "../suite/development/family_04/invoice_04_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "656ab0d7c338d608",
+      "path": "../suite/calibration/family_04/invoice_04_03.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "41cf2bd630590f52",
+      "path": "../suite/development/family_04/invoice_04_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "3fdb8096b9c45191",
+      "path": "../suite/development/family_04/invoice_04_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "1e251ad02ec1b2a9",
+      "path": "../suite/development/family_05/invoice_05_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "e7e984036dd7f6a0",
+      "path": "../suite/calibration/family_05/invoice_05_03.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "31804ddf7d675654",
+      "path": "../suite/development/family_05/invoice_05_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "7024d7a0ee6086de",
+      "path": "../suite/development/family_05/invoice_05_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "4a9c75ca26a835f2",
+      "path": "../suite/calibration/family_06/invoice_06_00.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "571fe414da69f4c3",
+      "path": "../suite/held_out/family_06/invoice_06_03.png",
+      "format": "synthetic_scan_png",
+      "split": "held_out",
+      "source": "suite"
+    },
+    {
+      "id": "578f580a9d74aee9",
+      "path": "../suite/development/family_06/invoice_06_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "69125c689ebf5776",
+      "path": "../suite/development/family_06/invoice_06_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "b70a47f3540510cc",
+      "path": "../suite/calibration/family_07/invoice_07_00.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "41a514ced9d72f34",
+      "path": "../suite/development/family_07/invoice_07_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "a8ccc8a1f4148662",
+      "path": "../suite/development/family_07/invoice_07_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "96298d0b3024b732",
+      "path": "../suite/calibration/family_07/invoice_07_09.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "a01238fec43dc7ea",
+      "path": "../suite/calibration/family_08/invoice_08_00.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "011cfa262e4797c5",
+      "path": "../suite/development/family_08/invoice_08_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "86ef26be87f11dcb",
+      "path": "../suite/development/family_08/invoice_08_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "e0e4beb337ece692",
+      "path": "../suite/calibration/family_08/invoice_08_09.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "30ea60964c31bc7d",
+      "path": "../suite/held_out/family_09/invoice_09_00.pdf",
+      "format": "digital_pdf",
+      "split": "held_out",
+      "source": "suite"
+    },
+    {
+      "id": "9fb5ceb11d95aac1",
+      "path": "../suite/development/family_09/invoice_09_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "2a34b9c707940368",
+      "path": "../suite/development/family_09/invoice_09_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "faee61d5a3ec5eb6",
+      "path": "../suite/calibration/family_09/invoice_09_09.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "a20ba58025f8a53d",
+      "path": "../suite/development/family_10/invoice_10_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "2c4697a35b2d6100",
+      "path": "../suite/development/family_10/invoice_10_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "2efb4e704a35f66f",
+      "path": "../suite/calibration/family_10/invoice_10_06.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "ba275b704af28ddb",
+      "path": "../suite/held_out/family_10/invoice_10_09.png",
+      "format": "synthetic_scan_png",
+      "split": "held_out",
+      "source": "suite"
+    },
+    {
+      "id": "08e1059c4bed664e",
+      "path": "../suite/development/family_11/invoice_11_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "181bdc36a11e0218",
+      "path": "../suite/development/family_11/invoice_11_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "6f7501725ee5ede9",
+      "path": "../suite/calibration/family_11/invoice_11_06.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "4c47427139a7069c",
+      "path": "../suite/development/family_11/invoice_11_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "0d76ae39d31ecac8",
+      "path": "../suite/development/family_12/invoice_12_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "ea33b21aa3c08262",
+      "path": "../suite/development/family_12/invoice_12_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "3c4312a27db810ae",
+      "path": "../suite/calibration/family_12/invoice_12_06.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "5f2808e8dafca4b4",
+      "path": "../suite/development/family_12/invoice_12_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "deb939186f889f07",
+      "path": "../suite/development/family_13/invoice_13_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "be896acb9b6d7a9a",
+      "path": "../suite/calibration/family_13/invoice_13_03.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "f26cee20c5e886bd",
+      "path": "../suite/held_out/family_13/invoice_13_06.pdf",
+      "format": "digital_pdf",
+      "split": "held_out",
+      "source": "suite"
+    },
+    {
+      "id": "82a0d8abdfc59f3b",
+      "path": "../suite/development/family_13/invoice_13_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "abe1dd83e127257f",
+      "path": "../suite/development/family_14/invoice_14_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "7dca061f924ec5d2",
+      "path": "../suite/calibration/family_14/invoice_14_03.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "45645c68d7497891",
+      "path": "../suite/development/family_14/invoice_14_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "9f0078c7ecba59bf",
+      "path": "../suite/development/family_14/invoice_14_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "f824d78fb4ba9bc7",
+      "path": "../suite/development/family_15/invoice_15_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "e3084063cf7f68e5",
+      "path": "../suite/calibration/family_15/invoice_15_03.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "e133eec521b8979c",
+      "path": "../suite/development/family_15/invoice_15_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "9c3381e55ab70cd8",
+      "path": "../suite/development/family_15/invoice_15_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "f5d9ce8c4308f523",
+      "path": "../suite/calibration/family_16/invoice_16_00.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "9dee8611f9115f69",
+      "path": "../suite/held_out/family_16/invoice_16_03.png",
+      "format": "synthetic_scan_png",
+      "split": "held_out",
+      "source": "suite"
+    },
+    {
+      "id": "889a0274d51a4461",
+      "path": "../suite/development/family_16/invoice_16_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "70f40eddf7d65bf3",
+      "path": "../suite/development/family_16/invoice_16_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "d9f009f1ad15f305",
+      "path": "../suite/calibration/family_17/invoice_17_00.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "87f0110fd83566dc",
+      "path": "../suite/development/family_17/invoice_17_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "52691c70f73cf6c2",
+      "path": "../suite/development/family_17/invoice_17_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "b99138ff493fd97b",
+      "path": "../suite/calibration/family_17/invoice_17_09.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "f77a5c612bd441c6",
+      "path": "../suite/calibration/family_18/invoice_18_00.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "31be97246d2cc6e5",
+      "path": "../suite/development/family_18/invoice_18_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "dfeba85012b16df0",
+      "path": "../suite/development/family_18/invoice_18_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "9bef472d3301aac9",
+      "path": "../suite/calibration/family_18/invoice_18_09.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "aa4a81a4ad5bd661",
+      "path": "../suite/held_out/family_19/invoice_19_00.pdf",
+      "format": "digital_pdf",
+      "split": "held_out",
+      "source": "suite"
+    },
+    {
+      "id": "7d14fb9afdec68bb",
+      "path": "../suite/development/family_19/invoice_19_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "a266338b522165f1",
+      "path": "../suite/development/family_19/invoice_19_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "218f4f2e1f9daadd",
+      "path": "../suite/calibration/family_19/invoice_19_09.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "0ad0a4e37664e4fe",
+      "path": "../suite/development/family_20/invoice_20_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "a4b72f3da1604e7f",
+      "path": "../suite/development/family_20/invoice_20_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "769616a9716e5d21",
+      "path": "../suite/calibration/family_20/invoice_20_06.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "88dad520f15afd1f",
+      "path": "../suite/held_out/family_20/invoice_20_09.png",
+      "format": "synthetic_scan_png",
+      "split": "held_out",
+      "source": "suite"
+    },
+    {
+      "id": "2676b721e197d5e8",
+      "path": "../suite/development/family_21/invoice_21_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "f6b792d33b900bab",
+      "path": "../suite/development/family_21/invoice_21_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "8bff89787ccc454f",
+      "path": "../suite/calibration/family_21/invoice_21_06.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "e161d60955a6cc8c",
+      "path": "../suite/development/family_21/invoice_21_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "3e4ed818bd59a46f",
+      "path": "../suite/development/family_22/invoice_22_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "dcd6ba57c4a4a126",
+      "path": "../suite/development/family_22/invoice_22_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "787112eb3fbf813a",
+      "path": "../suite/calibration/family_22/invoice_22_06.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "ed8d5cc64d08c93c",
+      "path": "../suite/development/family_22/invoice_22_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "bdf1409d0ff8f582",
+      "path": "../suite/development/family_23/invoice_23_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "3e0fc4cbb3f91f25",
+      "path": "../suite/calibration/family_23/invoice_23_03.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "b9ef98b818b51161",
+      "path": "../suite/held_out/family_23/invoice_23_06.pdf",
+      "format": "digital_pdf",
+      "split": "held_out",
+      "source": "suite"
+    },
+    {
+      "id": "5b5feab2d562c111",
+      "path": "../suite/development/family_23/invoice_23_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "8ecd92d884285d89",
+      "path": "../suite/development/family_24/invoice_24_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "233c5da16216cb62",
+      "path": "../suite/calibration/family_24/invoice_24_03.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "e62f27580506a40a",
+      "path": "../suite/development/family_24/invoice_24_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "d1473de1bc71075d",
+      "path": "../suite/development/family_24/invoice_24_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "18c41a64c8d33c3a",
+      "path": "../suite/development/family_25/invoice_25_00.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "9afb2b3be568514e",
+      "path": "../suite/calibration/family_25/invoice_25_03.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "aa40b754667e9029",
+      "path": "../suite/development/family_25/invoice_25_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "6feb254c86a15d35",
+      "path": "../suite/development/family_25/invoice_25_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "bb3fbe560478386f",
+      "path": "../suite/calibration/family_26/invoice_26_00.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "5fcbb01842e5fb78",
+      "path": "../suite/held_out/family_26/invoice_26_03.png",
+      "format": "synthetic_scan_png",
+      "split": "held_out",
+      "source": "suite"
+    },
+    {
+      "id": "3fcec97ed281061f",
+      "path": "../suite/development/family_26/invoice_26_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "9036a5e5584af5b1",
+      "path": "../suite/development/family_26/invoice_26_09.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "1ef64efd06b3c82d",
+      "path": "../suite/calibration/family_27/invoice_27_00.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "b7c199ff0395b406",
+      "path": "../suite/development/family_27/invoice_27_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "18d7d016c0a7e5e2",
+      "path": "../suite/development/family_27/invoice_27_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "cf1217d1a49c910d",
+      "path": "../suite/calibration/family_27/invoice_27_09.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "bd1b4ac37c997955",
+      "path": "../suite/calibration/family_28/invoice_28_00.pdf",
+      "format": "digital_pdf",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "ee5477df6c68bbb4",
+      "path": "../suite/development/family_28/invoice_28_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "8160fed832912d06",
+      "path": "../suite/development/family_28/invoice_28_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "88767901fcec02e6",
+      "path": "../suite/calibration/family_28/invoice_28_09.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "4f25f594cb56f8cd",
+      "path": "../suite/held_out/family_29/invoice_29_00.pdf",
+      "format": "digital_pdf",
+      "split": "held_out",
+      "source": "suite"
+    },
+    {
+      "id": "79c9ba5af0884ae8",
+      "path": "../suite/development/family_29/invoice_29_03.png",
+      "format": "synthetic_scan_png",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "fc40234f627c3fb5",
+      "path": "../suite/development/family_29/invoice_29_06.pdf",
+      "format": "digital_pdf",
+      "split": "development",
+      "source": "suite"
+    },
+    {
+      "id": "c2d937e809c9d5d1",
+      "path": "../suite/calibration/family_29/invoice_29_09.png",
+      "format": "synthetic_scan_png",
+      "split": "calibration",
+      "source": "suite"
+    },
+    {
+      "id": "155fc9a2ecd17589",
+      "path": "../phase7_sealed/d7_family_00/invoice_00_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "6daec863b600e15a",
+      "path": "../phase7_sealed/d7_family_00/invoice_00_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "5d0f7f46988f64f8",
+      "path": "../phase7_sealed/d7_family_00/invoice_00_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "2ebb6a16b8e8f31a",
+      "path": "../phase7_sealed/d7_family_01/invoice_01_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "d60639dc008f5700",
+      "path": "../phase7_sealed/d7_family_01/invoice_01_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "bad9006d8dfad7b4",
+      "path": "../phase7_sealed/d7_family_01/invoice_01_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "dbc06b6f3996aee4",
+      "path": "../phase7_sealed/d7_family_02/invoice_02_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "968b7770f968a799",
+      "path": "../phase7_sealed/d7_family_02/invoice_02_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "fbb9f2379fe6c37f",
+      "path": "../phase7_sealed/d7_family_02/invoice_02_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "ec2f780adf9d7738",
+      "path": "../phase7_sealed/d7_family_03/invoice_03_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "f39815e321577779",
+      "path": "../phase7_sealed/d7_family_03/invoice_03_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "cc9bd75c1a360fb9",
+      "path": "../phase7_sealed/d7_family_03/invoice_03_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "6bc1840181ba46f5",
+      "path": "../phase7_sealed/d7_family_04/invoice_04_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "6490c36cb7af1895",
+      "path": "../phase7_sealed/d7_family_04/invoice_04_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "4ea285f5408354ea",
+      "path": "../phase7_sealed/d7_family_04/invoice_04_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "0d328ffb16e4fa1b",
+      "path": "../phase7_sealed/d7_family_05/invoice_05_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "5683e30b22e82469",
+      "path": "../phase7_sealed/d7_family_05/invoice_05_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "082eeff950aa4ac0",
+      "path": "../phase7_sealed/d7_family_05/invoice_05_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "b24ba36578c9535e",
+      "path": "../phase7_sealed/d7_family_06/invoice_06_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "cde28f2c448e45db",
+      "path": "../phase7_sealed/d7_family_06/invoice_06_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "a82e7744d2bb08c6",
+      "path": "../phase7_sealed/d7_family_06/invoice_06_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "1902a2edfca0aff6",
+      "path": "../phase7_sealed/d7_family_07/invoice_07_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "b68674a6e5239b11",
+      "path": "../phase7_sealed/d7_family_07/invoice_07_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "a56484e1b664739f",
+      "path": "../phase7_sealed/d7_family_07/invoice_07_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "e0c818f6529769d7",
+      "path": "../phase7_sealed/d7_family_08/invoice_08_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "a3b0e1e5acb4cf7f",
+      "path": "../phase7_sealed/d7_family_08/invoice_08_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "88fc2731b7b996c4",
+      "path": "../phase7_sealed/d7_family_08/invoice_08_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "4323c895093ea72b",
+      "path": "../phase7_sealed/d7_family_09/invoice_09_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "4e9eefd59672aba3",
+      "path": "../phase7_sealed/d7_family_09/invoice_09_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "92f5d5ee4be6bab6",
+      "path": "../phase7_sealed/d7_family_09/invoice_09_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "13dcc231a0383670",
+      "path": "../phase7_sealed/d7_family_10/invoice_10_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "6acb9bfc62d3ef78",
+      "path": "../phase7_sealed/d7_family_10/invoice_10_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "c56a7ef207d03a0f",
+      "path": "../phase7_sealed/d7_family_10/invoice_10_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "8bfe36dca48ed939",
+      "path": "../phase7_sealed/d7_family_11/invoice_11_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "00e4772b7e54073b",
+      "path": "../phase7_sealed/d7_family_11/invoice_11_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "02c3a01b1ea8bbda",
+      "path": "../phase7_sealed/d7_family_11/invoice_11_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "1ecefaea83cf8559",
+      "path": "../phase7_sealed/d7_family_12/invoice_12_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "ad01824625182a28",
+      "path": "../phase7_sealed/d7_family_12/invoice_12_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "e68e094c21159ea0",
+      "path": "../phase7_sealed/d7_family_12/invoice_12_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "e4ad2291b30b01cc",
+      "path": "../phase7_sealed/d7_family_13/invoice_13_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "3ec2ef080d146f1f",
+      "path": "../phase7_sealed/d7_family_13/invoice_13_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "ab624d26f00eb069",
+      "path": "../phase7_sealed/d7_family_13/invoice_13_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "4c2557753f3f0e85",
+      "path": "../phase7_sealed/d7_family_14/invoice_14_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "e6dee98909a826c3",
+      "path": "../phase7_sealed/d7_family_14/invoice_14_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "9e78cc25f45ce672",
+      "path": "../phase7_sealed/d7_family_14/invoice_14_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "a4424e0ad34711a1",
+      "path": "../phase7_sealed/d7_family_15/invoice_15_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "d949363d733fb603",
+      "path": "../phase7_sealed/d7_family_15/invoice_15_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "f1f1a4178ffb5002",
+      "path": "../phase7_sealed/d7_family_15/invoice_15_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "51966bec3438d777",
+      "path": "../phase7_sealed/d7_family_16/invoice_16_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "b72e16d8bb7a424b",
+      "path": "../phase7_sealed/d7_family_16/invoice_16_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "7e7b2ee13909fc2b",
+      "path": "../phase7_sealed/d7_family_16/invoice_16_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "ce2b142d8553e559",
+      "path": "../phase7_sealed/d7_family_17/invoice_17_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "d504e28401e4552e",
+      "path": "../phase7_sealed/d7_family_17/invoice_17_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "36c261f7920189bc",
+      "path": "../phase7_sealed/d7_family_17/invoice_17_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "12850b7f759d67cf",
+      "path": "../phase7_sealed/d7_family_18/invoice_18_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "4c2150b3a6d0191e",
+      "path": "../phase7_sealed/d7_family_18/invoice_18_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "494e901a9bb15bea",
+      "path": "../phase7_sealed/d7_family_18/invoice_18_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "9d7cc97f8b63942c",
+      "path": "../phase7_sealed/d7_family_19/invoice_19_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "e13e78e1bab931c9",
+      "path": "../phase7_sealed/d7_family_19/invoice_19_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "ab14c5f7a653723c",
+      "path": "../phase7_sealed/d7_family_19/invoice_19_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "88fff73e697e1bc9",
+      "path": "../phase7_sealed/d7_family_20/invoice_20_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "035739d1ec796fee",
+      "path": "../phase7_sealed/d7_family_20/invoice_20_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "30c11db7ec8d2574",
+      "path": "../phase7_sealed/d7_family_20/invoice_20_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "ef8868c4b7fe34fe",
+      "path": "../phase7_sealed/d7_family_21/invoice_21_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "8e63f11539bd9b52",
+      "path": "../phase7_sealed/d7_family_21/invoice_21_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "ff0103980ba064d9",
+      "path": "../phase7_sealed/d7_family_21/invoice_21_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "2dd127a1e5724fb8",
+      "path": "../phase7_sealed/d7_family_22/invoice_22_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "c614001281d09b0b",
+      "path": "../phase7_sealed/d7_family_22/invoice_22_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "ee1180ea5d0c3493",
+      "path": "../phase7_sealed/d7_family_22/invoice_22_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "ce9c937dbcff8faf",
+      "path": "../phase7_sealed/d7_family_23/invoice_23_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "d64d99c8b7bdc095",
+      "path": "../phase7_sealed/d7_family_23/invoice_23_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "8ec1bfdbd20b0ba8",
+      "path": "../phase7_sealed/d7_family_23/invoice_23_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "42f81b2f2059b319",
+      "path": "../phase7_sealed/d7_family_24/invoice_24_00.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "72b8dd34bbfe63ee",
+      "path": "../phase7_sealed/d7_family_24/invoice_24_03.png",
+      "format": "synthetic_scan_png",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    },
+    {
+      "id": "a1eba131ff3eef58",
+      "path": "../phase7_sealed/d7_family_24/invoice_24_06.pdf",
+      "format": "digital_pdf",
+      "split": "sealed",
+      "source": "phase7_sealed"
+    }
+  ]
+}
