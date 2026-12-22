@@ -11,7 +11,9 @@ from sqlalchemy import func, select, update
 from sqlalchemy.orm import Session
 
 from prism_intelligence.reconciliation import ThreeWayReconciliationEngine
+from prism_intelligence.calibration import PRICE_DISCREPANCY_BLOCKER
 from prism_intelligence.reconciliation.types import (
+    ExceptionReason,
     GoodsReceiptLineSnapshot,
     GoodsReceiptSnapshot,
     InvoiceLineSnapshot,
@@ -444,9 +446,26 @@ def run_reconciliation(db: Session, tenant_id: UUID, supplier_invoice_id: UUID) 
                 evidence=exc.evidence,
             )
         )
+    _record_price_readiness(db, inv, any(e.reason == ExceptionReason.PRICE_DISCREPANCY for e in result.exceptions))
     db.commit()
     db.refresh(run)
     return run
+
+
+def _record_price_readiness(db: Session, inv: SupplierInvoice, has_price_gap: bool) -> None:
+    """A price gap withdraws "ready without correction". It does not stop a person approving the variance."""
+    document = db.get(Document, inv.document_id) if inv.document_id else None
+    if not document or not isinstance(document.review_payload, dict):
+        return
+    readiness = dict(document.review_payload.get("approval_readiness") or {})
+    reasons = [r for r in readiness.get("reasons") or [] if r != PRICE_DISCREPANCY_BLOCKER]
+    if not has_price_gap and len(reasons) == len(readiness.get("reasons") or []):
+        return
+    readiness["reasons"] = reasons + ([PRICE_DISCREPANCY_BLOCKER] if has_price_gap else [])
+    readiness["ready_for_approval_without_correction"] = not (
+        has_price_gap or readiness.get("requires_human_intervention")
+    )
+    document.review_payload = {**document.review_payload, "approval_readiness": readiness}
 
 
 def reconcile_document(db: Session, document_id: UUID, tenant_id: UUID) -> ReconciliationRun | None:

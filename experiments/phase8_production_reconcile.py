@@ -198,6 +198,7 @@ def run_production_reconciliation(
         "outcome": result.outcome.value,
         "critical_exception_count": critical,
         "exception_count": len(result.exceptions),
+        "exception_reasons": sorted({e.reason.value for e in result.exceptions}),
         "line_results": [
             lr.model_dump() if hasattr(lr, "model_dump") else getattr(lr, "__dict__", {})
             for lr in result.line_results

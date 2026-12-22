@@ -27,6 +27,8 @@ _BLOCKING_VALIDATION_PREFIXES = (
     "processing_error",
 )
 
+PRICE_DISCREPANCY_BLOCKER = "reconciliation_price_discrepancy"
+
 _ROLLUP_MISMATCH_PREFIXES = (
     "line_items_vs_subtotal_mismatch",
     "line_items_vs_total_mismatch",
@@ -238,6 +240,9 @@ def assess_reconciliation_readiness(reconciliation_block: dict[str, Any] | None)
         blockers.append(f"reconciliation_outcome:{outcome or 'none'}")
     if reconciliation_block.get("critical_exception_count", 0) > 0:
         blockers.append("reconciliation_critical_exceptions")
+    # A price that differs from the purchase order has no recorded explanation: a person decides.
+    if "price_discrepancy" in (reconciliation_block.get("exception_reasons") or []):
+        blockers.append(PRICE_DISCREPANCY_BLOCKER)
     return blockers
 
 

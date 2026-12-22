@@ -32,7 +32,7 @@ def _line(qty: object = 10, unit_price: object = 12.5, **extra: object) -> dict:
     return {"sku": "A", "qty": qty, "unit_price": unit_price, **extra}
 
 
-def _outcome(lines: list[dict], **fields: str) -> ReconciliationOutcome:
+def _reconcile(lines: list[dict], **fields: str) -> tuple[ReconciliationOutcome, dict]:
     """Reconcile against a fully received PO for 10 units at 12.50 (125.00, no tax)."""
     header = {"vendor": "Sup", "subtotal": "125.00", "tax": "0.00", "total": "125.00", **fields}
     token = uuid.uuid4().hex
@@ -94,10 +94,17 @@ def _outcome(lines: list[dict], **fields: str) -> ReconciliationOutcome:
                 status=MatchResolutionStatus.CONFIDENT, selected_product_id=product.id, payload={},
             ))
         db.commit()
-        return reconcile_document(db, document.id, tenant.id).outcome
+        run = reconcile_document(db, document.id, tenant.id)
+        db.commit()
+        db.refresh(document)
+        return run.outcome, document.review_payload
     finally:
         db.close()
 
+
+
+def _outcome(lines: list[dict], **fields: str) -> ReconciliationOutcome:
+    return _reconcile(lines, **fields)[0]
 
 def test_correct_invoice_passes():
     assert _outcome([_line(line_total=125.0)]) == ReconciliationOutcome.PASSED
@@ -126,3 +133,21 @@ def test_bad_extraction_is_blocked(lines: list[dict], fields: dict):
 
 def test_freight_explains_the_grand_total():
     assert _outcome([_line()], freight="10.00", total="135.00") == ReconciliationOutcome.PASSED
+
+
+@pytest.mark.parametrize("price", [13.5, 11.5], ids=["above-po", "below-po"])
+def test_unexplained_price_gap_is_not_automatically_ready(price: float):
+    """A person may still approve the variance, but it never counts as ready without review."""
+    total = f"{price * 10:.2f}"
+    outcome, payload = _reconcile([_line(10, price)], subtotal=total, total=total)
+
+    assert outcome == ReconciliationOutcome.WARNING
+    readiness = payload["approval_readiness"]
+    assert readiness["ready_for_approval_without_correction"] is False
+    assert "reconciliation_price_discrepancy" in readiness["reasons"]
+    assert not readiness.get("requires_human_intervention")
+
+
+def test_matching_price_adds_no_price_blocker():
+    _, payload = _reconcile([_line()])
+    assert "reconciliation_price_discrepancy" not in (payload.get("approval_readiness") or {}).get("reasons", [])
