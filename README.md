@@ -153,7 +153,7 @@ $env:PRISM_EVAL_PHASE5D="1"
 
 ## Project status
 
-[PRISM_STATUS.md](PRISM_STATUS.md) — phase history and release readiness.
+[PRISM_STATUS.md](PRISM_STATUS.md) — release readiness and limitations.
 
 ---
 
@@ -170,7 +170,7 @@ $env:PRISM_EVAL_PHASE5D="1"
 ### Remaining limitations
 
 - Extraction is template-specific and does not generalize to unseen layouts.
-- The published build passes invoices with missing or misread lines; use the corrective release.
+- Releases before the corrective release passed invoices with missing or misread lines; do not use them.
 - Scanned documents require review; the worker image has no Tesseract.
 - Showcase mode is read-only; live demo requires local stack.
 

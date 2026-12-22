@@ -1,0 +1,144 @@
+{
+  "cohort": "phase9_fresh",
+  "independent": false,
+  "evaluated_at": "2026-12-22T18:57:49+00:00",
+  "hashes": {
+    "freeze_record": "8c109e3be7330745c5a10c553445f64896d4d14a5ceeaf6849b8a967aaa32913",
+    "config": "95830955c2c1b2251398954418e3215b7eeeced2f93160344f2ae55ba69d50c1",
+    "manifest": "a168023407700c719881909dbd578dfdfe2c035f9f1f4c57fbaf5f833d8bf3dd",
+    "catalog": "be9fb053203d61ce42b62a6f1622479398be5c50af056d4c09511151411dab13",
+    "procurement": "d1136ddf47bca4dca8e25d8907a2b7249d134eb831d43ed109f0e76acf432b2b",
+    "ledger": "9a451727aba3f08dd0eb9b4fbb75bc4e48fac85069c99f975af6b3d3739f2f8d"
+  },
+  "policy": {
+    "requires_reconciliation_for_auto_ready": true,
+    "scan_default_review_required": true
+  },
+  "errors": 0,
+  "documents": 210,
+  "digital_pdf": {
+    "documents": 105,
+    "critical_fields": {
+      "tp": 630,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "line_cells": {
+      "tp": 280,
+      "fp": 0,
+      "fn": 980,
+      "precision": 1.0,
+      "recall": 0.2222,
+      "f1": 0.3636
+    }
+  },
+  "scan_png": {
+    "documents": 105,
+    "critical_fields": {
+      "tp": 371,
+      "fp": 252,
+      "fn": 259,
+      "precision": 0.5955,
+      "recall": 0.5889,
+      "f1": 0.5922
+    },
+    "line_cells": {
+      "tp": 273,
+      "fp": 7,
+      "fn": 987,
+      "precision": 0.975,
+      "recall": 0.2167,
+      "f1": 0.3545
+    }
+  },
+  "automation_valid_digital": {
+    "numerator": 35,
+    "denominator": 70,
+    "rate": 0.5,
+    "wilson_95ci": [
+      0.386,
+      0.614
+    ]
+  },
+  "automation_valid_all_formats": {
+    "numerator": 35,
+    "denominator": 140,
+    "rate": 0.25,
+    "wilson_95ci": [
+      0.1856,
+      0.3278
+    ]
+  },
+  "automation_overall": {
+    "numerator": 35,
+    "denominator": 210,
+    "rate": 0.1667,
+    "wilson_95ci": [
+      0.1223,
+      0.223
+    ]
+  },
+  "manual_review_overall": {
+    "numerator": 175,
+    "denominator": 210,
+    "rate": 0.8333,
+    "wilson_95ci": [
+      0.777,
+      0.8777
+    ]
+  },
+  "manual_review_digital": {
+    "numerator": 70,
+    "denominator": 105,
+    "rate": 0.6667,
+    "wilson_95ci": [
+      0.572,
+      0.7495
+    ]
+  },
+  "manual_review_scan": {
+    "numerator": 105,
+    "denominator": 105,
+    "rate": 1.0,
+    "wilson_95ci": [
+      0.9647,
+      1.0
+    ]
+  },
+  "incorrect_automatic_readiness": {
+    "numerator": 0,
+    "denominator": 35,
+    "rate": 0.0,
+    "wilson_95ci": [
+      0.0,
+      0.0989
+    ]
+  },
+  "invalid_invoices_held_for_review": {
+    "numerator": 35,
+    "denominator": 35,
+    "rate": 1.0,
+    "wilson_95ci": [
+      0.9011,
+      1.0
+    ]
+  },
+  "reconciliation_critical_false_pass": {
+    "numerator": 0,
+    "denominator": 35,
+    "rate": 0.0,
+    "wilson_95ci": [
+      0.0,
+      0.0989
+    ]
+  },
+  "latency_ms": {
+    "mean": 1233.9,
+    "p50": 2004.2,
+    "p95": 2705.4,
+    "scope": "in-process extraction, matching and reconciliation; excludes queue, database and ERP"
+  }
+}

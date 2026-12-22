@@ -3,7 +3,7 @@
 All data is **synthetic**. None of these figures describes customer production performance.
 
 **Release status: not ready as general invoice automation.** Extraction does not generalize to unseen layouts.
-The corrective release fixes reconciliation defects that the published build still has.
+The corrective release fixes reconciliation defects present in the previous release (`bf87c01`).
 
 Two kinds of result are reported and must not be mixed:
 
@@ -36,20 +36,22 @@ Same harness and cohorts, run on the published code (`bf87c01`) and on the corre
 
 ## 2. Defects fixed by the corrective release
 
-All are present in the published build.
+All were present in the previous release.
 
 1. An invoice with no extracted lines returned `passed` if its header added up (99,999.00 against a 125.00 order).
 2. The extractor and review editor write `qty`; the API read `quantity`, so lines reconciled with quantity 0.
 3. A missing subtotal was derived from the extracted lines, so partial lines were checked against themselves.
 4. A printed unit price was rewritten to fit the line total, hiding a misread quantity.
 5. A grand total that did not equal subtotal + tax + freight was only an approvable warning.
+6. A unit price that differed from the purchase order still counted as ready without correction.
 
 Reconciliation now blocks each of these, and ERP sync re-checks the stored invoice so earlier approvals cannot
 write a bill. Tests: `test_reconciliation_missing_lines.py`, `test_reconciliation_fail_closed.py`,
-`test_erp_sync_line_integrity.py`.
+`test_erp_sync_line_integrity.py`, `test_price_gap_readiness.py`.
 
 What these checks cannot catch: misreadings that stay arithmetically consistent, or an error smaller than the
-rounding tolerance. A unit price that differs from the purchase order is still a warning that a person may approve.
+rounding tolerance. A unit price that differs from the purchase order stays a warning that a person may approve; it is never
+"ready without correction".
 There is no control to add a line in the review screen, so an invoice with no lines stays blocked there.
 
 ## 3. Unseen data (2026-12-22, frozen code, one pass each, before the fix)
@@ -115,7 +117,7 @@ extraction on real documents.
 
 | Check | Result |
 |-------|--------|
-| API, worker and intelligence pytest | 71 passed |
+| API, worker and intelligence pytest | 77 passed |
 | ESLint, TypeScript, showcase build | passed |
 | Live Odoo run, corrective release (`e2e_release.json`) | no lines extracted: blocked; partial lines: blocked; quantity above receipt: blocked; correct lines: passed, 1 draft bill |
 | ERP write before authorization | blocked |

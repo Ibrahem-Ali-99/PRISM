@@ -9,9 +9,9 @@ export function ShowcaseBanner() {
       <strong>Recorded demonstration</strong> — metrics and documents are frozen fixtures. No live ERP writes or
       uploads; mutations are disabled in this mode.
       <span className="block">
-        Reconciliation records and benchmark panels were captured before the line-item fixes; a recorded &ldquo;passed&rdquo;
-        or an invoiced quantity of 0 may be a result of those defects. Benchmark tables headed &ldquo;Superseded&rdquo;
-        are superseded.
+        Document and reconciliation records were captured before the reconciliation fixes; a recorded &ldquo;passed&rdquo;
+        or &ldquo;ready&rdquo; status, or an invoiced quantity of 0, may be a result of those defects. Do not read them as current
+        behaviour.
       </span>
     </div>
   );

@@ -1,5 +1,5 @@
 {
-  "po_name": "P00017",
+  "po_name": "P00018",
   "field_overrides": false,
   "steps_completed": [
     "async_extraction",
@@ -7,7 +7,7 @@
     "authorized_draft_bill"
   ],
   "celery_job_status": "succeeded",
-  "upload_to_job_complete_seconds": 1.72,
+  "upload_to_job_complete_seconds": 1.55,
   "reupload": {
     "status_code": 200,
     "duplicate_ingestion": true,
@@ -21,10 +21,10 @@
     "subtotal": "175.00",
     "po_number": "",
     "grn_number": "",
-    "po_reference": "P00017",
+    "po_reference": "P00018",
     "document_date": "2026-12-22",
-    "invoice_number": "INV-E2E-a5f5cbb6",
-    "document_number": "INV-E2E-a5f5cbb6"
+    "invoice_number": "INV-E2E-b8c51a68",
+    "document_number": "INV-E2E-b8c51a68"
   },
   "extracted_line_items": [],
   "reconciliation_outcome": "blocked",
@@ -41,7 +41,7 @@
   "readiness_reasons": [],
   "erp_write_blocked_before_authorization": true,
   "operation_status": "succeeded",
-  "erp_external_id": "odoo:account.move:22",
+  "erp_external_id": "odoo:account.move:23",
   "draft_bills_created": 1,
   "additional_bills_after_replay": 0,
   "bill_state": "draft",

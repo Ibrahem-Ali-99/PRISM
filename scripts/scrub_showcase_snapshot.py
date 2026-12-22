@@ -34,6 +34,15 @@ def _walk(obj: object) -> object:
     return obj
 
 
+def _drop_superseded_benchmarks(responses: dict) -> None:
+    """Phase 1-5 result panels are superseded; current results ship as benchmarks/phase9_validation.json."""
+    for key in [k for k in responses if "/benchmarks/artifact/" in k]:
+        del responses[key]
+    lab = responses.get("GET /api/v1/benchmarks/lab")
+    if lab:
+        lab["body"] = {"artifacts_available": {}, "summaries": {}}
+
+
 def main() -> None:
     if not SNAPSHOT.is_file():
         print("missing_snapshot", file=sys.stderr)
@@ -53,6 +62,7 @@ def main() -> None:
         st["odoo"]["integration_user"] = False
         st["odoo"]["error"] = None
     raw = _walk(raw)
+    _drop_superseded_benchmarks(raw.get("responses", {}))
     if "responses" in raw:
         login = raw["responses"].get("POST /api/v1/auth/login")
         if login and isinstance(login.get("body"), dict):

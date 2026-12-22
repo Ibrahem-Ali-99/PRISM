@@ -104,7 +104,7 @@ export function ValidationSummary() {
               <tr>
                 <th className="py-1 pr-4 font-medium">Claim</th>
                 <th className="py-1 pr-4 font-medium">Published (superseded)</th>
-                <th className="py-1 pr-4 font-medium">Published code, re-measured</th>
+                <th className="py-1 pr-4 font-medium">Previous release, re-measured</th>
                 <th className="py-1 font-medium">Corrective release</th>
               </tr>
             </thead>

@@ -62,18 +62,18 @@ def main() -> None:
         "data": "Synthetic documents only. No customer production data.",
         "release_status": "Not ready as general invoice automation: extraction does not generalize to unseen layouts.",
         "known_defect": {
-            "summary": "Present in the published release, fixed in the corrective release: reconciliation passed "
-            "invoices with no, partial or misread lines, and the API dropped extracted line quantities. The table "
-            "shows the code before the fix.",
-            "present_in_published_release": True,
+            "summary": "Present in the previous release, fixed in this one: reconciliation passed invoices with no, "
+            "partial or misread lines, the API dropped extracted line quantities, and a price differing from the "
+            "purchase order still counted as ready. The table shows the code before the fixes.",
+            "present_in_published_release": False,
         },
         "corrected_claims": _corrected_claims(),
         "post_fix_regression": {
             "note": "Corrective-release code re-scored on already seen cohorts. Not independent evidence.",
             "cohorts": [
-                _cohort("phase9_fresh_post_fix_final", "A: new suppliers, familiar templates"),
-                _cohort("phase9_diverse_post_fix_final", "B: unseen layouts, identifiers and tables"),
-                _cohort("phase8_independent_post_fix_final", "Optimization cohort"),
+                _cohort("phase9_fresh_post_fix_price", "A: new suppliers, familiar templates"),
+                _cohort("phase9_diverse_post_fix_price", "B: unseen layouts, identifiers and tables"),
+                _cohort("phase8_independent_post_fix_price", "Optimization cohort"),
             ],
         },
         "independent_frozen": [
@@ -84,10 +84,6 @@ def main() -> None:
             "note": "Used to develop the fix it measures; not independent. The fix repairs how the synthetic "
             "generator rendered tab characters.",
             "results": sprint,
-        },
-        "historical_published": {
-            "note": "Phase 5D panels are superseded by corrected_claims.",
-            "source_files": ["phase5d_readiness.json", "phase5d_sealed.json"],
         },
     }
     TARGET.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
