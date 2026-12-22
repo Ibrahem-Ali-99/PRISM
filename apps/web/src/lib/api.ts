@@ -57,6 +57,8 @@ export const api = {
     return request<{ items: DocumentRow[]; total: number }>(`/api/v1/documents${suffix}`);
   },
   document: (id: string) => request<DocumentRow>(`/api/v1/documents/${id}`),
+  documentExtractions: (id: string) =>
+    request<{ version: number; extraction_method: string }[]>(`/api/v1/documents/${id}/extractions`),
   upload: (file: File) => {
     const form = new FormData();
     form.append("file", file);

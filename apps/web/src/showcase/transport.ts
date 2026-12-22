@@ -19,6 +19,15 @@ export async function showcaseRequest<T>(path: string, init?: RequestInit): Prom
       403,
     );
   }
+  // Only some documents had a detail response recorded; the list holds the same record for the rest.
+  const documentId = method === "GET" ? /^\/api\/v1\/documents\/([^/?]+)$/.exec(path)?.[1] : undefined;
+  if (!entry && documentId) {
+    const list = snapshot.responses[showcaseKey("GET", "/api/v1/documents")]?.body as
+      | { items?: { id: string }[] }
+      | undefined;
+    const item = list?.items?.find((row) => row.id === documentId);
+    if (item) entry = { status: 200, body: item };
+  }
   if (!entry && method === "GET" && path.endsWith("/extractions")) {
     entry = { status: 200, body: [{ version: 1, extraction_method: "hybrid" }] };
   }

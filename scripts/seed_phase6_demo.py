@@ -32,9 +32,9 @@ SCENARIOS = [
             "vendor": {"value": "Northwind Bearings GmbH", "confidence": 0.94, "confidence_basis": "deterministic_text_match"},
             "invoice_number": {"value": "NW-INV-88421", "confidence": 0.96, "confidence_basis": "deterministic_text_match"},
             "document_date": {"value": "2026-01-10", "confidence": 0.9, "confidence_basis": "deterministic_text_match"},
-            "subtotal": {"value": "4200.00", "confidence": 0.93, "confidence_basis": "deterministic_text_match"},
-            "tax": {"value": "336.00", "confidence": 0.91, "confidence_basis": "deterministic_text_match"},
-            "total_due": {"value": "4536.00", "confidence": 0.95, "confidence_basis": "deterministic_text_match"},
+            "subtotal": {"value": "4556.00", "confidence": 0.93, "confidence_basis": "deterministic_text_match"},
+            "tax": {"value": "364.48", "confidence": 0.91, "confidence_basis": "deterministic_text_match"},
+            "total_due": {"value": "4920.48", "confidence": 0.95, "confidence_basis": "deterministic_text_match"},
         },
         "needs_review": False,
         "line_items": [
@@ -62,10 +62,15 @@ SCENARIOS = [
         "fields": {
             "vendor": {"value": "Acme Supplies LLC", "confidence": 0.88, "confidence_basis": "deterministic_text_match"},
             "invoice_number": {"value": "INV-VAR-102", "confidence": 0.9, "confidence_basis": "deterministic_text_match"},
+            "subtotal": {"value": "165.00", "confidence": 0.85, "confidence_basis": "deterministic_text_match"},
+            "tax": {"value": "13.20", "confidence": 0.85, "confidence_basis": "deterministic_text_match"},
             "total_due": {"value": "178.20", "confidence": 0.85, "confidence_basis": "deterministic_text_match"},
         },
         "needs_review": True,
-        "validation_errors": ["line_items_vs_subtotal_mismatch"],
+        "line_items": [
+            {"sku": "WIDGET-A", "description": "Widget A", "qty": 10, "unit_price": 12.5},
+            {"sku": "WIDGET-B", "description": "Widget B", "qty": 5, "unit_price": 8.0},
+        ],
     },
     {
         "filename": f"{SYNTHETIC} scan_review_required.png",

@@ -37,13 +37,8 @@ function ExtractionReviewInner() {
         setFields(payload.fields ?? {});
         setLineItems(payload.line_items ?? []);
         setEntityMatching(payload.entity_matching ?? null);
-        const token = getToken();
-        const verRes = await fetch(`/api/v1/documents/${d.id}/extractions`, {
-          headers: token ? { Authorization: `Bearer ${token}` } : {},
-        });
-        if (verRes.ok) {
-          setVersions(await verRes.json());
-        }
+        // Version history is optional: the page works without it.
+        await api.documentExtractions(d.id).then(setVersions, () => undefined);
       })
       .catch(() => setLoadError("Document could not be loaded."));
   }, [params.id]);
