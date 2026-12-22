@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { PageHeader } from "@/components/PageHeader";
+import { ValidationSummary } from "@/components/ValidationSummary";
 import { api } from "@/lib/api";
 import { clientBasePath, isShowcaseClient } from "@/showcase/config";
 
@@ -111,6 +112,7 @@ export default function EvaluationLabPage() {
         }
       />
       {message ? <p className="text-sm text-amber-800">{message}</p> : null}
+      <ValidationSummary />
       <div className="prism-card p-4 text-sm">
         <h3 className="font-medium">Manifest verification</h3>
         {mv ? (
@@ -122,7 +124,7 @@ export default function EvaluationLabPage() {
         )}
       </div>
       <div className="prism-card p-4 text-sm">
-        <h3 className="font-medium">Phase 5D readiness (frozen)</h3>
+        <h3 className="font-medium">Superseded: Phase 5D readiness (header fields only)</h3>
         {ready5d ? (
           <pre className="mt-2 max-h-72 overflow-auto rounded bg-[var(--surface-muted)] p-2 text-xs">
             {JSON.stringify(ready5d, null, 2)}
@@ -132,7 +134,7 @@ export default function EvaluationLabPage() {
         )}
       </div>
       <div className="prism-card p-4 text-sm">
-        <h3 className="font-medium">Phase 5D sealed extraction</h3>
+        <h3 className="font-medium">Superseded: Phase 5D sealed extraction</h3>
         {sealed5d ? (
           <pre className="mt-2 max-h-72 overflow-auto rounded bg-[var(--surface-muted)] p-2 text-xs">
             {JSON.stringify(sealed5d, null, 2)}

@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { LoadingState } from "@/components/LoadingState";
 import { MetricCard } from "@/components/MetricCard";
 import { PageHeader } from "@/components/PageHeader";
+import { ValidationSummary } from "@/components/ValidationSummary";
 import { api } from "@/lib/api";
 
 export default function AnalyticsPage() {
@@ -32,6 +33,8 @@ export default function AnalyticsPage() {
       {error ? <p className="text-[13px] text-[color:var(--danger)]">{error}</p> : null}
       {!lab && !error ? <LoadingState label="Loading benchmarks" /> : null}
 
+      <ValidationSummary />
+
       <section>
         <h2 className="text-[12px] uppercase tracking-[0.06em] text-[color:var(--text-muted)] mb-3">Operations</h2>
         <div className="grid gap-3 sm:grid-cols-3">
@@ -43,11 +46,11 @@ export default function AnalyticsPage() {
 
       <section>
         <h2 className="text-[12px] uppercase tracking-[0.06em] text-[color:var(--text-muted)] mb-3">
-          Phase 5D readiness (dev+calibration)
+          Superseded: Phase 5D readiness (published build)
         </h2>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <MetricCard
-            label="Incorrect auto-ready"
+            label="Incorrect auto-ready (header fields)"
             value={ready5d?.incorrect_automatic_readiness != null ? String(ready5d.incorrect_automatic_readiness) : "—"}
           />
           <MetricCard
@@ -75,7 +78,7 @@ export default function AnalyticsPage() {
 
       <section>
         <h2 className="text-[12px] uppercase tracking-[0.06em] text-[color:var(--text-muted)] mb-3">
-          Phase 5D sealed extraction (n=80)
+          Superseded: Phase 5D sealed extraction (header fields, n=80)
         </h2>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <MetricCard label="Aggregate critical F1" value={sealedAgg?.critical_field_f1 ?? "—"} />
