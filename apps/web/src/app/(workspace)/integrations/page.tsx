@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { PageHeader } from "@/components/PageHeader";
 import { api, ErpOperation } from "@/lib/api";
+import { writeControlProps } from "@/showcase/config";
 
 export default function IntegrationsPage() {
   const [status, setStatus] = useState<Record<string, unknown> | null>(null);
@@ -56,6 +57,7 @@ export default function IntegrationsPage() {
         <button
           type="button"
           className="rounded-md bg-[var(--accent)] px-3 py-2 text-sm text-white"
+          {...writeControlProps}
           onClick={() => run(() => api.syncIntegrationCatalog(), "Catalog sync")}
         >
           Sync catalog
@@ -63,6 +65,7 @@ export default function IntegrationsPage() {
         <button
           type="button"
           className="rounded-md border border-[var(--border)] px-3 py-2 text-sm"
+          {...writeControlProps}
           onClick={() => run(() => api.syncIntegrationPurchases(), "Purchase sync")}
         >
           Sync POs & receipts
@@ -70,6 +73,7 @@ export default function IntegrationsPage() {
         <button
           type="button"
           className="rounded-md border border-[var(--border)] px-3 py-2 text-sm"
+          {...writeControlProps}
           onClick={() => run(() => api.syncIntegrationVendorBills(), "Vendor bill read sync")}
         >
           Sync vendor bills (read-only)
@@ -104,6 +108,7 @@ export default function IntegrationsPage() {
                     <button
                       type="button"
                       className="text-[var(--accent)]"
+                      {...writeControlProps}
                       onClick={() => run(() => api.authorizeErpOperation(op.id), "Authorize sync")}
                     >
                       Authorize
@@ -113,6 +118,7 @@ export default function IntegrationsPage() {
                     <button
                       type="button"
                       className="text-[var(--accent)]"
+                      {...writeControlProps}
                       onClick={() => run(() => api.retryErpOperation(op.id), "Sync")}
                     >
                       Sync

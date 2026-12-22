@@ -70,3 +70,9 @@ a {
   color: var(--text-muted);
   background: var(--surface-muted);
 }
+
+button:disabled,
+textarea:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

@@ -12,16 +12,16 @@ from prism_api.config import settings
 from prism_api.db import SessionLocal
 from prism_api.models import Document, DocumentStatus, Tenant, User
 
+from sync_showcase_preview_assets import _draw, _note
+
 ROOT = Path(__file__).resolve().parents[1]
 SYNTHETIC = "[SYNTHETIC DEMO]"
-SAMPLE_PDF = ROOT / "benchmarks" / "samples" / "synthetic_invoice_text.pdf"
 
 
-def write_demo_bytes(dest: Path, filename: str) -> None:
-    if "invoice_matched_ready" in filename and SAMPLE_PDF.is_file():
-        dest.write_bytes(SAMPLE_PDF.read_bytes())
-    else:
-        dest.write_bytes(b"%PDF-1.4\n%" + filename.encode())
+def write_demo_bytes(dest: Path, spec: dict) -> None:
+    """Draw the demo record's own data, so the preview never contradicts the fields beside it."""
+    payload = {"fields": spec["fields"], "line_items": spec.get("line_items", [])}
+    _draw(dest, payload, _note({"status": spec["status"].value}, payload))
 
 SCENARIOS = [
     {
@@ -113,12 +113,11 @@ def main() -> None:
             .one_or_none()
         )
         if existing:
-            if "invoice_matched_ready" in spec["filename"]:
-                dest = settings.storage_root / existing.storage_path
-                dest.parent.mkdir(parents=True, exist_ok=True)
-                write_demo_bytes(dest, spec["filename"])
-                existing.byte_size = dest.stat().st_size
-                existing.content_type = "application/pdf"
+            dest = settings.storage_root / existing.storage_path
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            write_demo_bytes(dest, spec)
+            existing.byte_size = dest.stat().st_size
+            existing.content_type = "application/pdf"
             existing.review_payload = {
                 **(existing.review_payload or {}),
                 "source": "phase6_synthetic_demo",
@@ -141,7 +140,7 @@ def main() -> None:
             continue
         doc_id = uuid.uuid4()
         dest = tenant_dir / f"{doc_id}.bin"
-        write_demo_bytes(dest, spec["filename"])
+        write_demo_bytes(dest, spec)
         row = Document(
             id=doc_id,
             tenant_id=tenant.id,

@@ -75,6 +75,11 @@ async function main() {
     await page.goto(`${WEB}${r.path}`, { waitUntil: "networkidle", timeout: 90000 });
     await page.waitForSelector("h1", { timeout: 45000 });
     await page.waitForTimeout(1500);
+    // The review panels sit below the document at this width; bring the captured one into view.
+    if (r.file === "04-entity-matching.png") {
+      await page.getByRole("button", { name: "Entity match", exact: true }).evaluate((b) => b.scrollIntoView());
+    }
+    await page.addStyleTag({ content: "nextjs-portal { display: none !important; }" });
     const shot = path.join(outDir, r.file);
     await page.screenshot({ path: shot, fullPage: false });
     console.log("wrote", shot, page.url());

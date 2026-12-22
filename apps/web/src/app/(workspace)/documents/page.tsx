@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { PageHeader } from "@/components/PageHeader";
 import { api, DocumentRow } from "@/lib/api";
+import { writeControlProps } from "@/showcase/config";
 
 export default function DocumentsPage() {
   const [items, setItems] = useState<DocumentRow[]>([]);
@@ -39,9 +40,11 @@ export default function DocumentsPage() {
         title="Documents"
         subtitle="Upload, search and inspect tenant-scoped documents."
         actions={
-          <label className="px-3 py-2 rounded-[6px] text-white text-[13px] cursor-pointer" style={{ background: "var(--accent)" }}>
+          <label className="px-3 py-2 rounded-[6px] text-white text-[13px] cursor-pointer has-[:disabled]:cursor-not-allowed has-[:disabled]:opacity-50"
+            title={writeControlProps.title} style={{ background: "var(--accent)" }}>
             Upload
             <input
+              {...writeControlProps}
               type="file"
               className="hidden"
               onChange={(e) => {

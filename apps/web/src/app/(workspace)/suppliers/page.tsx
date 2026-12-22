@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { PageHeader } from "@/components/PageHeader";
 import { api, CatalogProduct, CatalogSupplier, CatalogSyncRun } from "@/lib/api";
+import { writeControlProps } from "@/showcase/config";
 export default function SuppliersProductsPage() {
   const [tab, setTab] = useState<"suppliers" | "products">("suppliers");
   const [q, setQ] = useState("");
@@ -54,7 +55,7 @@ export default function SuppliersProductsPage() {
         subtitle="Tenant catalog from read-only Odoo synchronization."
       />
       <div className="prism-card flex flex-wrap items-center gap-3 p-4">
-        <button type="button" className="rounded-md bg-[var(--accent)] px-3 py-2 text-sm text-white" onClick={syncOdoo}>
+        <button type="button" className="rounded-md bg-[var(--accent)] px-3 py-2 text-sm text-white" {...writeControlProps} onClick={syncOdoo}>
           Sync from Odoo (read-only)
         </button>
         <span className="text-sm text-[var(--muted)]">{message}</span>

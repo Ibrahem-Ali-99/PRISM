@@ -6,8 +6,8 @@ import { LoadingState } from "@/components/LoadingState";
 import { PageHeader } from "@/components/PageHeader";
 import { ReviewField, ReviewLineItem, ReviewWorkspace } from "@/components/ReviewWorkspace";
 import { api, CatalogProduct, DocumentRow } from "@/lib/api";
-import { getToken } from "@/lib/auth";
 import { useDocumentPreview } from "@/hooks/useDocumentPreview";
+import { writeControlProps } from "@/showcase/config";
 
 function ExtractionReviewInner() {
   const params = useParams<{ id: string }>();
@@ -47,14 +47,7 @@ function ExtractionReviewInner() {
 
   async function saveReview() {
     if (!doc) return;
-    await fetch(`/api/v1/documents/${doc.id}/review`, {
-      method: "PATCH",
-      headers: {
-        "Content-Type": "application/json",
-        Authorization: `Bearer ${getToken()}`,
-      },
-      body: JSON.stringify({ fields, line_items: lineItems, notes: "Reviewer correction saved" }),
-    });
+    await api.saveReview(doc.id, { fields, line_items: lineItems, notes: "Reviewer correction saved" });
     setSaved("Corrections saved.");
   }
 
@@ -89,6 +82,7 @@ function ExtractionReviewInner() {
               type="button"
               className="px-3 py-2 border rounded-[6px] text-[13px]"
               onClick={() => api.runEntityMatching(doc.id).then(setEntityMatching)}
+              {...writeControlProps}
             >
               Run entity matching
             </button>
@@ -97,11 +91,12 @@ function ExtractionReviewInner() {
                 type="button"
                 className="px-3 py-2 border rounded-[6px] text-[13px]"
                 onClick={() =>
-                  fetch(`/api/v1/documents/${doc.id}/reprocess`, {
-                    method: "POST",
-                    headers: { Authorization: `Bearer ${getToken()}` },
-                  }).then(() => setSaved("Reprocessing queued."))
+                  api.reprocess(doc.id).then(
+                    () => setSaved("Reprocessing queued."),
+                    () => setSaved("Reprocess failed."),
+                  )
                 }
+                {...writeControlProps}
               >
                 Reprocess
               </button>
@@ -111,6 +106,7 @@ function ExtractionReviewInner() {
               className="px-3 py-2 text-white rounded-[6px] text-[13px]"
               style={{ background: "var(--accent)" }}
               onClick={() => saveReview().catch(() => setSaved("Save failed."))}
+              {...writeControlProps}
             >
               Save corrections
             </button>

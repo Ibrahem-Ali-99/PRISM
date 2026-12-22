@@ -59,6 +59,9 @@ export const api = {
   document: (id: string) => request<DocumentRow>(`/api/v1/documents/${id}`),
   documentExtractions: (id: string) =>
     request<{ version: number; extraction_method: string }[]>(`/api/v1/documents/${id}/extractions`),
+  saveReview: (id: string, review: { fields: unknown; line_items: unknown; notes: string }) =>
+    request<unknown>(`/api/v1/documents/${id}/review`, { method: "PATCH", body: JSON.stringify(review) }),
+  reprocess: (id: string) => request<unknown>(`/api/v1/documents/${id}/reprocess`, { method: "POST" }),
   upload: (file: File) => {
     const form = new FormData();
     form.append("file", file);

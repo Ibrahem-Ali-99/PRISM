@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { PageHeader } from "@/components/PageHeader";
 import { api, ReconException } from "@/lib/api";
+import { writeControlProps } from "@/showcase/config";
 
 export default function ExceptionsPage() {
   const [items, setItems] = useState<ReconException[]>([]);
@@ -125,6 +126,7 @@ export default function ExceptionsPage() {
               )}
               <textarea
                 className="w-full rounded border border-[var(--border)] bg-transparent p-2 text-sm"
+                {...writeControlProps}
                 placeholder="Resolution note…"
                 value={note}
                 onChange={(e) => setNote(e.target.value)}
@@ -132,6 +134,7 @@ export default function ExceptionsPage() {
               <button
                 type="button"
                 className="rounded-md bg-[var(--accent)] px-3 py-2 text-sm text-white"
+                {...writeControlProps}
                 onClick={resolve}
               >
                 Mark resolved

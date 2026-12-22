@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { PageHeader } from "@/components/PageHeader";
 import { api, DocumentRow, ReconciliationWorkspace } from "@/lib/api";
+import { writeControlProps } from "@/showcase/config";
 
 export default function ReconciliationPage() {
   const [docs, setDocs] = useState<DocumentRow[]>([]);
@@ -77,7 +78,7 @@ export default function ReconciliationPage() {
     <div className="space-y-6">
       <PageHeader title="Reconciliation" subtitle="Three-way match: invoice, purchase order, and goods receipt." />
       <div className="prism-card flex flex-wrap items-center gap-3 p-4">
-        <button type="button" className="rounded-md bg-[var(--accent)] px-3 py-2 text-sm text-white" onClick={syncPurchases}>
+        <button type="button" className="rounded-md bg-[var(--accent)] px-3 py-2 text-sm text-white" {...writeControlProps} onClick={syncPurchases}>
           Sync POs & receipts (Odoo read-only)
         </button>
         <span className="text-sm text-[var(--muted)]">{syncMsg}</span>
@@ -111,6 +112,7 @@ export default function ReconciliationPage() {
               <button
                 type="button"
                 className="rounded-md border border-[var(--border)] px-3 py-1 text-sm"
+                {...writeControlProps}
                 onClick={runReconciliation}
               >
                 Run reconciliation
@@ -118,6 +120,7 @@ export default function ReconciliationPage() {
               <button
                 type="button"
                 className="rounded-md border border-[var(--border)] px-3 py-1 text-sm"
+                {...writeControlProps}
                 onClick={submitApproval}
               >
                 Submit for approval
