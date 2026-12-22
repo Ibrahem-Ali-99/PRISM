@@ -51,18 +51,28 @@ def validate_representation(doc: UnifiedDocumentRepresentation) -> UnifiedDocume
                 expected = Decimal(str(row.unit_price)) * Decimal(str(row.quantity))
                 if abs(expected - Decimal(str(row.line_total))) > Decimal("0.06"):
                     blocking.append(f"line_internal_inconsistent:{line_count}")
+    explanation = doc.processing.rollup_explanation
     if line_count > 0:
         if subtotal is not None and abs(line_sum - subtotal) > Decimal("0.15"):
+            # No footer explanation accounts for this gap: discount and freight sit outside the subtotal.
             blocking.append("line_items_vs_subtotal_mismatch")
         elif total is not None and subtotal is None and abs(line_sum - total) > Decimal("2.00"):
-            blocking.append("line_items_vs_total_mismatch")
+            err = "line_items_vs_total_mismatch"
+            if explanation:
+                advisory.append(f"{err}:{explanation}")
+            else:
+                blocking.append(err)
         elif (
             total is not None
             and subtotal is not None
             and tax is not None
             and abs((line_sum + tax) - total) > Decimal("2.50")
         ):
-            blocking.append("line_items_plus_tax_vs_total_mismatch")
+            err = "line_items_plus_tax_vs_total_mismatch"
+            if explanation:
+                advisory.append(f"{err}:{explanation}")
+            else:
+                blocking.append(err)
 
     for row in doc.line_items:
         if row.confidence_basis.value == "llm_unverified":

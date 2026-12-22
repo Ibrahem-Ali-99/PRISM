@@ -76,6 +76,8 @@ class ProcessingMetadata(BaseModel):
     routed_to_multimodal: bool = False
     scan_source: bool = False
     ollama_model: str | None = None
+    financial_recovery_actions: list[str] = Field(default_factory=list)
+    rollup_explanation: str | None = None
 
 
 class UnifiedDocumentRepresentation(BaseModel):

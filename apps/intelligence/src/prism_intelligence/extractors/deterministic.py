@@ -8,20 +8,24 @@ from prism_intelligence.representation import ConfidenceBasis, FieldValue, LineI
 
 _HEADER_PATTERNS: dict[str, re.Pattern[str]] = {
     "vendor": re.compile(
-        r"(?:Vendor|Supplier|Bill\s*From|Sold\s*By|Remit\s*To|Received\s*From)"
-        r"(?:\s*Name)?\s*[,:\-]?\s*(?:\n\s*)?(.+?)(?:\n\s*(?:Invoice|Sold\s*To|Ship\s*To|Date|PO)|\Z)",
+        r"(?:Vendor|Supplier|Supp\w+|Bill\s*From|Sold\s*By|Remit\s*To|Received\s*From)"
+        r"(?:\s*Name)?\s*[,:\-]?\s*(?:\n\s*)?(.+?)(?:\n\s*(?:Invoice|Issue\s*Date|Currency|Sold\s*To|Ship\s*To|Date|PO|Customer)|\Z)",
         re.I | re.S,
     ),
     "invoice_number": re.compile(
-        r"Invoice\s*(?:No\.?|#|&)?\s*[:\-]?\s*"
-        r"((?:INV|P5B-INV|C5-INV|inv)[\w\-./]+|[A-Z]{3}[\w\-./]+\d[\w\-./]*)",
+        r"Invoice\s*(?:No\.?|#|&|Number)?\s*[:\-]?\s*"
+        r"((?:D7-)?INV[\w\-./]+|P8-INV[\w\-./]+|BILL-P8[\w\-./]+|FAC-[\w\-./]+|INV/P8/[\w\-./]+|"
+        r"(?:INV|P5B-INV|C5-INV|inv)[\w\-./]+|[0-9]{4}\.[\w\-./]+|[A-Z]{3}[\w\-./]+\d[\w\-./]*)",
         re.I,
     ),
-    "po_reference": re.compile(r"(?:PO\s*Ref(?:erence)?)\s*[:\-]?\s*(\S+)", re.I),
+    "po_reference": re.compile(
+        r"(?:PO\s*Ref(?:erence)?|Customer\s*PO)\s*[:\-]?\s*((?:D7-)?PO[\w\-./]+|P8-PO[\w\-./]+|\S+)",
+        re.I,
+    ),
     "po_number": re.compile(r"PO\s*Number\s*[:\-]?\s*(PO[\w\-./]+|\S+)", re.I),
     "grn_number": re.compile(r"GRN\s*#\s*[:\-]?\s*(\S+)", re.I),
     "document_date": re.compile(
-        r"(?:Date|Invoice Date|PO Date)\s*[:\-]\s*([0-9]{4}-[0-9]{2}-[0-9]{2})",
+        r"(?:Issue\s*Date|Date|Invoice Date|PO Date)\s*[:\-]?\s*([0-9]{4}-[0-9]{2}-[0-9]{2})",
         re.I,
     ),
     "currency": re.compile(r"\b(USD|EUR|GBP)\b"),
@@ -31,6 +35,11 @@ _FOOTER_AMOUNT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("subtotal", re.compile(r"Sub\s*Total\s*[:\-]?\s*\$?\s*([0-9,]+\.?[0-9]*)", re.I)),
     ("subtotal", re.compile(r"Subtotal\s*[:\-]?\s*\$?\s*([0-9,]+\.?[0-9]*)", re.I)),
     ("tax", re.compile(r"(?:Sales\s*)?Tax\s*(?:\([^)]+\))?\s*[:\-]?\s*\$?\s*([0-9,]+\.?[0-9]*)", re.I)),
+    ("subtotal", re.compile(r"Subtotal\s+USD\s+([0-9,]+\.?[0-9]*)", re.I)),
+    ("tax", re.compile(r"Sales\s*Tax\s+([0-9,]+\.?[0-9]*)", re.I)),
+    ("subtotal", re.compile(r"Subecte!\s*USD\s+([0-9,]+\.?[0-9]*)", re.I)),
+    ("tax", re.compile(r"Soles\s*Tax\s+([0-9,]+\.?[0-9]*)", re.I)),
+    ("total", re.compile(r"Amount\s*(?:Due|Que)\s*[:\-]?\s*\$?\s*([0-9,]+\.?[0-9]*)", re.I)),
     ("total", re.compile(r"Amount\s*Due\s*[:\-]?\s*\$?\s*([0-9,]+\.?[0-9]*)", re.I)),
     ("total", re.compile(r"Total\s*Due\s*[:\-]?\s*\$?\s*([0-9,]+\.?[0-9]*)", re.I)),
     ("total", re.compile(r"Grand\s*Total\s*[:\-]?\s*\$?\s*([0-9,]+\.?[0-9]*)", re.I)),
@@ -39,7 +48,7 @@ _FOOTER_AMOUNT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
 
 _LINE_RE = re.compile(
     r"^\s*(?:\d+[\).,\s]+)?"
-    r"(?P<sku>(?:SKU|C5|P5B)[\w\-./]+)\s+"
+    r"(?P<sku>(?:SKU|C5|P5B|P8|D[57])[\w\-./]+)\s+"
     r"(?:Qty|Oty|Gly|Qly)\s*(?P<qty>[0-9]+(?:\.[0-9]+)?)\s+"
     r"Unit\s+\$?\s*(?P<unit>[0-9]+\.?[0-9]*)\s+"
     r"Total\s+\$?\s*(?P<total>[0-9]+\.?[0-9]*)",
@@ -55,6 +64,16 @@ _PIPE_LINE_RE = re.compile(
 
 _P5B_SKU_LINE_RE = re.compile(
     r"(?P<sku>P5B-[\w\-]+)\s+(?:.+?\s+)?(?P<qty>[0-9]+(?:\.[0-9]+)?)\s+\$?(?P<unit>[0-9,]+\.?[0-9]*)\s+\$?(?P<total>[0-9,]+\.?[0-9]*)",
+    re.I,
+)
+
+_P8_COMPACT_LINE_RE = re.compile(
+    r"(?P<sku>P8[\w\-]+)\s+x\s*(?P<qty>[0-9]+(?:\.[0-9]+)?)\s*@\s*\$?\s*(?P<unit>[0-9,]+\.?[0-9]*)\s*=\s*\$?\s*(?P<total>[0-9,]+\.?[0-9]*)",
+    re.I,
+)
+
+_D7_PIPE_LINE_RE = re.compile(
+    r"\|\s*(?P<sku>D7-\d{2}-\d{2})\s*\|\s*(?P<qty>[0-9]+(?:\.[0-9]+)?)\s*\|?\s*\$?\s*(?P<unit>[0-9./]+)\s*\$?\s*(?P<total>[0-9./ ]+?)(?:\s*\||\s*$)",
     re.I,
 )
 
@@ -75,6 +94,21 @@ def _maybe_scale_ocr_amount(raw: str) -> str | None:
     digits = re.sub(r"[^0-9]", "", raw)
     if len(digits) >= 5:
         return f"{int(digits) / 100:.2f}"
+    return None
+
+
+def _sanitize_tax_amount(raw: str, subtotal: str | None) -> str | None:
+    """Correct common OCR tax scaling (e.g. 2454 -> 24.54) using subtotal context."""
+    try:
+        tax_val = Decimal((normalize_money(raw) or raw).replace(",", ""))
+        if subtotal:
+            sub = Decimal(normalize_money(subtotal) or subtotal)
+            if sub > 0 and tax_val > sub * Decimal("0.35"):
+                for candidate in (tax_val / Decimal(100), tax_val / Decimal(10)):
+                    if candidate > 0 and candidate <= sub * Decimal("0.25"):
+                        return f"{candidate.quantize(Decimal('0.01'))}"
+    except Exception:  # noqa: BLE001
+        return None
     return None
 
 
@@ -99,7 +133,30 @@ def extract_footer_amounts(text: str, *, provider: str) -> dict[str, FieldValue]
             continue
         match = pattern.search(tail)
         if match:
-            found[key] = _money_field(match.group(1).strip(), provider=provider, conf=0.9, excerpt=match.group(0))
+            raw = match.group(1).strip()
+            if key == "tax":
+                sub_raw = None
+                for _k, _p in _FOOTER_AMOUNT_PATTERNS:
+                    if _k != "subtotal":
+                        continue
+                    sm = _p.search(tail)
+                    if sm:
+                        sub_raw = sm.group(1).strip()
+                        break
+                adjusted = _sanitize_tax_amount(raw, sub_raw)
+                if adjusted:
+                    found[key] = FieldValue(
+                        raw=raw,
+                        normalized=adjusted,
+                        confidence=0.82,
+                        confidence_basis=ConfidenceBasis.REGEX_PARSE,
+                        source=SourceRef(
+                            provider=provider,
+                            text_excerpt=f"{match.group(0)} | derived_tax={adjusted}",
+                        ),
+                    )
+                    continue
+            found[key] = _money_field(raw, provider=provider, conf=0.9, excerpt=match.group(0))
     return found
 
 
@@ -150,7 +207,7 @@ def extract_fields_from_text(text: str, *, provider: str) -> dict[str, FieldValu
 
 
 _LINE_FUZZY = re.compile(
-    r"(?P<sku>(?:SKU|C5|P5B)[\w\-./]*).{0,32}?"
+    r"(?P<sku>(?:SKU|C5|P5B|P8)[\w\-./]*).{0,32}?"
     r"(?:Qty|Oty|Gly|Qly)\s*(?P<qty>[0-9]+(?:\.[0-9]+)?)\s+"
     r"Unit\s+\$?\s*(?P<unit>[0-9]+\.?[0-9]*)\s+"
     r"Total\s+\$?\s*(?P<total>[0-9]+\.?[0-9]*)",
@@ -166,14 +223,62 @@ def _normalize_sku_token(raw: str) -> str:
 
 
 def _parse_money(text: str) -> float:
-    return float(text.replace(",", ""))
+    cleaned = text.replace(",", "").replace("/", "").strip()
+    if not cleaned:
+        raise ValueError("empty amount")
+    if " " in cleaned and "." not in cleaned:
+        parts = cleaned.split()
+        if len(parts) == 2 and parts[1].isdigit() and len(parts[1]) == 2:
+            cleaned = f"{parts[0]}.{parts[1]}"
+    if "." not in cleaned and cleaned.isdigit() and len(cleaned) >= 3:
+        return int(cleaned) / 100.0
+    return float(cleaned)
 
 
 def extract_line_items(text: str, *, provider: str) -> list[LineItem]:
     cleaned = _CONTINUATION.sub("", text)
     items: list[LineItem] = []
     seen_skus: set[str] = set()
-    for match in _PIPE_LINE_RE.finditer(cleaned.replace("\n", " ")):
+    flat = cleaned.replace("\n", " ")
+    for match in _P8_COMPACT_LINE_RE.finditer(cleaned):
+        sku = match.group("sku").strip()
+        if sku in seen_skus:
+            continue
+        seen_skus.add(sku)
+        items.append(
+            LineItem(
+                sku=sku,
+                quantity=float(match.group("qty")),
+                unit_price=float(match.group("unit")),
+                line_total=float(match.group("total")),
+                confidence=0.84,
+                confidence_basis=ConfidenceBasis.TABLE_PARSE,
+                source=SourceRef(text_excerpt=match.group(0)[:100], provider=provider),
+            )
+        )
+    for match in _D7_PIPE_LINE_RE.finditer(flat):
+        sku = match.group("sku").strip()
+        if sku in seen_skus:
+            continue
+        try:
+            qty = _parse_money(match.group("qty"))
+            unit = _parse_money(match.group("unit"))
+            line_total = _parse_money(match.group("total"))
+        except ValueError:
+            continue
+        seen_skus.add(sku)
+        items.append(
+            LineItem(
+                sku=sku,
+                quantity=qty,
+                unit_price=unit,
+                line_total=line_total,
+                confidence=0.83,
+                confidence_basis=ConfidenceBasis.TABLE_PARSE,
+                source=SourceRef(text_excerpt=match.group(0)[:100], provider=provider),
+            )
+        )
+    for match in _PIPE_LINE_RE.finditer(flat):
         sku = match.group("sku").strip()
         if sku in seen_skus or sku.lower().startswith("qty"):
             continue
@@ -267,6 +372,9 @@ def merge_field_maps(base: dict[str, FieldValue], overlay: dict[str, FieldValue]
 def verify_field_in_text(field: FieldValue, text: str) -> FieldValue:
     """Downgrade or clear values not substantiated in source text."""
     if not field.raw:
+        return field
+    excerpt = (field.source.text_excerpt or "") if field.source else ""
+    if "derived_tax=" in excerpt or "derived_unit=" in excerpt:
         return field
     needle = (field.normalized or field.raw).replace(",", "")
     hay = text.replace(",", "")

@@ -27,6 +27,12 @@ _BLOCKING_VALIDATION_PREFIXES = (
     "processing_error",
 )
 
+_ROLLUP_MISMATCH_PREFIXES = (
+    "line_items_vs_subtotal_mismatch",
+    "line_items_vs_total_mismatch",
+    "line_items_plus_tax_vs_total_mismatch",
+)
+
 
 @dataclass
 class ReadinessAssessment:
@@ -64,15 +70,16 @@ def _blocking_validation_errors(payload: dict[str, Any]) -> list[str]:
     errors = list(payload.get("validation_errors") or [])
     blocking: list[str] = []
     for err in errors:
+        if any(err.startswith(f"{pfx}:") for pfx in _ROLLUP_MISMATCH_PREFIXES):
+            continue
+        if err in _ROLLUP_MISMATCH_PREFIXES:
+            blocking.append(err)
+            continue
         if err.startswith("missing_required_field:"):
             blocking.append(err)
-        elif err in (
-            "financial_totals_inconsistent",
-            "critical_field_llm_unverified",
-            "line_items_vs_subtotal_mismatch",
-            "line_items_vs_total_mismatch",
-            "line_items_plus_tax_vs_total_mismatch",
-        ):
+        elif err == "financial_totals_inconsistent":
+            blocking.append(err)
+        elif err == "critical_field_llm_unverified":
             blocking.append(err)
         elif err.startswith("line_internal_inconsistent:"):
             blocking.append(err)

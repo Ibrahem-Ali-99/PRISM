@@ -49,7 +49,7 @@ def _invoice_payload(**extra_fields):
     return base
 
 
-def test_line_subtotal_mismatch_blocks_auto_readiness():
+def test_line_subtotal_mismatch_blocks_extraction_readiness_without_explanation():
     r = assess_extraction_readiness(_invoice_payload())
     assert r.requires_human_intervention
     assert any("line_items_vs_subtotal" in x for x in r.reasons)
