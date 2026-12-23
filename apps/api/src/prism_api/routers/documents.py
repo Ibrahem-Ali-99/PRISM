@@ -2,7 +2,7 @@ from uuid import UUID
 
 from fastapi import APIRouter, Depends, File, HTTPException, Query, UploadFile, status
 from fastapi.responses import FileResponse
-from sqlalchemy import func, or_, select
+from sqlalchemy import delete, func, or_, select
 from sqlalchemy.orm import Session
 
 from prism_api.db import get_db
@@ -20,6 +20,8 @@ from prism_api.schemas import DocumentListResponse, DocumentOut, ExtractionVersi
 from prism_api.services.audit import record_audit
 from prism_api.services.documents import UploadResult, absolute_document_path, save_upload
 from prism_api.schemas_catalog import ManualMatchUpdate
+from prism_api.services.approval import document_data
+from prism_api.services.approval_invalidation import revoke_for_document_change
 from prism_api.services.entity_resolution import resolve_document_entities
 from prism_api.services.extraction import next_extraction_version
 from prism_api.models import CatalogProduct, CatalogSupplier, DocumentEntityMatch, MatchResolutionStatus
@@ -139,6 +141,7 @@ def update_review(
             "notes": body.notes,
         }
     )
+    before = document_data(prior)
     doc.review_payload = {
         **prior,
         "corrected": True,
@@ -148,6 +151,8 @@ def update_review(
         "review_version": version,
         "history": history,
     }
+    if document_data(doc.review_payload) != before:
+        revoke_for_document_change(db, doc.id, user.tenant_id, actor_user_id=user.id)
     record_audit(
         db,
         tenant_id=user.tenant_id,
@@ -193,6 +198,7 @@ def manual_entity_match(
     doc = db.get(Document, document_id)
     if not doc or doc.tenant_id != user.tenant_id:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Document not found")
+    before = document_data(doc.review_payload)
     payload = dict(doc.review_payload or {})
     block = dict(payload.get("entity_matching") or {})
     if body.entity_type == "supplier" and body.supplier_id:
@@ -230,6 +236,16 @@ def manual_entity_match(
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Invalid manual match payload")
     payload["entity_matching"] = block
     doc.review_payload = payload
+    if document_data(payload) != before:
+        revoke_for_document_change(db, doc.id, user.tenant_id, actor_user_id=user.id)
+    # One match per entity: reconciliation must not pick up the one this replaces.
+    db.execute(
+        delete(DocumentEntityMatch).where(
+            DocumentEntityMatch.document_id == doc.id,
+            DocumentEntityMatch.entity_type == body.entity_type,
+            DocumentEntityMatch.line_index == (body.line_index if body.entity_type == "product" else None),
+        )
+    )
     db.add(
         DocumentEntityMatch(
             tenant_id=user.tenant_id,

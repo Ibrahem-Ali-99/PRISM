@@ -472,8 +472,14 @@ def reconcile_document(db: Session, document_id: UUID, tenant_id: UUID) -> Recon
     doc = db.get(Document, document_id)
     if not doc or doc.tenant_id != tenant_id:
         return None
+    from prism_api.services.approval import invalidate_approvals_for_invoice
+
+    existing = db.scalar(
+        select(SupplierInvoice).where(SupplierInvoice.tenant_id == tenant_id, SupplierInvoice.document_id == doc.id)
+    )
+    if existing:  # revoke first, in the same transaction that rewrites the invoice
+        invalidate_approvals_for_invoice(db, existing.id, tenant_id)
     inv = materialize_supplier_invoice_from_document(db, doc)
     if not inv:
         return None
-    db.commit()
     return run_reconciliation(db, tenant_id, inv.id)

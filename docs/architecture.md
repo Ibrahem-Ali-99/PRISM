@@ -52,12 +52,14 @@ flowchart LR
 3. **Reconciliation** — exceptions workflow before approval.
 4. **Approval** — reviewer submit, admin approve; blocks if `requires_human_intervention`.
 5. **ERP sync** — explicit `authorize_erp_sync`; idempotency keys on operations. An authorization covers one approval: revocation or re-approval clears it (kept in the approval audit trail), and the worker rechecks both under lock before writing. An operation whose write may have reached Odoo becomes `uncertain`: retries only look for the bill by its `PRISM-…` reference and never create another. If none is found, resolve it by hand as below.
+6. **The bill is the approved invoice** — one bill line per invoice line, linked to its purchase order line, with the invoice's quantity, unit price and currency. Tax comes from the order line's taxes only when they give exactly the invoice's tax; a zero-tax invoice gets none. An invoice that cannot be reproduced to the cent (freight, a line total that is not quantity × price, an unlinked line, unmappable tax) is refused before any bill, and the reason is in `last_error`. The bill is read back and compared; a difference leaves the operation `uncertain` with the Odoo bill ID.
+7. **Changes after approval** — a correction, manual match or re-run that changes a document's data revokes its approval and unused authorization, and it must be reconciled and approved again. The worker also compares the invoice with what was approved immediately before writing. A bill already sent is left alone; the change is recorded as `document_changed_after_send` in the approval audit trail. Approvals made before this comparison existed must be approved again before they can be sent.
 
 ### Resolving an `uncertain` operation
 
 There is no screen for this; use the API as an admin or integration user. Odoo calls time out after 60 seconds and are never resent, so a timed-out write ends up here.
 
-1. `GET /api/v1/integrations/erp-operations` and note the operation's `id`, `idempotency_key` and `last_error`.
+1. `GET /api/v1/integrations/erp-operations` and note the operation's `id`, `idempotency_key` and `last_error`. If `last_error` starts with `bill_does_not_match_invoice`, the draft bill exists: correct it in Odoo to match the invoice, then go to step 3.
 2. The bill's reference is `PRISM-` followed by the `idempotency_key` with each `:` replaced by `-`. In Odoo, look for a vendor bill on the purchase order.
    - A draft bill exists without that reference: set it as the bill's **Bill Reference**.
    - No bill exists: PRISM will not create one for this operation. Create the draft bill in Odoo, for the same vendor, with that reference.

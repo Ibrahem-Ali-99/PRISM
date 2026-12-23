@@ -52,6 +52,10 @@ def run_for_invoice(
     user: User = Depends(require_roles(UserRole.ADMIN, UserRole.REVIEWER)),
     db: Session = Depends(get_db),
 ) -> ReconciliationRun:
+    inv = db.get(SupplierInvoice, invoice_id)
+    if inv and inv.tenant_id == user.tenant_id and inv.document_id:
+        # The invoice rows may predate a correction, so rebuild them from the document.
+        return run_for_document(inv.document_id, user, db)
     return run_reconciliation(db, user.tenant_id, invoice_id)
 
 

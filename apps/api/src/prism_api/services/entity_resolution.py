@@ -183,9 +183,11 @@ def resolve_document_entities(db: Session, document: Document) -> dict:
             merged["needs_review"] = True
     except Exception:  # noqa: BLE001
         pass
-    document.review_payload = merged
+    from prism_api.services.approval import document_data
     from prism_api.services.approval_invalidation import revoke_for_document_change
 
-    revoke_for_document_change(db, document.id, document.tenant_id)
+    changed = document_data(document.review_payload) != document_data(merged)
+    document.review_payload = merged
+    revoke_for_document_change(db, document.id, document.tenant_id, changed=changed)
     db.commit()
     return block
