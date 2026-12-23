@@ -123,17 +123,21 @@ def _require_exact_amounts(inv: SupplierInvoice, lines: list[SupplierInvoiceLine
         raise BillNotBuildable(f"invoice_cannot_be_billed_exactly: {'; '.join(problems)}")
 
 
-def _tax_ids(
+def _taxes(
     client: OdooClient, inv: SupplierInvoice, lines: list[SupplierInvoiceLine], order_taxes: list[list[int]], places: int
-) -> list[list[int]]:
-    """The order line's taxes, only if they produce exactly the tax on the invoice. Never Odoo's defaults."""
+) -> tuple[list[list[int]], dict | None]:
+    """The order lines' taxes, only if they give exactly the tax on the invoice. Never Odoo's defaults.
+
+    Odoo may round tax on each line where the supplier rounded it once on the subtotal. Then the
+    second value corrects this one bill's tax, as editing the tax amount on a bill does in Odoo.
+    """
     expected = _money(inv.tax_total, places)
     if not expected:
-        return [[] for _ in lines]
+        return [[] for _ in lines], None
     wanted = sorted({tax_id for taxes in order_taxes for tax_id in taxes})
     taxes = {}
     if wanted:
-        fields = ["amount", "amount_type", "price_include", "include_base_amount"]
+        fields = ["amount", "amount_type", "price_include", "include_base_amount", "tax_group_id"]
         rows = client.execute_kw("account.tax", "read", [wanted], {"fields": fields}, allow_write=False)
         taxes = {int(row["id"]): row for row in rows}
     if any(t["amount_type"] != "percent" or t["price_include"] or t["include_base_amount"] for t in taxes.values()):
@@ -142,18 +146,26 @@ def _tax_ids(
         "res.company", "search_read", [[]], {"fields": ["tax_calculation_rounding_method"], "limit": 1}
     )
     per_line = company[0]["tax_calculation_rounding_method"] == "round_per_line"
-    by_tax: dict[int, Decimal] = {}
+    once: dict[int, Decimal] = {}
+    each_line: dict[int, Decimal] = {}
     for line, line_taxes in zip(lines, order_taxes, strict=True):
         for tax_id in line_taxes:
             amount = _money(line.line_subtotal, places) * Decimal(str(taxes[tax_id]["amount"])) / 100
-            by_tax[tax_id] = by_tax.get(tax_id, Decimal(0)) + (_money(amount, places) if per_line else amount)
-    computed = sum((_money(amount, places) for amount in by_tax.values()), Decimal(0))
-    if computed != expected:
-        raise BillNotBuildable(
-            f"invoice_tax_cannot_be_mapped: the taxes on the purchase order lines give {computed}, "
-            f"the invoice says {expected}; correct the order's taxes in Odoo and retry"
-        )
-    return order_taxes
+            once[tax_id] = once.get(tax_id, Decimal(0)) + amount
+            each_line[tax_id] = each_line.get(tax_id, Decimal(0)) + _money(amount, places)
+    rounded_once = sum((_money(amount, places) for amount in once.values()), Decimal(0))
+    computed = sum(each_line.values(), Decimal(0)) if per_line else rounded_once
+    if computed == expected:
+        return order_taxes, None
+    # One tax only: with several, Odoo would put the whole difference on one of them.
+    if len(once) == 1 and rounded_once == expected:
+        group_id = int(taxes[next(iter(once))]["tax_group_id"][0])
+        group = {"id": group_id, "tax_amount_currency": float(expected)}
+        return order_taxes, {"subtotals": [{"tax_groups": [group]}]}
+    raise BillNotBuildable(
+        f"invoice_tax_cannot_be_mapped: the taxes on the purchase order lines give {computed}, "
+        f"the invoice says {expected}; correct the order's taxes in Odoo and retry"
+    )
 
 
 def _bill_values(
@@ -187,8 +199,11 @@ def _bill_values(
     missing = [pol_id for _, pol_id in linked if pol_id not in order_lines]
     if missing:
         raise BillNotBuildable(f"odoo_purchase_order_line_missing: {missing}")
-    taxes = _tax_ids(client, inv, lines, [list(order_lines[pol_id]["taxes_id"]) for _, pol_id in linked], places)
+    taxes, tax_correction = _taxes(
+        client, inv, lines, [list(order_lines[pol_id]["taxes_id"]) for _, pol_id in linked], places
+    )
     return {
+        **({"tax_totals": tax_correction} if tax_correction else {}),
         "move_type": "in_invoice",
         "partner_id": partner_id,
         "currency_id": currency_id,

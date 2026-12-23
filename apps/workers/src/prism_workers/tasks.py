@@ -14,6 +14,7 @@ from prism_api.services.approval_invalidation import (
 from prism_api.services.documents import absolute_document_path
 from prism_api.services.extraction import persist_extraction
 from prism_intelligence.pipeline import run_hybrid_extraction
+from sqlalchemy import update
 
 from prism_workers.celery_app import celery_app
 
@@ -39,8 +40,15 @@ def process_document(job_id: str) -> str:
             db.commit()
             return "tenant_mismatch"
 
-        job.status = JobStatus.RUNNING
-        job.started_at = datetime.now(UTC)
+        claimed = db.execute(
+            update(ProcessingJob)
+            .where(ProcessingJob.id == job.id, ProcessingJob.status == JobStatus.PENDING)
+            .values(status=JobStatus.RUNNING, started_at=datetime.now(UTC))
+            .returning(ProcessingJob.id)
+        ).first()
+        if not claimed:  # delivered twice, or recovery already gave up on it
+            db.rollback()
+            return "not_pending"
         document.status = DocumentStatus.PROCESSING
         db.commit()
 

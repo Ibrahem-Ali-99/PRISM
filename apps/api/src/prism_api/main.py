@@ -1,7 +1,13 @@
+import asyncio
+import logging
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from prism_api.config import settings
+from prism_api.db import SessionLocal
 from prism_api.routers import (
     approvals,
     audit,
@@ -16,8 +22,33 @@ from prism_api.routers import (
     purchases,
     reconciliation,
 )
+from prism_api.services.job_queue import recover_document_jobs
 
-app = FastAPI(title="PRISM API", version="0.4.0")
+
+def _recover_once() -> None:
+    with SessionLocal() as db:
+        recover_document_jobs(db)
+
+
+async def _recover_forever(interval: int) -> None:
+    while True:
+        await asyncio.sleep(interval)
+        try:
+            await asyncio.to_thread(_recover_once)
+        except Exception:
+            logging.getLogger(__name__).exception("job recovery failed")
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
+    interval = settings.job_recovery_interval_seconds
+    task = asyncio.create_task(_recover_forever(interval)) if interval else None
+    yield
+    if task:
+        task.cancel()
+
+
+app = FastAPI(title="PRISM API", version="0.4.0", lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,
