@@ -148,6 +148,46 @@ def test_invoice_that_cannot_be_reproduced_creates_no_bill(ctx, odoo, invoice, r
     assert ctx.op.status == PENDING
 
 
+# Three lines of 10.10 at 15%: 4.56 when each line is rounded, 4.55 when the subtotal is.
+THREE_ODD_LINES = [(1, 10.1, [1])] * 3
+EACH_ONCE = [(0, "1", "10.1"), (1, "1", "10.1"), (2, "1", "10.1")]
+
+
+@pytest.mark.parametrize("tax", ["4.55", "4.56"], ids=["rounded-on-subtotal", "rounded-per-line"])
+def test_either_way_of_rounding_tax_is_billed_exactly(ctx, odoo, tax):
+    shape(ctx, odoo, po=THREE_ODD_LINES, billed=EACH_ONCE, tax=tax)
+    assert send(ctx).status == SUCCEEDED
+    bill = odoo._bill_view(1)
+    assert (bill["amount_untaxed"], bill["amount_tax"]) == (30.3, float(tax))
+    # Odoo's own figure is corrected only when it differs, on this one bill, in the create call.
+    assert ("tax_totals" in odoo.bills[1]) == (tax == "4.55")
+    assert odoo.writes == ["account.move.create"]
+
+
+@pytest.mark.parametrize("tax", ["4.54", "4.57"])
+def test_a_tax_that_neither_rounding_gives_creates_no_bill(ctx, odoo, tax):
+    shape(ctx, odoo, po=THREE_ODD_LINES, billed=EACH_ONCE, tax=tax)
+    with pytest.raises(RuntimeError, match="invoice_tax_cannot_be_mapped"):
+        send(ctx)
+    assert odoo.bills == {}
+
+
+def test_rounding_is_not_corrected_across_several_taxes(ctx, odoo):
+    odoo.taxes[2] = 5.0
+    shape(ctx, odoo, po=[*THREE_ODD_LINES, (1, 10.0, [2])], billed=[*EACH_ONCE, (3, "1", "10")], tax="5.05")
+    with pytest.raises(RuntimeError, match="invoice_tax_cannot_be_mapped"):
+        send(ctx)
+    assert odoo.bills == {}
+
+
+def test_a_tax_correction_odoo_ignores_is_not_reported_as_success(ctx, odoo):
+    shape(ctx, odoo, po=THREE_ODD_LINES, billed=EACH_ONCE, tax="4.55")
+    odoo.ignore_tax_totals = True
+    op = send(ctx)
+    assert op.status == UNCERTAIN
+    assert "tax 4.56 instead of 4.55" in op.last_error
+
+
 def test_a_bill_that_reads_back_differently_is_flagged_and_never_repeated(ctx, odoo):
     shape(ctx, odoo, po=[(10, 10.0, [])], billed=[(0, "10", "10")])
     odoo.total_drift = 1.0

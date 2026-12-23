@@ -235,6 +235,11 @@ def _parse_money(text: str) -> float:
     return float(cleaned)
 
 
+def _parse_quantity(text: str) -> float:
+    """A quantity is read as printed: a whole number has no missing decimal point."""
+    return float(text.replace(",", ""))
+
+
 def extract_line_items(text: str, *, provider: str) -> list[LineItem]:
     cleaned = _CONTINUATION.sub("", text)
     items: list[LineItem] = []
@@ -261,7 +266,7 @@ def extract_line_items(text: str, *, provider: str) -> list[LineItem]:
         if sku in seen_skus:
             continue
         try:
-            qty = _parse_money(match.group("qty"))
+            qty = _parse_quantity(match.group("qty"))
             unit = _parse_money(match.group("unit"))
             line_total = _parse_money(match.group("total"))
         except ValueError:
@@ -283,7 +288,7 @@ def extract_line_items(text: str, *, provider: str) -> list[LineItem]:
         if sku in seen_skus or sku.lower().startswith("qty"):
             continue
         seen_skus.add(sku)
-        qty = _parse_money(match.group("qty"))
+        qty = _parse_quantity(match.group("qty"))
         unit = _parse_money(match.group("unit"))
         line_total = _parse_money(match.group("total"))
         items.append(
@@ -322,7 +327,7 @@ def extract_line_items(text: str, *, provider: str) -> list[LineItem]:
             items.append(
                 LineItem(
                     sku=sku,
-                    quantity=_parse_money(match.group("qty")),
+                    quantity=_parse_quantity(match.group("qty")),
                     unit_price=_parse_money(match.group("unit")),
                     line_total=_parse_money(match.group("total")),
                     confidence=0.8,

@@ -18,6 +18,7 @@ class FakeOdoo:
         self.taxes = {1: 15.0}  # percent, price excluded
         self.currencies = {"USD": 1, "EUR": 2}
         self.rounding = "round_per_line"
+        self.ignore_tax_totals = False
         self.total_drift = 0.0  # added to the total Odoo reports, to force a mismatch
         self.failures: dict[str, BaseException] = {}  # raised before the call takes effect
         self.lost_replies: dict[str, BaseException] = {}  # raised after it took effect
@@ -52,6 +53,9 @@ class FakeOdoo:
                 by_tax[tax_id] = by_tax.get(tax_id, Decimal(0)) + raw
                 per_line_tax += _money(raw)
         tax = per_line_tax if self.rounding == "round_per_line" else sum(map(_money, by_tax.values()), Decimal(0))
+        if "tax_totals" in bill and not self.ignore_tax_totals:  # Odoo's manual tax correction
+            [group] = bill["tax_totals"]["subtotals"][0]["tax_groups"]
+            tax = Decimal(str(group["tax_amount_currency"]))
         code = next(name for name, i in self.currencies.items() if i == bill["currency_id"])
         return {
             "id": bill_id,
@@ -98,7 +102,8 @@ class FakeOdoo:
             return [{"tax_calculation_rounding_method": self.rounding}]
         if call == "account.tax.read":
             return [{"id": i, "amount": self.taxes[i], "amount_type": "percent", "price_include": False,
-                     "include_base_amount": False} for i in args[0]]
+                     "include_base_amount": False,
+                     "tax_group_id": [1, "Taxes"]} for i in args[0]]
         if call == "purchase.order.line.read":
             return [{"id": i, "product_id": [1, "P"], "product_uom": [1, "Units"],
                      "taxes_id": self.po_line(i)["taxes"]} for i in args[0]]
