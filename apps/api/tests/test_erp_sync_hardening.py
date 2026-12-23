@@ -46,11 +46,10 @@ def test_sender_without_email_fails_before_any_bill(ctx, odoo):
     assert "set an email" in ctx.op.last_error
 
 
-@pytest.mark.parametrize("call", ["purchase.order.action_create_invoice", "account.move.write"])
-def test_timeout_during_a_write_is_uncertain_and_never_resent(ctx, odoo, call):
+def test_timeout_during_a_write_is_uncertain_and_never_resent(ctx, odoo):
     ctx.approve()
     ctx.authorize()
-    odoo.lost_replies[call] = TimeoutError("timed out")
+    odoo.lost_replies["account.move.create"] = TimeoutError("timed out")
     with pytest.raises(TimeoutError):
         ctx.sync()
     assert ctx.op.status == ErpSyncOperationStatus.UNCERTAIN
@@ -150,11 +149,11 @@ def failing_revocation(monkeypatch):
     state = SimpleNamespace(failures=1)
     real = approval_invalidation.invalidate_approvals_for_invoice
 
-    def revoke(*args):
+    def revoke(*args, **kwargs):
         if state.failures:
             state.failures -= 1
             raise RuntimeError("revocation_boom")
-        return real(*args)
+        return real(*args, **kwargs)
 
     monkeypatch.setattr(approval_invalidation, "invalidate_approvals_for_invoice", revoke)
     return state

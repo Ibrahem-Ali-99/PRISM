@@ -10,20 +10,24 @@ from datetime import timedelta
 from decimal import Decimal
 
 import pytest
+from fake_odoo import FakeOdoo
 from sqlalchemy import select, text
 
 from prism_api.db import SessionLocal
 from prism_api.models import (
     ApprovalAuditEvent,
     ApprovalStatus,
+    CatalogProduct,
     CatalogSupplier,
     ErpSyncOperation,
     ErpSyncOperationStatus,
     PurchaseOrder,
+    PurchaseOrderLine,
     ReconciliationOutcome,
     ReconciliationRun,
     ReconciliationRunStatus,
     SupplierInvoice,
+    SupplierInvoiceLine,
     Tenant,
     TolerancePolicy,
     User,
@@ -38,66 +42,6 @@ from prism_api.services.approval import (
 )
 from prism_api.services.erp_sync_authorization import authorize_erp_sync
 from prism_api.services.erp_vendor_bill import process_sync_operation
-
-
-class FakeOdoo:
-    """In-memory Odoo: records vendor bills; a named call can fail or be interrupted once."""
-
-    def __init__(self) -> None:
-        self.bills: dict[int, dict] = {}
-        self.failures: dict[str, BaseException] = {}  # raised before the call takes effect
-        self.lost_replies: dict[str, BaseException] = {}  # raised after it took effect
-        self.hooks: dict = {}
-        self.writes: list[str] = []  # calls made with allow_write
-        self.logins: set[str] = set()
-        self.user_email: str | bool = "integration@example.com"
-        self.uid = 7
-        self.username = "prism_integration"
-
-    def from_settings(self, *, integration: bool = False) -> FakeOdoo:
-        self.logins.add("integration" if integration else "admin")
-        return self
-
-    def connect(self) -> None:
-        pass
-
-    def external_id(self, model: str, record_id: int) -> str:
-        return f"odoo:{model}:{record_id}"
-
-    def search_read(self, model, domain, fields, **_kwargs):
-        bill_id = domain[0][2]
-        return [{**self.bills[bill_id], "id": bill_id}] if bill_id in self.bills else []
-
-    def execute_kw(self, model, method, args=None, kwargs=None, *, allow_write=False):
-        call = f"{model}.{method}"
-        if allow_write:
-            self.writes.append(call)
-        if call in self.hooks:
-            self.hooks.pop(call)()
-        if call in self.failures:
-            raise self.failures.pop(call)
-        if call == "res.users.read":
-            return [{"email": self.user_email}]
-        if call == "res.users.search":
-            return [1]
-        if call == "account.move.search":
-            wanted = {field: value for field, _, value in args[0]}
-            return [i for i, bill in self.bills.items() if all(bill.get(k) == v for k, v in wanted.items())]
-        if call == "purchase.order.read":
-            return [{"name": "PO1", "partner_id": [1, "S"], "invoice_ids": list(self.bills)}]
-        if call == "purchase.order.action_create_invoice":
-            self.bills[len(self.bills) + 1] = {
-                "move_type": "in_invoice",
-                "state": "draft",
-                "partner_id": 1,
-                "ref": False,
-                "invoice_line_ids": [],
-            }
-        if call == "account.move.write":
-            self.bills[args[0][0]].update(args[1])
-        if call in self.lost_replies:
-            raise self.lost_replies.pop(call)
-        return []
 
 
 @pytest.fixture
@@ -148,7 +92,30 @@ def ctx():
         subtotal=Decimal(1),
         grand_total=Decimal(1),
     )
-    db.add(inv)
+    product = CatalogProduct(tenant_id=tenant.id, name="P")
+    db.add_all([inv, product])
+    db.flush()
+    pol = PurchaseOrderLine(
+        tenant_id=tenant.id,
+        purchase_order_id=po.id,
+        product_id=product.id,
+        ordered_qty=1,
+        unit_price=1,
+        erp_external_id=f"odoo:purchase.order.line:{uuid.uuid4().int % 10**9}",
+    )
+    db.add(pol)
+    db.flush()
+    db.add(
+        SupplierInvoiceLine(
+            tenant_id=tenant.id,
+            supplier_invoice_id=inv.id,
+            line_index=0,
+            purchase_order_line_id=pol.id,
+            quantity=1,
+            unit_price=1,
+            line_subtotal=1,
+        )
+    )
     db.commit()
     yield Flow(db, tenant.id, inv.id, policy.id, reviewer.id, admin.id)
     db.close()
@@ -304,7 +271,7 @@ def test_revoke_during_the_write_waits_for_the_result(ctx, odoo):
     approval = ctx.approve()
     ctx.authorize()
     revocation = ConcurrentRevocation(ctx)
-    odoo.hooks["purchase.order.action_create_invoice"] = revocation.start
+    odoo.hooks["account.move.create"] = revocation.start
     ctx.sync()
     revocation.join()
     assert len(odoo.bills) == 1
@@ -330,14 +297,14 @@ def test_failure_before_any_bill_call_is_retried(ctx, odoo):
 @pytest.mark.parametrize(
     "lost_call, error",
     [
-        ("purchase.order.action_create_invoice", TimeoutError("reply lost")),
-        ("purchase.order.action_create_invoice", KeyboardInterrupt()),
+        ("account.move.create", TimeoutError("reply lost")),
+        ("account.move.create", KeyboardInterrupt()),
     ],
 )
 def test_write_with_unknown_outcome_is_never_repeated(ctx, odoo, lost_call, error):
     ctx.approve()
     ctx.authorize()
-    odoo.lost_replies[lost_call] = error
+    odoo.failures[lost_call] = error  # Odoo never answers and shows no bill
     with pytest.raises(type(error)):
         process_sync_operation(ctx.db, ctx.op_id, ctx.tenant_id)
     if isinstance(error, KeyboardInterrupt):
@@ -354,23 +321,25 @@ def test_write_with_unknown_outcome_is_never_repeated(ctx, odoo, lost_call, erro
     assert ctx.op.status == ErpSyncOperationStatus.UNCERTAIN
     with pytest.raises(RuntimeError, match="uncertain_outcome"):
         ctx.sync()
-    assert len(odoo.bills) == 1
+    assert odoo.writes.count("account.move.create") == 1
 
 
-def test_failed_reference_write_does_not_create_a_second_bill(ctx, odoo):
+def test_a_fault_after_odoo_saved_the_bill_does_not_create_a_second_one(ctx, odoo):
     ctx.approve()
     ctx.authorize()
-    odoo.failures["account.move.write"] = xmlrpc.client.Fault(1, "rejected")
+    odoo.lost_replies["account.move.create"] = xmlrpc.client.Fault(1, "after commit")
     with pytest.raises(xmlrpc.client.Fault):
         ctx.sync()
+    ctx.op.next_retry_at = None
+    ctx.db.commit()
+    assert ctx.sync().status == ErpSyncOperationStatus.SUCCEEDED
     assert len(odoo.bills) == 1
-    assert ctx.op.status == ErpSyncOperationStatus.UNCERTAIN
 
 
 def test_uncertain_operation_adopts_the_bill_found_in_odoo(ctx, odoo):
     ctx.approve()
     ctx.authorize()
-    odoo.lost_replies["account.move.write"] = TimeoutError("reply lost")
+    odoo.lost_replies["account.move.create"] = TimeoutError("reply lost")
     with pytest.raises(TimeoutError):
         ctx.sync()
     op = ctx.sync()

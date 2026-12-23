@@ -7,7 +7,10 @@ from uuid import UUID
 
 from prism_api.db import SessionLocal
 from prism_api.models import Document, DocumentStatus, JobStatus, ProcessingJob
-from prism_api.services.approval_invalidation import ApprovalRevocationFailed
+from prism_api.services.approval_invalidation import (
+    ApprovalRevocationFailed,
+    revoke_for_document_change,
+)
 from prism_api.services.documents import absolute_document_path
 from prism_api.services.extraction import persist_extraction
 from prism_intelligence.pipeline import run_hybrid_extraction
@@ -63,6 +66,10 @@ def process_document(job_id: str) -> str:
             db.commit()
             return "succeeded"
         except Exception as exc:  # noqa: BLE001
+            try:  # the error replaces the document's data, so an earlier approval no longer holds
+                revoke_for_document_change(db, document.id, document.tenant_id)
+            except ApprovalRevocationFailed:
+                pass  # logged; the sync worker refuses a document that no longer matches
             document.status = DocumentStatus.FAILED
             document.review_payload = {
                 "source": "extraction_pipeline",
@@ -89,9 +96,9 @@ def process_erp_sync(operation_id: str, tenant_id: str) -> str:
     try:
         from prism_api.services.erp_vendor_bill import process_sync_operation
 
-        process_sync_operation(db, UUID(operation_id), UUID(tenant_id))
+        operation = process_sync_operation(db, UUID(operation_id), UUID(tenant_id))
         db.commit()
-        return "succeeded"
+        return operation.status.value
     except Exception as exc:  # noqa: BLE001
         db.commit()
         return f"failed:{exc!r}"

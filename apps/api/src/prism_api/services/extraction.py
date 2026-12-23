@@ -31,6 +31,10 @@ def persist_extraction(
         )
     ]
     payload = {**payload, "extraction_version": version, "history": history}
+    from prism_api.services.approval import document_data
+    from prism_api.services.approval_invalidation import revoke_for_document_change
+
+    changed = document_data(document.review_payload) != document_data(payload)
     row = DocumentExtraction(
         tenant_id=document.tenant_id,
         document_id=document.id,
@@ -40,7 +44,5 @@ def persist_extraction(
     )
     db.add(row)
     document.review_payload = payload
-    from prism_api.services.approval_invalidation import revoke_for_document_change
-
-    revoke_for_document_change(db, document.id, document.tenant_id)
+    revoke_for_document_change(db, document.id, document.tenant_id, changed=changed)
     return row
