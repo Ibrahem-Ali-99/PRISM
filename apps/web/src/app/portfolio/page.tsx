@@ -30,7 +30,7 @@ const CAPABILITIES = [
   { icon: FileCheck2, title: "Evidence beside every value", text: "Each field keeps its confidence and how it was read. Where the source position was recorded, it is highlighted on the page." },
   { icon: GitCompareArrows, title: "Three-way reconciliation", text: "Quantities and prices are checked against what was ordered and what arrived, under a tolerance policy." },
   { icon: ShieldCheck, title: "Fails closed", text: "Incomplete or inconsistent data blocks the next step, and ERP sync checks the stored invoice again." },
-  { icon: Signature, title: "Controlled ERP writes", text: "Review, approval and authorization are separate steps. A send creates a draft vendor bill and also updates email fields on the Odoo company, partner and users." },
+  { icon: Signature, title: "Controlled ERP writes", text: "Review, approval and authorization are separate steps. A send creates a draft vendor bill; nothing is posted or paid." },
 ];
 
 const EVIDENCE = [

@@ -48,8 +48,14 @@ class FakeOdoo:
         self.failures: dict[str, BaseException] = {}  # raised before the call takes effect
         self.lost_replies: dict[str, BaseException] = {}  # raised after it took effect
         self.hooks: dict = {}
+        self.writes: list[str] = []  # calls made with allow_write
+        self.logins: set[str] = set()
+        self.user_email: str | bool = "integration@example.com"
+        self.uid = 7
+        self.username = "prism_integration"
 
     def from_settings(self, *, integration: bool = False) -> FakeOdoo:
+        self.logins.add("integration" if integration else "admin")
         return self
 
     def connect(self) -> None:
@@ -64,10 +70,16 @@ class FakeOdoo:
 
     def execute_kw(self, model, method, args=None, kwargs=None, *, allow_write=False):
         call = f"{model}.{method}"
+        if allow_write:
+            self.writes.append(call)
         if call in self.hooks:
             self.hooks.pop(call)()
         if call in self.failures:
             raise self.failures.pop(call)
+        if call == "res.users.read":
+            return [{"email": self.user_email}]
+        if call == "res.users.search":
+            return [1]
         if call == "account.move.search":
             wanted = {field: value for field, _, value in args[0]}
             return [i for i, bill in self.bills.items() if all(bill.get(k) == v for k, v in wanted.items())]
@@ -305,7 +317,7 @@ def test_revoke_during_the_write_waits_for_the_result(ctx, odoo):
 def test_failure_before_any_bill_call_is_retried(ctx, odoo):
     ctx.approve()
     ctx.authorize()
-    odoo.failures["res.company.write"] = ConnectionError("down")
+    odoo.failures["res.users.read"] = ConnectionError("down")
     with pytest.raises(ConnectionError):
         ctx.sync()
     assert ctx.op.status == ErpSyncOperationStatus.PENDING

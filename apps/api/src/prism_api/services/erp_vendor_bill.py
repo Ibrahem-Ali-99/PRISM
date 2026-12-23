@@ -26,22 +26,6 @@ from prism_api.services.erp_sync_guard import revalidate_before_erp_sync
 from prism_api.services.odoo_client import OdooClient
 
 
-def _ensure_odoo_messaging_prereqs() -> None:
-    admin = OdooClient.from_settings(integration=False)
-    admin.connect()
-    admin.execute_kw("res.company", "write", [[1], {"email": "prism@localhost"}], allow_write=True)
-    admin.execute_kw("res.partner", "write", [[1], {"email": "prism@localhost"}], allow_write=True)
-    for login in ("admin", "prism_integration"):
-        ids = admin.execute_kw("res.users", "search", [[["login", "=", login]]], allow_write=False)
-        if ids:
-            admin.execute_kw(
-                "res.users",
-                "write",
-                [[ids[0]], {"email": f"{login}@localhost"}],
-                allow_write=True,
-            )
-
-
 class NoInvoiceLines(RuntimeError):
     """Raised before any Odoo call, so nothing was written."""
 
@@ -168,6 +152,16 @@ def _require_authorization(approval: ReconciliationApproval | None, operation: E
     # An authorization older than the approval belongs to an earlier, revoked one.
     if not authorized_at or (approval.decided_at and authorized_at < approval.decided_at):
         raise PermissionError("sync_not_authorized")
+
+
+def _require_sender_email(client: OdooClient) -> None:
+    """Odoo refuses to post the bill's note from a user without an email address."""
+    rows = client.execute_kw("res.users", "read", [[client.uid]], {"fields": ["email"]})
+    if not rows or not rows[0].get("email"):
+        raise RuntimeError(
+            f"odoo_integration_user_has_no_email: set an email on the Odoo user "
+            f"'{client.username}' and retry; no bill was created"
+        )
 
 
 def _claim_for_write(db: Session, operation: ErpSyncOperation) -> None:
@@ -326,12 +320,8 @@ def create_or_get_draft_vendor_bill(db: Session, operation: ErpSyncOperation) ->
     if bill_id is None:
         if not po_erp_id:
             raise RuntimeError("missing_po_link_for_odoo_bill")
+        _require_sender_email(client)
         _claim_for_write(db, operation)
-        try:
-            _ensure_odoo_messaging_prereqs()
-        except Exception:
-            operation.status = ErpSyncOperationStatus.PROCESSING  # no bill call made yet
-            raise
         bill_id = _create_draft_bill(
             client, po_erp_id=po_erp_id, prism_ref=prism_ref, inv=inv, db=db, operation=operation
         )
