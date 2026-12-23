@@ -15,6 +15,18 @@
 8. **Verify** draft vendor bill in Odoo and readback in PRISM.
 9. **Audit** duplicate upload blocked and audit log entry.
 
+## What stops a send
+
+- The draft bill has exactly the approved invoice's lines, and is read back and compared. A difference leaves the
+  operation `uncertain` for a person.
+- Freight, or a line total that is not quantity × unit price, stops the send before any bill.
+- Tax comes from the purchase order line. If it does not give the invoice's tax exactly, the send stops.
+- Changing a document after approval revokes the approval: reconcile and approve again. Approvals made before the ERP
+  fixes (PR #6) must also be approved again.
+- Not verified on a real Odoo: global tax rounding, foreign currency, several taxes per line, other units of measure.
+
+See [architecture.md](architecture.md) for how to resolve an `uncertain` operation.
+
 ## Scripted live path (Odoo required)
 
 ```powershell
