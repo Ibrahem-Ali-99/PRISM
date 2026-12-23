@@ -15,7 +15,7 @@ export async function showcaseRequest<T>(path: string, init?: RequestInit): Prom
     entry = { status: 200, body: snapshot.session };
   }
   if (!entry && method === "POST" && path === "/api/v1/auth/login") {
-    entry = { status: 200, body: { access_token: "showcase-recorded-session" } };
+    entry = { status: 200, body: { access_token: "preview-session" } };
   }
   // Only some documents had a detail response recorded; the list holds the same record for the rest.
   const documentId = method === "GET" ? /^\/api\/v1\/documents\/([^/?]+)$/.exec(path)?.[1] : undefined;
@@ -25,9 +25,6 @@ export async function showcaseRequest<T>(path: string, init?: RequestInit): Prom
       | undefined;
     const item = list?.items?.find((row) => row.id === documentId);
     if (item) entry = { status: 200, body: item };
-  }
-  if (!entry && method === "GET" && path.endsWith("/extractions")) {
-    entry = { status: 200, body: [{ version: 1, extraction_method: "hybrid" }] };
   }
   if (!entry) {
     throw new ApiError(JSON.stringify({ detail: `showcase_miss:${key}` }), 404);

@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { AppSidebar } from "@/components/dashboard/app-sidebar";
 import { Me } from "@/components/dashboard/nav-user";
 import { SiteHeader } from "@/components/dashboard/site-header";
+import { PreviewFooter } from "@/components/preview/PreviewFooter";
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { api } from "@/lib/api";
@@ -18,7 +19,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     if (SHOWCASE_MODE && !getToken()) {
-      setToken("showcase-recorded-session");
+      setToken("preview-session");
     }
     if (!getToken()) {
       router.replace("/login");
@@ -42,6 +43,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <SidebarInset className="min-w-0 bg-background">
           <SiteHeader />
           <div className="@container/main min-w-0 flex-1 p-4 lg:p-6">{children}</div>
+          <PreviewFooter />
         </SidebarInset>
       </SidebarProvider>
     </TooltipProvider>

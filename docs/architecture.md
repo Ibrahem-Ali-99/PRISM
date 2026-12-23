@@ -69,4 +69,4 @@ There is no screen for this; use the API as an admin or integration user. Odoo c
 
 ## Portfolio showcase mode
 
-Static fixture transport (`apps/web/src/showcase/`) serves recorded JSON from `public/showcase/fixtures/snapshot.json`. No live mutations or ERP writes when `NEXT_PUBLIC_SHOWCASE_MODE=1`.
+Static fixture transport (`apps/web/src/showcase/`) serves saved JSON from `public/showcase/fixtures/snapshot.json`. No live mutations or ERP writes when `NEXT_PUBLIC_SHOWCASE_MODE=1`.

@@ -119,8 +119,8 @@ const FINDING_COLUMNS: ColumnDef<Finding>[] = [
           ["Reason", humanize(finding.reason)],
           ["Line", finding.line === null ? "Whole invoice" : finding.line + 1],
           ["Status", humanize(finding.latest.workflow_status)],
-          ["Expected", values(finding.latest.expected_values).join(", ") || "Not recorded"],
-          ["Observed", values(finding.latest.observed_values).join(", ") || "Not recorded"],
+          ["Expected", values(finding.latest.expected_values).join(", ") || "Not available"],
+          ["Observed", values(finding.latest.observed_values).join(", ") || "Not available"],
           ["Last reported", when(finding.latest.created_at)],
         ]}
         action={{ href: "/exceptions", label: "Open exceptions" }}
@@ -136,7 +136,7 @@ const ERP_COLUMNS: ColumnDef<ErpOperation>[] = [
   { id: "status", accessorFn: (op) => humanize(op.status), header: "Status", meta: { label: "Status" }, cell: ({ row }) => <Status tone={row.original.status === "succeeded" ? "success" : row.original.status === "failed" ? "danger" : "neutral"}>{humanize(row.original.status)}</Status> },
   { id: "type", accessorFn: (op) => humanize(op.operation_type), header: "Operation", enableHiding: false },
   { id: "erp", accessorFn: (op) => op.erp_external_id ?? "", header: "ERP record", meta: { label: "ERP record", className: "hidden md:table-cell" }, cell: ({ row }) => <span className="font-mono text-[13px]">{row.original.erp_external_id ?? "Not created"}</span> },
-  { id: "authorized", accessorFn: (op) => (op.sync_authorized_at ? "Yes" : op.attempts > 0 ? "Not recorded" : "No"), header: "Authorized", meta: { label: "Authorized" } },
+  { id: "authorized", accessorFn: (op) => (op.sync_authorized_at ? "Yes" : op.attempts > 0 ? "Not available" : "No"), header: "Authorized", meta: { label: "Authorized" } },
   { accessorKey: "attempts", header: "Attempts", meta: { label: "Attempts", className: "hidden text-right sm:table-cell" } },
   { accessorKey: "created_at", header: "Created", meta: { label: "Created", className: "hidden lg:table-cell" }, cell: ({ row }) => <span className="text-muted-foreground">{when(row.original.created_at)}</span> },
 ];

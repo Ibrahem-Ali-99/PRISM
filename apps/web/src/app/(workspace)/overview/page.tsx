@@ -27,7 +27,7 @@ export default function OverviewPage() {
   const linked = [...invoices].filter((id) => data.linkedInvoices?.includes(id)).length;
   const succeeded = erp?.filter((op) => op.status === "succeeded").length ?? 0;
   const marked = documents?.filter((doc) => doc.status === "duplicate").length ?? 0;
-  const summary = data.summaryTotal !== null && data.summaryTotal !== documents?.length ? `; recorded summary counted ${data.summaryTotal}` : "";
+  const summary = data.summaryTotal !== null && data.summaryTotal !== documents?.length ? `; summary counted ${data.summaryTotal}` : "";
 
   const stats: Stat[] = [
     {
@@ -57,9 +57,9 @@ export default function OverviewPage() {
     {
       label: "ERP waiting",
       value: erp ? erp.filter((op) => op.status === "pending" || op.status === "processing").length : undefined,
-      badge: odoo ? { text: `${odoo.reachable ? "Reachable" : "Unreachable"}${SHOWCASE_MODE ? " when recorded" : ""}` } : undefined,
+      badge: odoo ? { text: SHOWCASE_MODE ? "Sample status" : odoo.reachable ? "Reachable" : "Unreachable" } : undefined,
       headline: `${succeeded} of ${plural(erp?.length ?? 0, "draft-bill operation")} succeeded`,
-      detail: SHOWCASE_MODE ? "State when recorded; nothing is running now" : "Current outbox",
+      detail: SHOWCASE_MODE ? "Sample data, not a live connection" : "Current outbox",
       href: "/integrations",
     },
   ];

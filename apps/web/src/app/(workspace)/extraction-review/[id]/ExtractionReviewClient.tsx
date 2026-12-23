@@ -121,7 +121,6 @@ function ExtractionReviewInner() {
   const review = reviewState(doc);
   const outcome = recon?.latest_run?.outcome;
   const supplier = matching?.supplier;
-  const synthetic = doc.is_sample || /synthetic/i.test(doc.filename);
   const handWritten = !!payload.source && payload.source !== "extraction_pipeline";
   const fieldCount = Object.keys(original).length;
   const position = siblings.findIndex((item) => item.id === doc.id);
@@ -139,13 +138,13 @@ function ExtractionReviewInner() {
     },
     {
       name: "Reconciliation",
-      detail: outcome ? `${humanize(outcome)}${SHOWCASE_MODE ? ", recorded before the fixes" : ""}` : "Not reconciled",
-      tone: !outcome ? "neutral" : outcome === "blocked" ? "danger" : outcome === "warning" || SHOWCASE_MODE ? "info" : "success",
+      detail: outcome ? `${humanize(outcome)}` : "Not reconciled",
+      tone: !outcome ? "neutral" : outcome === "blocked" ? "danger" : outcome === "warning" ? "info" : "success",
     },
     {
       name: "Approval",
       detail: approval ? humanize(approval) : "Not submitted",
-      tone: !approval ? "neutral" : approval === "approved" ? (SHOWCASE_MODE ? "info" : "success") : "warning",
+      tone: !approval ? "neutral" : approval === "approved" ? "success" : "warning",
     },
   ];
 
@@ -188,7 +187,7 @@ function ExtractionReviewInner() {
           <div className="mt-2 flex flex-wrap gap-1.5">
             <Status tone={processing.tone}>{processing.label}</Status>
             <Status tone={review.tone}>{review.label}</Status>
-            {synthetic ? <Status tone="neutral">Synthetic</Status> : null}
+            {doc.is_sample ? <Status tone="neutral">Sample</Status> : null}
             {payload.corrected ? <Status tone="info">Corrected by a reviewer</Status> : null}
           </div>
         </div>
@@ -315,7 +314,7 @@ function ExtractionReviewInner() {
                   </li>
                 ))}
               </ol>
-              {!events.length && !versions.length ? <EmptyNote>No further processing history was recorded.</EmptyNote> : null}
+              {!events.length && !versions.length ? <EmptyNote>No further processing history.</EmptyNote> : null}
             </TabsContent>
           </div>
         </Tabs>
@@ -325,7 +324,7 @@ function ExtractionReviewInner() {
       </div>
       {handWritten ? (
         <p className="text-[13px] text-muted-foreground">
-          Hand-written demonstration record: its values and confidence scores were not produced by the extraction pipeline.
+          Sample record: its values and confidence scores were not produced by the extraction pipeline.
         </p>
       ) : null}
     </div>

@@ -78,7 +78,7 @@ export function LinesPanel({
       <div className="flex flex-wrap items-center justify-between gap-2 border-t px-4 py-3 text-[13.5px]">
         <span>
           Lines add to <strong className="font-mono">{money(sum)}</strong>
-          {subtotal ? <>, recorded subtotal <strong className="font-mono">{money(subtotal)}</strong></> : null}
+          {subtotal ? <>, invoice subtotal <strong className="font-mono">{money(subtotal)}</strong></> : null}
         </span>
         {agrees === null ? (
           <Status tone="neutral">No subtotal to compare</Status>

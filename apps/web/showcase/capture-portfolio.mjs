@@ -1,7 +1,7 @@
 /**
  * Capture eight 1000×750 portfolio screenshots (live API + Next.js on :3000).
  * Uses API login token — login form never appears in captures.
- * With CAPTURE_SHOWCASE=1 it captures the recorded demo instead (no API), e.g.
+ * With CAPTURE_SHOWCASE=1 it captures the static preview instead (no API), e.g.
  * CAPTURE_BASE_URL=http://127.0.0.1:4173/PRISM
  */
 import { mkdir, readdir, unlink } from "node:fs/promises";
@@ -12,8 +12,8 @@ const outDir = path.join(repoRoot, "docs/evidence/portfolio-screenshots");
 const WEB = process.env.CAPTURE_BASE_URL ?? "http://localhost:3000";
 const API = process.env.CAPTURE_API_URL ?? "http://127.0.0.1:8000";
 const SHOWCASE = process.env.CAPTURE_SHOWCASE === "1";
-// The hand-written matched invoice in the recorded demo.
-const SHOWCASE_DOC = "029cbe32-a36d-46f7-a27d-e60a19d7dedc";
+// CBC-10482 in the preview snapshot: matched, approved and sent to Odoo.
+const SHOWCASE_DOC = "2d593df7-7950-493b-81c7-15c6b8f2ea50";
 
 const ROUTES = [
   { file: "01-overview.png", path: "/overview" },
@@ -26,7 +26,7 @@ const ROUTES = [
   { file: "08-evaluation-lab.png", path: "/evaluation-lab" },
 ];
 
-async function demoDocId(token) {
+async function liveDocId(token) {
   const res = await fetch(`${API}/api/v1/documents`, {
     headers: { Authorization: `Bearer ${token}` },
   });
@@ -60,7 +60,7 @@ async function cleanOutDir() {
 
 async function main() {
   const token = SHOWCASE ? null : await fetchToken();
-  const docId = SHOWCASE ? SHOWCASE_DOC : await demoDocId(token);
+  const docId = SHOWCASE ? SHOWCASE_DOC : await liveDocId(token);
   ROUTES[2].path = `/extraction-review/${docId}`;
   ROUTES[3].path = `/extraction-review/${docId}?panel=matching`;
 

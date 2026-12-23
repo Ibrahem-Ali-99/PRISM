@@ -1,7 +1,7 @@
-# PRISM end-to-end demonstration walkthrough
+# PRISM end-to-end walkthrough
 
 **Audience:** Technical buyers and operations leaders  
-**Data:** Synthetic industrial demo (`[SYNTHETIC DEMO]` filenames) unless noted
+**Data:** generated test invoices
 
 ## Story arc
 
@@ -41,6 +41,6 @@ Evidence: `experiments/output/phase4b_fresh_integration.json`
 This script injects hand-written invoice fields after upload, so it exercises ERP sync, not extraction. For a run that
 keeps the extractor output, use `experiments/run_phase9_e2e_unmodified_extraction.py`.
 
-## Recorded public demo
+## Public preview
 
-Use `NEXT_PUBLIC_SHOWCASE_MODE=1` and fixtures from `scripts/record_showcase_snapshot.py` — no live ERP writes.
+The static site replays a snapshot of real pipeline results with changes turned off; see [SHOWCASE.md](SHOWCASE.md).

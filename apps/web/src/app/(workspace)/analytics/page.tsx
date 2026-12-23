@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { BENCHMARK_HEADLINES } from "@/components/evaluation/benchmark";
 import { AlertTriangle } from "lucide-react";
 import { useEffect, useState } from "react";
-import { percent, useValidationSummary } from "@/components/evaluation/summary";
 import { useOperations } from "@/components/overview/useOperations";
 import { Breakdown, BreakdownRow, reviewStateRows, tally } from "@/components/prism/Breakdown";
 import { EmptyNote } from "@/components/prism/Panel";
@@ -21,7 +21,7 @@ const erpTone = (status: string): Tone =>
 
 function Distribution({ rows, loaded, label }: { rows: BreakdownRow[]; loaded: boolean; label: string }) {
   if (!loaded) return <EmptyNote>Loading…</EmptyNote>;
-  if (!rows.length) return <EmptyNote>Nothing recorded.</EmptyNote>;
+  if (!rows.length) return <EmptyNote>Nothing to show.</EmptyNote>;
   return <Breakdown className="px-4 py-2" label={label} rows={rows} total={rows.reduce((sum, row) => sum + row.count, 0)} />;
 }
 
@@ -29,7 +29,6 @@ export default function AnalyticsPage() {
   const [health, setHealth] = useState<Health | null>(null);
   const [error, setError] = useState("");
   const { data } = useOperations();
-  const { summary, failed } = useValidationSummary();
 
   useEffect(() => {
     api.healthOperations().then(setHealth).catch(() => setError("Operational status unavailable."));
@@ -39,17 +38,14 @@ export default function AnalyticsPage() {
 
   return (
     <div className="space-y-4">
-      <Heading title="Analytics" description={SHOWCASE_MODE
-        ? "Where the documents in this workspace are, and what the processing services reported when the demo was recorded."
-        : "Where the documents in this workspace are, and whether the processing services are up."} />
+      <Heading title="Analytics" description="Where the documents in this workspace are, and the state of the processing services." />
       {error ? <Notice tone="danger">{error}</Notice> : null}
-      {SHOWCASE_MODE ? <Notice tone="warning">Processing service values were recorded with the demo data. They are not live.</Notice> : null}
       <StatStrip
         label="Processing services"
         items={[
-          { label: "Queue (Redis)", value: health ? (health.redis_ok ? "OK" : "Down") : "–", tone: health && !health.redis_ok ? "danger" : undefined, hint: health?.redis_error ?? (SHOWCASE_MODE ? "Recorded, not live" : undefined) },
-          { label: "Background workers", value: health?.celery_workers ?? "–", hint: health?.celery_error ?? (SHOWCASE_MODE ? "Recorded, not live" : undefined) },
-          { label: "Asynchronous processing", value: health ? (health.async_ready ? "Ready" : "Not ready") : "–", tone: health && !health.async_ready ? "warning" : undefined, hint: SHOWCASE_MODE ? "Recorded, not live" : undefined },
+          { label: "Queue (Redis)", value: health ? (health.redis_ok ? "OK" : "Down") : "–", tone: health && !health.redis_ok ? "danger" : undefined, hint: health?.redis_error ?? (SHOWCASE_MODE ? "Sample status, not live" : undefined) },
+          { label: "Background workers", value: health?.celery_workers ?? "–", hint: health?.celery_error ?? (SHOWCASE_MODE ? "Sample status, not live" : undefined) },
+          { label: "Asynchronous processing", value: health ? (health.async_ready ? "Ready" : "Not ready") : "–", tone: health && !health.async_ready ? "warning" : undefined, hint: SHOWCASE_MODE ? "Sample status, not live" : undefined },
         ]}
       />
       <div className="grid items-start gap-4 @[900px]/main:grid-cols-2">
@@ -78,24 +74,10 @@ export default function AnalyticsPage() {
           />
         </Block>
       </div>
-      <Block title="Validation on unseen data" note="Code before the fixes, synthetic documents." actions={<Button asChild size="sm" variant="outline"><Link href="/evaluation-lab">Open Evaluation Lab</Link></Button>}>
-        {failed ? <EmptyNote>Validation summary unavailable.</EmptyNote> : null}
-        {summary ? (
-          <div className="space-y-2 px-4 py-3">
-            <p className="text-[13px] font-medium text-danger">{summary.release_status}</p>
-            {summary.independent_frozen.map((cohort) => (
-              <div key={cohort.label}>
-                <p className="text-[13px] font-medium">{cohort.label}</p>
-                <Facts
-                  rows={[
-                    ["Line items read (F1)", percent(cohort.digital_pdf.line_cells.f1)],
-                    ["Wrong invoices marked ready", cohort.incorrect_automatic_readiness.rate === null ? "None were marked ready" : `${cohort.incorrect_automatic_readiness.numerator} of ${cohort.incorrect_automatic_readiness.denominator}`],
-                  ]}
-                />
-              </div>
-            ))}
-          </div>
-        ) : null}
+      <Block title="500-invoice benchmark" note="Test invoices on two supplier layouts." actions={<Button asChild size="sm" variant="outline"><Link href="/evaluation-lab">Open Evaluation Lab</Link></Button>}>
+        <div className="px-4 py-1">
+          <Facts rows={BENCHMARK_HEADLINES.map((item) => [item.label, item.figure])} />
+        </div>
       </Block>
     </div>
   );

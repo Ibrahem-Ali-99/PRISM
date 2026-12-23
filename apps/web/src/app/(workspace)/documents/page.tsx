@@ -43,7 +43,7 @@ function Inspector({ doc }: { doc: DocumentRow }) {
         <div className="flex flex-wrap gap-1.5">
           <Status tone={processing.tone}>{processing.label}</Status>
           <Status tone={state.tone}>{state.label}</Status>
-          {doc.is_sample ? <Status tone="neutral">Synthetic</Status> : null}
+          {doc.is_sample ? <Status tone="neutral">Sample</Status> : null}
         </div>
       </div>
       <div className="flex flex-wrap gap-2">

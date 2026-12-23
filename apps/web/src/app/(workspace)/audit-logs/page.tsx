@@ -62,7 +62,7 @@ export default function AuditLogsPage() {
 
   return (
     <div className="space-y-4">
-      <Heading title="Audit log" description="Operational events recorded by the API, newest first. Entries cannot be edited here." />
+      <Heading title="Audit log" description="Operational events from the API, newest first. Entries cannot be edited here." />
       {error ? <Notice tone="danger">{error}</Notice> : null}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <Chips

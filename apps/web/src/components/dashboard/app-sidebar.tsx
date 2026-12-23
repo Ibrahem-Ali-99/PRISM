@@ -10,7 +10,7 @@ export function AppSidebar({ me, onSignOut }: { me: Me | null; onSignOut: () => 
   return (
     <Sidebar variant="inset" collapsible="icon">
       <SidebarHeader className="px-3 py-3 group-data-[collapsible=icon]:px-2">
-        <Link href="/portfolio" aria-label="PRISM product page" className="flex h-8 items-center">
+        <Link href="/" aria-label="PRISM product page" className="flex h-8 items-center">
           <span className="group-data-[collapsible=icon]:hidden"><Logo tone="light" /></span>
           <span className="hidden group-data-[collapsible=icon]:block"><LogoMark className="size-8" /></span>
         </Link>

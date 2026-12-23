@@ -9,8 +9,6 @@ import {
 import { Separator } from "@/components/ui/separator";
 import { SidebarTrigger } from "@/components/ui/sidebar";
 import { MAIN_NAV } from "@/config/navigation";
-import { SHOWCASE_MODE } from "@/showcase/config";
-import { ShowcaseBanner } from "@/showcase/ShowcaseBanner";
 
 export function SiteHeader() {
   const pathname = usePathname();
@@ -37,7 +35,6 @@ export function SiteHeader() {
           ) : null}
         </BreadcrumbList>
       </Breadcrumb>
-      <div className="ml-auto">{SHOWCASE_MODE ? <ShowcaseBanner /> : null}</div>
     </header>
   );
 }
