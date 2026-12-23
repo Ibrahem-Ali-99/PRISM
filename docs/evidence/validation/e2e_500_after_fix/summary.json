@@ -1,0 +1,95 @@
+{
+ "invoices": 500,
+ "valid": 400,
+ "planted_errors": 100,
+ "key_fields_correct": {
+  "vendor": "499/500",
+  "invoice_number": "499/500",
+  "document_date": "499/500",
+  "po_reference": "499/500",
+  "currency": "499/500",
+  "subtotal": "499/500",
+  "tax": "499/500",
+  "total": "499/500"
+ },
+ "key_fields_total": "3992/4000",
+ "line_cells_correct": "9876/9900",
+ "line_cells_extracted": 9876,
+ "invoices_fully_correct": "499/500",
+ "planted_errors_caught": {
+  "wrong_price": {
+   "planted": 20,
+   "not_cleared": 20,
+   "named_the_error": 20,
+   "a_reviewer_could_still_submit": 20
+  },
+  "wrong_quantity": {
+   "planted": 20,
+   "not_cleared": 20,
+   "named_the_error": 20,
+   "a_reviewer_could_still_submit": 0
+  },
+  "wrong_total": {
+   "planted": 20,
+   "not_cleared": 20,
+   "named_the_error": 20,
+   "a_reviewer_could_still_submit": 0
+  },
+  "duplicate_invoice": {
+   "planted": 20,
+   "not_cleared": 20,
+   "named_the_error": 20,
+   "a_reviewer_could_still_submit": 0
+  },
+  "billed_over_received": {
+   "planted": 20,
+   "not_cleared": 20,
+   "named_the_error": 20,
+   "a_reviewer_could_still_submit": 0
+  }
+ },
+ "invalid_wrongly_cleared": 0,
+ "valid_cleared_without_correction": 399,
+ "valid_approved": 399,
+ "draft_bills_created": 399,
+ "draft_bills_exact_to_the_cent": 399,
+ "draft_bills_different": {},
+ "total_value_of_exact_bills_usd": "7335915.79",
+ "bills_for_invalid_invoices": 0,
+ "approved_but_no_bill": {},
+ "valid_not_cleared_reasons": {
+  "extraction_timeout": 1
+ },
+ "stopped": {
+  "extraction_timeout": 1
+ },
+ "by_layout": {
+  "numbered": {
+   "invoices": 245,
+   "fields_and_lines_exact": 244,
+   "line_cells_correct": 4820,
+   "line_cells": 4844,
+   "valid": 195,
+   "valid_cleared": 194
+  },
+  "pipe": {
+   "invoices": 255,
+   "fields_and_lines_exact": 255,
+   "line_cells_correct": 5056,
+   "line_cells": 5056,
+   "valid": 205,
+   "valid_cleared": 205
+  }
+ },
+ "seconds_upload_to_result": {
+  "n": 499,
+  "median": 0.105,
+  "p95": 0.176,
+  "max": 0.428
+ },
+ "seconds_upload_to_bill": {
+  "n": 399,
+  "median": 1.159,
+  "p95": 1.355
+ }
+}
