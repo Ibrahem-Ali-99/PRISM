@@ -4,7 +4,7 @@
 
 ![Overview](docs/evidence/portfolio-screenshots/01-overview.png)
 
-> Screenshots are captured from the local workspace. Re-run `apps/web/showcase/capture-portfolio.mjs` after UI changes.
+> Screenshots are captured from the recorded demo (synthetic data). After UI changes, re-capture them as described in [docs/SHOWCASE.md](docs/SHOWCASE.md#screenshots).
 
 ---
 
@@ -84,7 +84,7 @@ Details, earlier results and their limits: [docs/BENCHMARK_REPORT.md](docs/BENCH
 
 ### Prerequisites
 
-- Python 3.13+, Node 20+, Docker Desktop
+- Python 3.13+, Node 22+, Docker Desktop
 
 ### Stack
 
@@ -137,8 +137,10 @@ $env:PYTHONPATH="apps/api/src;apps/intelligence/src;apps/workers/src"
 .\.venv\Scripts\python.exe experiments\run_phase5d_readiness_evaluation.py
 $env:PRISM_EVAL_PHASE5D="1"
 .\.venv\Scripts\python.exe experiments\run_phase5d_sealed_evaluation.py
-.\.venv\Scripts\python.exe -m pytest apps/api/tests apps/workers/tests apps/intelligence/tests -q
 ```
+
+Tests: run them against temporary containers, not the development database; see
+[docs/development.md](docs/development.md#tests-without-touching-the-development-database).
 
 ---
 
@@ -164,7 +166,7 @@ $env:PRISM_EVAL_PHASE5D="1"
 ### Evidence-backed bullets (portfolio description)
 
 - Built a hybrid PDF/OCR invoice pipeline with catalog matching and three-way reconciliation, evaluated on frozen synthetic cohorts.
-- Delivered **Odoo 18** integration: authorized sync creates a draft vendor bill with readback, without duplicates on replay.
+- Delivered **Odoo 18** integration: authorized sync creates a draft vendor bill with readback, without duplicates on replay. A send also sets placeholder email addresses on the Odoo company, partner and users.
 - Implemented exception workflow and reviewer/approver segregation.
 
 ### Remaining limitations

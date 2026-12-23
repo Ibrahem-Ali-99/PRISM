@@ -64,7 +64,7 @@ def main() -> None:
         "known_defect": {
             "summary": "Present in the previous release, fixed in this one: reconciliation passed invoices with no, "
             "partial or misread lines, the API dropped extracted line quantities, and a price differing from the "
-            "purchase order still counted as ready. The table shows the code before the fixes.",
+            "purchase order still counted as ready. The Independent results chart shows the code before the fixes.",
             "present_in_published_release": False,
         },
         "corrected_claims": _corrected_claims(),

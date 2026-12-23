@@ -1,6 +1,8 @@
 /**
  * Capture eight 1000×750 portfolio screenshots (live API + Next.js on :3000).
  * Uses API login token — login form never appears in captures.
+ * With CAPTURE_SHOWCASE=1 it captures the recorded demo instead (no API), e.g.
+ * CAPTURE_BASE_URL=http://127.0.0.1:4173/PRISM
  */
 import { mkdir, readdir, unlink } from "node:fs/promises";
 import path from "node:path";
@@ -9,6 +11,9 @@ const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../
 const outDir = path.join(repoRoot, "docs/evidence/portfolio-screenshots");
 const WEB = process.env.CAPTURE_BASE_URL ?? "http://localhost:3000";
 const API = process.env.CAPTURE_API_URL ?? "http://127.0.0.1:8000";
+const SHOWCASE = process.env.CAPTURE_SHOWCASE === "1";
+// The hand-written matched invoice in the recorded demo.
+const SHOWCASE_DOC = "029cbe32-a36d-46f7-a27d-e60a19d7dedc";
 
 const ROUTES = [
   { file: "01-overview.png", path: "/overview" },
@@ -54,8 +59,8 @@ async function cleanOutDir() {
 }
 
 async function main() {
-  const token = await fetchToken();
-  const docId = await demoDocId(token);
+  const token = SHOWCASE ? null : await fetchToken();
+  const docId = SHOWCASE ? SHOWCASE_DOC : await demoDocId(token);
   ROUTES[2].path = `/extraction-review/${docId}`;
   ROUTES[3].path = `/extraction-review/${docId}?panel=matching`;
 
@@ -63,10 +68,11 @@ async function main() {
   await cleanOutDir();
   const browser = await chromium.launch({ channel: "msedge" });
   const context = await browser.newContext({
-    viewport: { width: 1000, height: 750 },
-    deviceScaleFactor: 1,
+    // A desktop layout, scaled down to the 1000×750 output.
+    viewport: { width: 1280, height: 960 },
+    deviceScaleFactor: 1000 / 1280,
   });
-  await context.addInitScript((t) => {
+  if (token) await context.addInitScript((t) => {
     window.localStorage.setItem("prism_token", t);
   }, token);
   const page = await context.newPage();
@@ -77,7 +83,7 @@ async function main() {
     await page.waitForTimeout(1500);
     // The review panels sit below the document at this width; bring the captured one into view.
     if (r.file === "04-entity-matching.png") {
-      await page.getByRole("button", { name: "Entity match", exact: true }).evaluate((b) => b.scrollIntoView());
+      await page.getByRole("tab", { name: "Entity match" }).evaluate((b) => b.scrollIntoView());
     }
     await page.addStyleTag({ content: "nextjs-portal { display: none !important; }" });
     const shot = path.join(outDir, r.file);

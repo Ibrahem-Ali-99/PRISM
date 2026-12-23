@@ -10,6 +10,6 @@
     "test:web": "npm run test --workspace=apps/web --if-present"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   }
 }

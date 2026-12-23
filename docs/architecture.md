@@ -43,7 +43,7 @@ flowchart LR
 | **apps/intelligence** | PDF/OCR pipeline, calibration/readiness, matching, validation |
 | **PostgreSQL** | Tenants, documents, jobs, catalog, reconciliation, approvals, ERP sync operations |
 | **Redis** | Celery broker |
-| **Odoo** | Purchase orders, receipts, draft vendor bills (authorization-gated) |
+| **Odoo** | Purchase orders, receipts, draft vendor bills (authorization-gated). A send also sets placeholder email addresses on the company, its partner and the `admin` and `prism_integration` users |
 
 ## Safety gates
 
