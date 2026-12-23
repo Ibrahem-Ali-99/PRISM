@@ -1,9 +1,13 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { FormEvent, useState } from "react";
 import { api } from "@/lib/api";
 import { setToken } from "@/lib/auth";
+import { Logo } from "@/components/brand/Logo";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -28,38 +32,28 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="min-h-screen grid place-items-center p-6" style={{ background: "var(--bg)" }}>
-      <form onSubmit={onSubmit} className="prism-card w-full max-w-[420px] p-6">
-        <div className="text-[11px] uppercase tracking-[0.12em] text-[color:var(--text-muted)]">PRISM</div>
-        <h1 className="mt-1 text-[22px] font-semibold">Sign in</h1>
-        <p className="mt-1 text-[13px] text-[color:var(--text-muted)]">
-          Access your tenant workspace. Dev seed users are documented in PRISM_STATUS.md.
-        </p>
-        <label className="block mt-5 text-[12px] font-medium">Email</label>
-        <input
-          className="mt-1 w-full border rounded-[6px] px-3 py-2"
-          style={{ borderColor: "var(--border)" }}
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-        />
-        <label className="block mt-4 text-[12px] font-medium">Password</label>
-        <input
-          type="password"
-          className="mt-1 w-full border rounded-[6px] px-3 py-2"
-          style={{ borderColor: "var(--border)" }}
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-        />
-        {error ? <p className="mt-3 text-[13px] text-[color:var(--danger)]">{error}</p> : null}
-        <button
-          type="submit"
-          disabled={loading}
-          className="mt-5 w-full rounded-[6px] px-3 py-2 text-white text-[13px] font-medium"
-          style={{ background: "var(--accent)" }}
-        >
-          {loading ? "Signing in…" : "Sign in"}
-        </button>
-      </form>
+    <div className="grid min-h-screen lg:grid-cols-2">
+      <aside className="hidden flex-col justify-between bg-sidebar p-12 text-sidebar-foreground lg:flex">
+        <Link href="/portfolio"><Logo tone="light" /></Link>
+        <div className="max-w-md">
+          <p className="text-[28px] leading-9 font-semibold text-white">Invoices checked against what was ordered and received.</p>
+          <p className="mt-3 text-[14px]">Review, approval and ERP authorization are separate steps, each done by a person.</p>
+        </div>
+        <p className="text-[12.5px]">A demonstration project on synthetic data.</p>
+      </aside>
+      <main className="flex items-center justify-center p-6">
+        <form onSubmit={onSubmit} className="w-full max-w-sm">
+          <Link href="/portfolio" className="mb-8 inline-block lg:hidden"><Logo /></Link>
+          <h1 className="text-[24px] font-semibold tracking-[-0.015em]">Sign in</h1>
+          <p className="mt-1 text-[13.5px] text-muted-foreground">Access your tenant workspace. Development accounts are documented in PRISM_STATUS.md.</p>
+          <label htmlFor="email" className="mt-6 block text-[13px] font-medium">Email</label>
+          <Input id="email" type="email" autoComplete="username" className="mt-1 bg-card" value={email} onChange={(e) => setEmail(e.target.value)} />
+          <label htmlFor="password" className="mt-4 block text-[13px] font-medium">Password</label>
+          <Input id="password" type="password" autoComplete="current-password" className="mt-1 bg-card" value={password} onChange={(e) => setPassword(e.target.value)} />
+          {error ? <p role="alert" className="mt-3 text-[13px] text-danger">{error}</p> : null}
+          <Button type="submit" className="mt-6 w-full" disabled={loading}>{loading ? "Signing in…" : "Sign in"}</Button>
+        </form>
+      </main>
     </div>
   );
 }

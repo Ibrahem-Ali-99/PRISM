@@ -2,7 +2,7 @@
   "data": "Synthetic documents only. No customer production data.",
   "release_status": "Not ready as general invoice automation: extraction does not generalize to unseen layouts.",
   "known_defect": {
-    "summary": "Present in the previous release, fixed in this one: reconciliation passed invoices with no, partial or misread lines, the API dropped extracted line quantities, and a price differing from the purchase order still counted as ready. The table shows the code before the fixes.",
+    "summary": "Present in the previous release, fixed in this one: reconciliation passed invoices with no, partial or misread lines, the API dropped extracted line quantities, and a price differing from the purchase order still counted as ready. The Independent results chart shows the code before the fixes.",
     "present_in_published_release": false
   },
   "corrected_claims": [
