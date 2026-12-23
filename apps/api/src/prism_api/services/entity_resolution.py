@@ -184,14 +184,8 @@ def resolve_document_entities(db: Session, document: Document) -> dict:
     except Exception:  # noqa: BLE001
         pass
     document.review_payload = merged
-    try:
-        from prism_api.services.reconciliation import invalidate_reconciliation_for_document
+    from prism_api.services.approval_invalidation import revoke_for_document_change
 
-        invalidate_reconciliation_for_document(db, document.id, document.tenant_id)
-        from prism_api.services.approval_invalidation import invalidate_approvals_for_document
-
-        invalidate_approvals_for_document(db, document.id, document.tenant_id)
-    except Exception:  # noqa: BLE001
-        pass
+    revoke_for_document_change(db, document.id, document.tenant_id)
     db.commit()
     return block

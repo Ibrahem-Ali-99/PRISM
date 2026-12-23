@@ -217,6 +217,7 @@ def ensure_integration_user(uid: int, models: xmlrpc.client.ServerProxy) -> dict
                 {
                     "name": "PRISM Integration",
                     "login": INTEGRATION_LOGIN,
+                    "email": f"{INTEGRATION_LOGIN}@localhost",
                     "password": INTEGRATION_PASSWORD,
                     "groups_id": [(6, 0, group_ids)],
                 }

@@ -8,6 +8,30 @@ from typing import Any
 
 from prism_api.config import settings
 
+ODOO_TIMEOUT_SECONDS = 60
+
+
+class _BoundedCalls:
+    """Every call has a timeout and is sent once."""
+
+    def make_connection(self, host):
+        connection = super().make_connection(host)
+        connection.timeout = ODOO_TIMEOUT_SECONDS
+        return connection
+
+    def request(self, host, handler, request_body, verbose=False):
+        # The stdlib resends after a dropped connection, which could repeat a write.
+        return self.single_request(host, handler, request_body, verbose)
+
+
+class _Transport(_BoundedCalls, xmlrpc.client.Transport):
+    pass
+
+
+class _SafeTransport(_BoundedCalls, xmlrpc.client.SafeTransport):
+    pass
+
+
 FORBIDDEN_ODOO_METHODS = frozenset(
     {
         "action_post",
@@ -44,12 +68,16 @@ class OdooClient:
         )
 
     def connect(self) -> None:
-        common = xmlrpc.client.ServerProxy(f"{self.url}/xmlrpc/2/common")
+        common = self._proxy("common")
         uid = common.authenticate(self.db, self.username, self.password, {})
         if not uid:
             raise RuntimeError("odoo_authentication_failed")
         self.uid = int(uid)
-        self._models = xmlrpc.client.ServerProxy(f"{self.url}/xmlrpc/2/object")
+        self._models = self._proxy("object")
+
+    def _proxy(self, service: str) -> xmlrpc.client.ServerProxy:
+        transport = _SafeTransport() if self.url.startswith("https://") else _Transport()
+        return xmlrpc.client.ServerProxy(f"{self.url}/xmlrpc/2/{service}", transport=transport)
 
     @property
     def models(self) -> xmlrpc.client.ServerProxy:

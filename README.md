@@ -166,7 +166,7 @@ Tests: run them against temporary containers, not the development database; see
 ### Evidence-backed bullets (portfolio description)
 
 - Built a hybrid PDF/OCR invoice pipeline with catalog matching and three-way reconciliation, evaluated on frozen synthetic cohorts.
-- Delivered **Odoo 18** integration: authorized sync creates a draft vendor bill with readback, without duplicates on replay. A send also sets placeholder email addresses on the Odoo company, partner and users.
+- Delivered **Odoo 18** integration: authorized sync creates a draft vendor bill with readback, without duplicates on replay. A send changes no Odoo company, partner or user record. The Odoo integration user needs an email address; without one, the send stops before any bill is created.
 - Implemented exception workflow and reviewer/approver segregation.
 
 ### Remaining limitations

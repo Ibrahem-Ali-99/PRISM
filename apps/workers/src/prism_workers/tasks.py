@@ -7,6 +7,7 @@ from uuid import UUID
 
 from prism_api.db import SessionLocal
 from prism_api.models import Document, DocumentStatus, JobStatus, ProcessingJob
+from prism_api.services.approval_invalidation import ApprovalRevocationFailed
 from prism_api.services.documents import absolute_document_path
 from prism_api.services.extraction import persist_extraction
 from prism_intelligence.pipeline import run_hybrid_extraction
@@ -52,6 +53,8 @@ def process_document(job_id: str) -> str:
                 from prism_api.services.entity_resolution import resolve_document_entities
 
                 resolve_document_entities(db, document)
+            except ApprovalRevocationFailed:
+                raise
             except Exception:  # noqa: BLE001
                 pass
             document.status = DocumentStatus.READY

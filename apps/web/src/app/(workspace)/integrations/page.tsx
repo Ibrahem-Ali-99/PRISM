@@ -83,7 +83,7 @@ export default function IntegrationsPage() {
 
   return (
     <div className="space-y-4">
-      <Heading title="Integrations" description="The Odoo connection, what is read from it and what is written to it: draft vendor bills, plus email fields on the Odoo company, partner and users." />
+      <Heading title="Integrations" description="The Odoo connection, what is read from it and what is written to it: draft vendor bills." />
       {message ? <Notice tone={message.tone}>{message.text}</Notice> : null}
       <Block
         title="Odoo"
