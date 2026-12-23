@@ -51,7 +51,7 @@ flowchart LR
 2. **Entity matching** — conflict/ambiguous suppliers do not auto-ready.
 3. **Reconciliation** — exceptions workflow before approval.
 4. **Approval** — reviewer submit, admin approve; blocks if `requires_human_intervention`.
-5. **ERP sync** — explicit `authorize_erp_sync`; idempotency keys on operations.
+5. **ERP sync** — explicit `authorize_erp_sync`; idempotency keys on operations. An authorization covers one approval: revocation or re-approval clears it (kept in the approval audit trail), and the worker rechecks both under lock before writing. An operation whose write may have reached Odoo becomes `uncertain`: retries only look for the bill by its `PRISM-…` reference and never create another. If none is found, check Odoo by hand.
 
 ## Portfolio showcase mode
 

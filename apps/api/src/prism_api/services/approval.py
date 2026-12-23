@@ -24,6 +24,7 @@ from prism_api.models import (
     SupplierInvoice,
     UserRole,
 )
+from prism_api.services.erp_sync_authorization import clear_sync_authorization
 
 
 def _canonical_hash(payload: dict) -> str:
@@ -62,6 +63,19 @@ def invalidate_approvals_for_invoice(db: Session, supplier_invoice_id: UUID, ten
         )
         .values(status=ApprovalStatus.REVOKED, revoked_at=datetime.now(UTC))
     )
+    # Approvals before operations: the worker takes its locks in the same order.
+    operations = db.scalars(
+        select(ErpSyncOperation)
+        .where(
+            ErpSyncOperation.supplier_invoice_id == supplier_invoice_id,
+            ErpSyncOperation.tenant_id == tenant_id,
+            ErpSyncOperation.status != ErpSyncOperationStatus.SUCCEEDED,
+        )
+        .with_for_update()
+        .execution_options(populate_existing=True)
+    )
+    for op in operations:
+        clear_sync_authorization(db, op)
     return result.rowcount or 0
 
 
@@ -168,18 +182,25 @@ def approve_reconciliation(
         )
     )
     idempotency_key = f"vendor_bill:{tenant_id}:{inv.id}"
+    db.flush()  # approval row first, then the operation row: same lock order as revocation
     existing_op = db.scalar(
-        select(ErpSyncOperation).where(
+        select(ErpSyncOperation)
+        .where(
             ErpSyncOperation.tenant_id == tenant_id,
             ErpSyncOperation.idempotency_key == idempotency_key,
         )
+        .with_for_update()
+        .execution_options(populate_existing=True)
     )
     if existing_op:
         if existing_op.status != ErpSyncOperationStatus.SUCCEEDED:
+            clear_sync_authorization(db, existing_op, actor_user_id=approver_user_id)
             existing_op.approval_id = row.id
-            existing_op.status = ErpSyncOperationStatus.PENDING
-            existing_op.last_error = None
-            existing_op.finished_at = None
+            # An uncertain write stays uncertain: a new approval does not show Odoo has no bill.
+            if existing_op.status != ErpSyncOperationStatus.UNCERTAIN:
+                existing_op.status = ErpSyncOperationStatus.PENDING
+                existing_op.last_error = None
+                existing_op.finished_at = None
         return row, existing_op
     op = ErpSyncOperation(
         tenant_id=tenant_id,
