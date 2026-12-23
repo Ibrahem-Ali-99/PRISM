@@ -3,7 +3,7 @@ import { clientBasePath } from "./config";
 export type ShowcaseEntry = { status: number; body: unknown };
 
 export type ShowcaseSnapshot = {
-  recorded_at: string;
+  captured_at: string;
   label: string;
   session: { email: string; role: string; full_name: string };
   responses: Record<string, ShowcaseEntry>;

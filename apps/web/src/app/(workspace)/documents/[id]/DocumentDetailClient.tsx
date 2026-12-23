@@ -47,7 +47,7 @@ export default function DocumentDetailClient() {
           <span className="mt-1.5 flex flex-wrap gap-1.5">
             <Status tone={processing.tone}>{processing.label}</Status>
             <Status tone={state.tone}>{state.label}</Status>
-            {doc.is_sample ? <Status tone="neutral">Synthetic sample</Status> : null}
+            {doc.is_sample ? <Status tone="neutral">Sample</Status> : null}
           </span>
         }
         actions={<Button asChild><Link href={`/extraction-review/${doc.id}`}>Open extraction review</Link></Button>}

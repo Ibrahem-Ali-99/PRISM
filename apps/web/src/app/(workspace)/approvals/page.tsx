@@ -47,7 +47,7 @@ function Detail({ row, invoice, operation }: { row: ApprovalRow; invoice: Invoic
         <Step state="done" title="Reconciliation">Run {short(row.reconciliation_run_id)} was submitted for approval.</Step>
         <Step state="done" title="Submitted by a reviewer">{when(row.submitted_at)}, user {short(row.reviewer_user_id)}</Step>
         <Step state={row.status === "approved" ? "done" : row.decided_at || row.status !== "pending" ? "stopped" : "waiting"} title={row.status === "pending" ? "Awaiting a decision" : humanize(row.status)}>
-          {row.decided_at ? when(row.decided_at) : "No decision recorded"}
+          {row.decided_at ? when(row.decided_at) : "No decision yet"}
           {row.approver_user_id ? <>, user {short(row.approver_user_id)}</> : null}
           {row.approver_user_id && row.approver_user_id !== row.reviewer_user_id ? <p>A different person from the reviewer.</p> : null}
         </Step>
@@ -55,7 +55,7 @@ function Detail({ row, invoice, operation }: { row: ApprovalRow; invoice: Invoic
           {operation ? (
             <>{humanize(operation.status)}{operation.erp_external_id ? <>, <span className="font-mono">{operation.erp_external_id}</span></> : null}</>
           ) : (
-            "No ERP operation is recorded for this invoice."
+            "No ERP operation for this invoice."
           )}
         </Step>
       </ol>

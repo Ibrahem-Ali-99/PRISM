@@ -1,10 +1,24 @@
 # PRISM
 
-**Purchase document intelligence for industrial procurement** — extract supplier invoices, match entities, reconcile three-way, and sync to Odoo only after human approval.
+**Purchase document intelligence for industrial procurement.** PRISM reads supplier invoices, checks them against purchase orders and goods receipts, and creates a draft vendor bill in Odoo only after a person approves and authorizes it.
+
+[**Open the interactive preview**](https://ibrahem-ali-99.github.io/PRISM/)
 
 ![Overview](docs/evidence/portfolio-screenshots/01-overview.png)
 
-> Screenshots are captured from the recorded demo (synthetic data). After UI changes, re-capture them as described in [docs/SHOWCASE.md](docs/SHOWCASE.md#screenshots).
+## 500-invoice benchmark
+
+| Measure | Result |
+|---------|--------|
+| Key fields read correctly | 3,992 / 4,000 |
+| Planted errors caught | 100 / 100, 0 wrongly cleared |
+| Valid invoices that became exact Odoo bills | 399 / 400 |
+| Bills matched to the cent | 399 / 399, USD 7.34M in total |
+| Upload to draft bill, median | about 1.2 s |
+
+400 valid test invoices and 100 with planted errors on two supplier layouts, run through the API, worker and Odoo 18.
+[Method, limits and raw results](docs/evidence/validation/e2e_500_after_fix/README.md), including the one upload that
+was lost and [how it was fixed](docs/evidence/validation/upload_reliability.md).
 
 ---
 
@@ -34,9 +48,9 @@ See [docs/architecture.md](docs/architecture.md).
 
 ---
 
-## Benchmarks (synthetic data)
+## Earlier evaluation cohorts
 
-**Release status: not ready as general invoice automation.**
+All test documents are generated. **Release status: not ready as general invoice automation.**
 
 Unseen data, code frozen before generation (2026-12-22, before the fixes below):
 
@@ -105,28 +119,19 @@ npm run dev
 
 | URL | Purpose |
 |-----|---------|
-| https://ibrahem-ali-99.github.io/PRISM/portfolio/ | **Public recorded showcase** (GitHub Pages) |
-| http://localhost:3000/portfolio | Portfolio landing (local) |
-| http://localhost:3000/login | Workspace (admin@prism-demo.example.com / ChangeMe123!) |
+| https://ibrahem-ali-99.github.io/PRISM/ | Public preview (GitHub Pages) |
+| http://localhost:3000/ | Landing page (local) |
+| http://localhost:3000/login | Workspace (admin@prism-demo.example.com / ChangeMe123!, local development only) |
 | http://127.0.0.1:8000/health | API |
 | http://127.0.0.1:8069 | Odoo |
 
-### Portfolio showcase (recorded)
-
-```powershell
-.\.venv\Scripts\python.exe scripts\record_showcase_snapshot.py
-cd apps\web
-$env:NEXT_PUBLIC_SHOWCASE_MODE="1"
-npm run dev
-```
-
-Details: [docs/SHOWCASE.md](docs/SHOWCASE.md)
+The public preview is built from a snapshot of real pipeline results; see [docs/SHOWCASE.md](docs/SHOWCASE.md).
 
 ---
 
-## Demonstration walkthrough
+## Walkthrough
 
-[docs/DEMO_WALKTHROUGH.md](docs/DEMO_WALKTHROUGH.md)
+[docs/WALKTHROUGH.md](docs/WALKTHROUGH.md)
 
 ---
 
@@ -162,22 +167,12 @@ Tests: run them against temporary containers, not the development database; see
 
 ---
 
-## Suggested Upwork portfolio title
-
-**PRISM — AI Document Intelligence & Governed ERP Automation for Industrial Procurement**
-
-### Evidence-backed bullets (portfolio description)
-
-- Built a hybrid PDF/OCR invoice pipeline with catalog matching and three-way reconciliation, evaluated on frozen synthetic cohorts.
-- Delivered **Odoo 18** integration: authorized sync creates a draft vendor bill with readback, without duplicates on replay. A send changes no Odoo company, partner or user record. The Odoo integration user needs an email address; without one, the send stops before any bill is created.
-- Implemented exception workflow and reviewer/approver segregation.
-
-### Remaining limitations
+## Limitations
 
 - Extraction is template-specific and does not generalize to unseen layouts.
 - Releases before the corrective release passed invoices with missing or misread lines; do not use them.
 - Scanned documents require review; the worker image has no Tesseract.
-- Showcase mode is read-only; live demo requires local stack.
+- The public preview is read-only; processing documents needs the local stack.
 - Not verified on a real Odoo: global tax rounding, foreign currency, several taxes per line, other units of measure.
 
-**Release readiness:** Suitable only as a template-specific demonstration; **not** general invoice automation.
+PRISM is template-specific and keeps a person in the loop. It is **not** general invoice automation.

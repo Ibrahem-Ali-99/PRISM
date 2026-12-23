@@ -186,8 +186,8 @@ export function DocumentViewer({
       </div>
       <p className="border-t px-4 py-1.5 text-[12px] text-muted-foreground">
         {highlights.length
-          ? "Outlined areas are recorded source positions. Select one to see its value."
-          : "No source positions were recorded for this document, so nothing is highlighted."}
+          ? "Outlined areas show where values were found. Select one to see its value."
+          : "No source positions for this document, so nothing is highlighted."}
       </p>
     </section>
   );

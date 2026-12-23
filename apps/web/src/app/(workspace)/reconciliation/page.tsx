@@ -12,7 +12,7 @@ import { Block, Facts, ListRow, Notice } from "@/components/workspace/parts";
 import { api, ApiError, DocumentRow, ReconciliationRun, ReconciliationWorkspace } from "@/lib/api";
 import { displayName, humanize, money, type Tone, when } from "@/lib/present";
 import { fieldValue, payloadOf } from "@/lib/records";
-import { isShowcaseClient, writeControlProps } from "@/showcase/config";
+import { writeControlProps } from "@/showcase/config";
 
 type LineResult = Record<string, string | number | undefined>;
 type PurchaseOrder = { name?: string; currency?: string; lines?: Record<string, string>[] };
@@ -288,9 +288,6 @@ export default function ReconciliationPage() {
                 <Button {...writeControlProps} onClick={submitApproval}>Submit for approval</Button>
               </div>
             </div>
-          ) : null}
-          {workspace && isShowcaseClient() && workspace.latest_run ? (
-            <Notice tone="warning">This outcome was recorded before the reconciliation fixes. It does not show how the current code would decide.</Notice>
           ) : null}
           {unavailable ? <div className="rounded-lg border bg-card"><EmptyNote>{unavailable}</EmptyNote></div> : null}
           {!workspace && !unavailable ? <EmptyNote>Loading reconciliation…</EmptyNote> : null}

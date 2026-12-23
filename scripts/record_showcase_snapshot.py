@@ -1,8 +1,9 @@
-"""Record API responses for static portfolio showcase (synthetic demo tenant)."""
+"""Record API responses for the static preview from a workspace built by build_showcase_cases.py."""
 
 from __future__ import annotations
 
 import json
+import os
 import sys
 from datetime import UTC, datetime
 from pathlib import Path
@@ -11,8 +12,8 @@ import httpx
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "apps" / "web" / "public" / "showcase" / "fixtures" / "snapshot.json"
-API = "http://127.0.0.1:8000"
-EMAIL = "admin@prism-demo.example.com"
+API = os.environ.get("PRISM_API", "http://127.0.0.1:8597")
+EMAIL = "sarah.mitchell@northfield.example.com"
 PASSWORD = "ChangeMe123!"
 
 
@@ -39,9 +40,6 @@ def main() -> None:
                 body = {"raw": r.text[:500]}
             responses[_key(method, path)] = {"status": r.status_code, "body": body}
 
-        for artifact_key in ("phase5d_readiness", "phase5d_sealed"):
-            record("GET", f"/api/v1/benchmarks/artifact/{artifact_key}")
-
         for path in (
             "/api/v1/metrics/overview",
             "/api/v1/documents",
@@ -52,35 +50,21 @@ def main() -> None:
             "/api/v1/integrations/status",
             "/api/v1/integrations/erp-operations",
             "/api/v1/approvals",
-            "/api/v1/benchmarks/lab",
+            "/api/v1/catalog/sync/runs",
             "/health/operations",
         ):
             record("GET", path)
 
         docs = client.get("/api/v1/documents").json()
-        for item in (docs.get("items") or [])[:8]:
+        for item in docs["items"]:
             did = item["id"]
             record("GET", f"/api/v1/documents/{did}")
+            record("GET", f"/api/v1/documents/{did}/extractions")
             record("GET", f"/api/v1/reconciliation/documents/{did}/workspace")
 
-    exp = ROOT / "experiments" / "output"
-    for artifact, route_key in (
-        ("phase5d_readiness_evaluation.json", "phase5d_readiness"),
-        ("phase5d_sealed_evaluation.json", "phase5d_sealed"),
-        ("phase4b_fresh_integration.json", "phase4b_fresh_integration"),
-    ):
-        path = exp / artifact
-        if path.is_file():
-            lab = responses.get(_key("GET", "/api/v1/benchmarks/lab"), {}).get("body") or {}
-            if isinstance(lab, dict):
-                av = lab.setdefault("artifacts_available", {})
-                summ = lab.setdefault("summaries", {})
-                av[route_key] = True
-                summ[route_key] = json.loads(path.read_text(encoding="utf-8"))
-
     payload = {
-        "recorded_at": datetime.now(UTC).isoformat(),
-        "label": "PRISM synthetic industrial demo (recorded)",
+        "captured_at": datetime.now(UTC).isoformat(),
+        "label": "PRISM sample workspace",
         "session": session,
         "responses": responses,
     }

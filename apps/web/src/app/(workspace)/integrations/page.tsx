@@ -24,7 +24,7 @@ const unauthorizedSend = (op: ErpOperation) => !op.sync_authorized_at && op.atte
 function Progress({ operation }: { operation: ErpOperation }) {
   const steps = [
     { label: "Queued", done: true, detail: when(operation.created_at) },
-    { label: "Authorized", done: Boolean(operation.sync_authorized_at), detail: operation.sync_authorized_at ? when(operation.sync_authorized_at) : unauthorizedSend(operation) ? "Not recorded" : "Not yet" },
+    { label: "Authorized", done: Boolean(operation.sync_authorized_at), detail: operation.sync_authorized_at ? when(operation.sync_authorized_at) : unauthorizedSend(operation) ? "Not available" : "Not yet" },
     { label: "Sent", done: operation.attempts > 0, detail: `${operation.attempts} ${operation.attempts === 1 ? "attempt" : "attempts"}` },
     { label: "Confirmed", done: operation.status === "succeeded", detail: operation.erp_external_id ?? "No ERP id" },
   ];
@@ -87,8 +87,8 @@ export default function IntegrationsPage() {
       {message ? <Notice tone={message.tone}>{message.text}</Notice> : null}
       <Block
         title="Odoo"
-        note={status?.odoo?.error ?? (SHOWCASE_MODE ? "Recorded values, not a live connection." : undefined)}
-        actions={status ? <Status tone={reachable ? "success" : "danger"}>{`${reachable ? "Reachable" : "Unreachable"}${SHOWCASE_MODE ? " when recorded" : ""}`}</Status> : null}
+        note={status?.odoo?.error ?? (SHOWCASE_MODE ? "Sample status, not a live connection." : undefined)}
+        actions={status ? <Status tone={SHOWCASE_MODE ? "neutral" : reachable ? "success" : "danger"}>{SHOWCASE_MODE ? "Sample status" : reachable ? "Reachable" : "Unreachable"}</Status> : null}
       >
         <ul className="grid divide-y @[760px]/main:grid-cols-3 @[760px]/main:divide-x @[760px]/main:divide-y-0">
           {syncs.map((sync) => (

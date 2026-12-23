@@ -44,9 +44,9 @@ export default function SettingsPage() {
           <div className="px-4 py-1">
             <Facts
               rows={[
-                ["Mode", demo ? "Recorded demo" : "Live API"],
-                ["Changes", demo ? "Disabled: there is nothing to write to" : "Permitted according to your role"],
-                ["Data", demo ? "Synthetic records captured before the reconciliation fixes" : "Your tenant"],
+                ["Mode", demo ? "Preview" : "Live API"],
+                ["Changes", demo ? "Turned off" : "Permitted according to your role"],
+                ["Data", demo ? "Sample data" : "Your tenant"],
               ]}
             />
           </div>

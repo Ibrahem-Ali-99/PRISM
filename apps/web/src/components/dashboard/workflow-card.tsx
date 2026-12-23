@@ -24,7 +24,7 @@ function Rows({ title, rows }: { title: string; rows: [string, React.ReactNode][
             <dd className="font-medium tabular-nums">{value}</dd>
           </div>
         ))}
-        {!rows.length ? <p className="text-muted-foreground">None recorded.</p> : null}
+        {!rows.length ? <p className="text-muted-foreground">None yet.</p> : null}
       </dl>
     </div>
   );
@@ -36,7 +36,7 @@ export function WorkflowCard({ data }: { data: Operations }) {
     <Card className="min-w-0 gap-4 py-5 shadow-xs">
       <CardHeader className="px-5">
         <CardTitle>Matching, approval and ERP</CardTitle>
-        <CardDescription>{SHOWCASE_MODE ? "Recorded before the reconciliation fixes" : "Latest results"}</CardDescription>
+        <CardDescription>Latest results</CardDescription>
       </CardHeader>
       <CardContent className="flex flex-col gap-3.5 px-5">
         <Rows title="Latest reconciliation per document" rows={tally(Object.values(data.outcomes ?? {})).map(([k, v]) => [humanize(k), v])} />
@@ -47,8 +47,8 @@ export function WorkflowCard({ data }: { data: Operations }) {
           title="Odoo"
           rows={odoo ? [
             ["Connection", (
-              <Badge key="c" variant="outline" className={odoo.reachable ? "border-success/30 bg-success-soft text-success" : "border-danger/30 bg-danger-soft text-danger"}>
-                {odoo.reachable ? (SHOWCASE_MODE ? "Reachable when recorded" : "Reachable") : "Unreachable"}
+              <Badge key="c" variant="outline" className={SHOWCASE_MODE ? "text-muted-foreground" : odoo.reachable ? "border-success/30 bg-success-soft text-success" : "border-danger/30 bg-danger-soft text-danger"}>
+                {SHOWCASE_MODE ? "Sample status" : odoo.reachable ? "Reachable" : "Unreachable"}
               </Badge>
             )],
             ["Catalogue sync", odoo.catalog ? humanize(odoo.catalog) : "Not run"],

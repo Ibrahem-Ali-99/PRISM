@@ -19,7 +19,7 @@ const STATUSES = ["open", "assigned", "resolved", "dismissed"];
 /** The two sides of a discrepancy, one row per recorded key. */
 function Evidence({ expected, observed }: { expected: Record<string, unknown> | null; observed: Record<string, unknown> | null }) {
   const sides: [string, Record<string, unknown> | null][] = [["Expected", expected], ["Observed", observed]];
-  if (!expected && !observed) return <p className="text-[12.5px] text-muted-foreground">No expected or observed values were recorded for this finding.</p>;
+  if (!expected && !observed) return <p className="text-[12.5px] text-muted-foreground">This finding has no expected or observed values.</p>;
   return (
     <div className="grid grid-cols-2 gap-2">
       {sides.map(([title, values]) => (
@@ -33,7 +33,7 @@ function Evidence({ expected, observed }: { expected: Record<string, unknown> | 
               </p>
             ))
           ) : (
-            <p className="mt-1 text-[13px]">Not recorded</p>
+            <p className="mt-1 text-[13px]">Not available</p>
           )}
         </div>
       ))}
