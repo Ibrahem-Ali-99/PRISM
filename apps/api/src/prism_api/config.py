@@ -27,6 +27,10 @@ class Settings(BaseSettings):
     # Phase 3A/3B feature toggles (env: PRISM_ENABLE_SEMANTIC_MATCHING=true)
     enable_semantic_matching: bool = Field(default=False, validation_alias="PRISM_ENABLE_SEMANTIC_MATCHING")
     max_upload_bytes: int = 25 * 1024 * 1024
+    # Recovery of processing jobs the worker never ran; an interval of 0 turns it off.
+    job_recovery_interval_seconds: int = 15
+    job_requeue_after_seconds: int = 30
+    job_fail_after_seconds: int = 1800
 
     @property
     def cors_origin_list(self) -> list[str]:

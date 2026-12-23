@@ -17,6 +17,7 @@ from prism_api.models import (
     UserRole,
 )
 from prism_api.schemas import DocumentListResponse, DocumentOut, ExtractionVersionOut, ReviewUpdate
+from prism_api.services.job_queue import dispatch_document_job
 from prism_api.services.audit import record_audit
 from prism_api.services.documents import UploadResult, absolute_document_path, save_upload
 from prism_api.schemas_catalog import ManualMatchUpdate
@@ -111,12 +112,9 @@ async def upload_document(
     db: Session = Depends(get_db),
 ) -> DocumentOut:
     result = await save_upload(db, tenant_id=user.tenant_id, user_id=user.id, upload=file)
-    if result.job is not None:
-        from prism_workers.tasks import enqueue_document_job  # noqa: WPS433 — runtime import
-
-        task_id = enqueue_document_job(str(result.job.id))
-        result.job.celery_task_id = task_id
     db.commit()
+    if result.job is not None:
+        dispatch_document_job(db, result.job)
     db.refresh(result.document)
     return _document_out(result)
 
@@ -313,9 +311,6 @@ def reprocess_document(
     db.add(job)
     doc.status = DocumentStatus.QUEUED
     db.flush()
-    from prism_workers.tasks import enqueue_document_job  # noqa: WPS433
-
-    job.celery_task_id = enqueue_document_job(str(job.id))
     record_audit(
         db,
         tenant_id=user.tenant_id,
@@ -326,5 +321,6 @@ def reprocess_document(
         details={"job_id": str(job.id)},
     )
     db.commit()
+    dispatch_document_job(db, job)
     db.refresh(doc)
     return doc
