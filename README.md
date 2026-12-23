@@ -148,7 +148,10 @@ Tests: run them against temporary containers, not the development database; see
 
 - JWT auth, tenant-scoped queries
 - Approval blocked when `requires_human_intervention`
-- ERP `authorize` step before `process_sync_operation`
+- ERP `authorize` step before `process_sync_operation`; changing a document after approval revokes the approval
+- The draft bill is built from the approved invoice lines, then read back and compared. Approvals made before this
+  check must be approved again
+- Freight, or a line total that is not quantity × unit price, stops the send. Tax comes from the purchase order line
 - Idempotency keys on sync operations (see ERP tests)
 
 ---
@@ -175,5 +178,6 @@ Tests: run them against temporary containers, not the development database; see
 - Releases before the corrective release passed invoices with missing or misread lines; do not use them.
 - Scanned documents require review; the worker image has no Tesseract.
 - Showcase mode is read-only; live demo requires local stack.
+- Not verified on a real Odoo: global tax rounding, foreign currency, several taxes per line, other units of measure.
 
 **Release readiness:** Suitable only as a template-specific demonstration; **not** general invoice automation.
