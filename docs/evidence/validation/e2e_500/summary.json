@@ -1,0 +1,105 @@
+{
+ "invoices": 500,
+ "valid": 400,
+ "planted_errors": 100,
+ "key_fields_correct": {
+  "vendor": "500/500",
+  "invoice_number": "500/500",
+  "document_date": "500/500",
+  "po_reference": "500/500",
+  "currency": "500/500",
+  "subtotal": "500/500",
+  "tax": "500/500",
+  "total": "500/500"
+ },
+ "key_fields_total": "4000/4000",
+ "line_cells_correct": "10060/10112",
+ "line_cells_extracted": 10112,
+ "invoices_fully_correct": "450/500",
+ "planted_errors_caught": {
+  "wrong_price": {
+   "planted": 20,
+   "not_cleared": 20,
+   "named_the_error": 20,
+   "a_reviewer_could_still_submit": 18
+  },
+  "wrong_quantity": {
+   "planted": 20,
+   "not_cleared": 20,
+   "named_the_error": 20,
+   "a_reviewer_could_still_submit": 0
+  },
+  "wrong_total": {
+   "planted": 20,
+   "not_cleared": 20,
+   "named_the_error": 20,
+   "a_reviewer_could_still_submit": 0
+  },
+  "duplicate_invoice": {
+   "planted": 20,
+   "not_cleared": 20,
+   "named_the_error": 20,
+   "a_reviewer_could_still_submit": 0
+  },
+  "billed_over_received": {
+   "planted": 20,
+   "not_cleared": 20,
+   "named_the_error": 20,
+   "a_reviewer_could_still_submit": 0
+  }
+ },
+ "invalid_wrongly_cleared": 0,
+ "valid_cleared_without_correction": 361,
+ "valid_approved": 361,
+ "draft_bills_created": 243,
+ "draft_bills_exact_to_the_cent": 243,
+ "draft_bills_different": {},
+ "total_value_of_exact_bills_usd": "4085863.68",
+ "bills_for_invalid_invoices": 0,
+ "approved_but_no_bill": {
+  "BillNotBuildable(\"invoice_tax_cannot_be_mapped": 118
+ },
+ "valid_not_cleared_reasons": {
+  "price_discrepancy": 39,
+  "quantity_discrepancy": 39,
+  "total_mismatch": 39,
+  "validation:line_items_vs_subtotal_mismatch": 39,
+  "reconciliation_price_discrepancy": 39,
+  "validation:line_internal_inconsistent:3": 11,
+  "validation:line_internal_inconsistent:2": 9,
+  "validation:line_internal_inconsistent:4": 8,
+  "validation:line_internal_inconsistent:1": 7,
+  "validation:line_internal_inconsistent:5": 4,
+  "validation:line_internal_inconsistent:7": 1
+ },
+ "stopped": {},
+ "by_layout": {
+  "numbered": {
+   "invoices": 249,
+   "fields_and_lines_exact": 249,
+   "line_cells_correct": 5100,
+   "line_cells": 5100,
+   "valid": 200,
+   "valid_cleared": 200
+  },
+  "pipe": {
+   "invoices": 251,
+   "fields_and_lines_exact": 201,
+   "line_cells_correct": 4960,
+   "line_cells": 5012,
+   "valid": 200,
+   "valid_cleared": 161
+  }
+ },
+ "seconds_upload_to_result": {
+  "n": 500,
+  "median": 0.163,
+  "p95": 0.181,
+  "max": 0.473
+ },
+ "seconds_upload_to_bill": {
+  "n": 361,
+  "median": 1.199,
+  "p95": 1.367
+ }
+}
